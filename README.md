@@ -4,9 +4,9 @@ A Lean 4 and Mathlib formalization of [*Points around which planar Brownian moti
 
 The formalization includes the exact identity that the $k^{-2}$ coefficient in the Brownian bridge winding law equals the expected occupation density divided by $2\pi$. See [the Lean proof](BrownianWinding/BridgeOccupationCoefficient.lean).
 
-**Full Blueprint dependency graph**
+**Full Verso Blueprint dependency graph**
 
-[![Full Blueprint dependency graph](docs/assets/dependency-graph.svg)](docs/assets/dependency-graph.svg)
+[![Full dependency graph exported from Verso Blueprint](docs/assets/dependency-graph.svg)](docs/assets/dependency-graph.svg)
 
 ## Stage two: verified results
 
@@ -21,7 +21,7 @@ lake exe cache get
 lake build
 ```
 
-## Interactive Blueprint
+## Interactive Verso Blueprint
 
 Build and serve the Blueprint from the repository root.
 
@@ -30,7 +30,7 @@ lake exe vbp build
 python3 -m http.server 8000 --bind 127.0.0.1 --directory _out/site/html-multi
 ```
 
-Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) to browse the dependency graph and follow links from the paper’s results to their Lean declarations.
+Open the [Dependency Graph page](http://127.0.0.1:8000/Dependency-Graph/) to explore dependencies and follow links from the paper’s results to their Lean declarations.
 
 ## Stage one: conditional proofs
 
