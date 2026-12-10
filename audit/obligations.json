@@ -1,0 +1,634 @@
+{
+  "schema_version": "2.0",
+  "obligations": [
+    {
+      "id": "EXT-bessel-dlmf-001",
+      "type": "EXT",
+      "title": "Integral formula for I_ν and K_ν for positive real argument, and defining series of I_ν.",
+      "statement": "Integral formula for I_ν and K_ν for positive real argument, and defining series of I_ν.",
+      "source": {
+        "kind": "classical",
+        "id": "bessel-dlmf",
+        "ref": "10.25.2, 10.32.4, 10.32.9",
+        "citation": "NIST DLMF §§10.25, 10.32, equations 10.25.2, 10.32.4 and 10.32.9.",
+        "in_project": false,
+        "url": "https://dlmf.nist.gov/10.32",
+        "version": "DLMF 10.25.2, 10.32.4 and 10.32.9"
+      },
+      "dependencies": [],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.besselRepresentations",
+        "module": "BrownianWinding.G2.BesselRepresentations",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "conditions": "Positive argument, real ν≥0 for I_ν; ν=0 for K_ν.",
+      "notes": "The Gamma series and Schläfli representation of Iν, and the order-zero integral for K₀, match the three formulas in the positive-real scope used in the paper.",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "EXT-loop-mean-001",
+      "type": "EXT",
+      "title": "Unit planar Brownian loop area of cyclic winding n≠0 has exact mean 1/(2πn²).",
+      "statement": "Unit planar Brownian loop area of cyclic winding n≠0 has exact mean 1/(2πn²).",
+      "source": {
+        "kind": "classical",
+        "id": "loop-mean",
+        "ref": "Theorem 5.1",
+        "citation": "Garban and Trujillo Ferreras (2006), The expected area of the filled planar Brownian loop is π/5, Theorem 5.1.",
+        "in_project": false,
+        "url": "https://arxiv.org/abs/math/0504496",
+        "version": "2006 published article"
+      },
+      "dependencies": [
+        "EXT-yor-bridge-atom-001"
+      ],
+      "accepted_conditional_deps": [],
+      "children": [
+        "EXT-yor-bridge-atom-001"
+      ],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.loopChordSectorArea_mean",
+        "module": "BrownianWinding.LoopRadialYor",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "conditions": "Unit rooted planar Brownian bridge from 0 to 0 and n∈ℤ≠0.",
+      "notes": "Radial integration of the proved Yor formula yields the exact mean for every nonzero signed index.",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "EXT-kac-moments-001",
+      "type": "EXT",
+      "title": "Kac moment bound for nonnegative additive functionals of a Markov process.",
+      "statement": "Kac moment bound for nonnegative additive functionals of a Markov process.",
+      "source": {
+        "kind": "classical",
+        "id": "kac-moments",
+        "ref": "Equations (1)–(4)",
+        "citation": "Fitzsimmons and Pitman (1999), Kac's moment formula and the Feynman–Kac formula for additive functionals of a Markov process, equations (1)–(4), pp.118–121.",
+        "in_project": false,
+        "url": "https://www.stat.berkeley.edu/~pitman/kac.pdf",
+        "version": "1999 published article"
+      },
+      "dependencies": [],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.gaussianWalk_kac_moment_bound",
+        "module": "BrownianWinding.GaussianWalkKac",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "conditions": "For the discrete finite-horizon application, include repeated indices by the time-zero term; prove the discrete ordered-index inequality.",
+      "notes": "The factorial moment bound is proved for the finite standard planar Gaussian walk and its shorter horizons, including repeated observation indices.",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "EXT-freedman-001",
+      "type": "EXT",
+      "title": "Exponential tail of bounded-increment martingales on the event of bounded predictable quadratic variation.",
+      "statement": "Exponential tail of bounded-increment martingales on the event of bounded predictable quadratic variation.",
+      "source": {
+        "kind": "classical",
+        "id": "freedman",
+        "ref": "Theorem (1.6); Lemma (1.3)",
+        "citation": "Freedman (1975), On Tail Probabilities for Martingales, Theorem (1.6) and exponential-supermartingale Lemma (1.3).",
+        "in_project": false,
+        "version": "1975 published article"
+      },
+      "dependencies": [],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.measure_abs_sum_le_freedman",
+        "module": "BrownianWinding.FreedmanSums",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "conditions": "Bounded increments and predictable variance; derive the precise restricted range and constants appearing in §5.",
+      "notes": "The exact proof used in the paper passed the complete native audit.",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "EXT-bounded-differences-001",
+      "type": "EXT",
+      "title": "Independent bounded-differences inequality with exponent −2a²/Σ cᵢ².",
+      "statement": "Independent bounded-differences inequality with exponent −2a²/Σ cᵢ².",
+      "source": {
+        "kind": "classical",
+        "id": "bounded-differences",
+        "ref": "§3",
+        "citation": "McDiarmid (1989), On the method of bounded differences, Surveys in Combinatorics, pp.148–188, §3.",
+        "in_project": false,
+        "version": "1989 chapter"
+      },
+      "dependencies": [],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.finite_boundedDifferences",
+        "module": "BrownianWinding.BoundedDifferences",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "conditions": "A bounded measurable real test of finitely many independent coordinates, with coordinatewise oscillation bounds.",
+      "notes": "The exact proof used in the paper passed the complete native audit.",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "EXT-cover-heat-kernel-001",
+      "type": "EXT",
+      "title": "q_h(r,r′;θ)=exp(−(r²+r′²)/(2h))/(πh) ∫₀∞ cos(νθ)I_ν(u)dν.",
+      "statement": "q_h(r,r′;θ)=exp(−(r²+r′²)/(2h))/(πh) ∫₀∞ cos(νθ)I_ν(u)dν.",
+      "source": {
+        "kind": "paper",
+        "id": "Brassesco1992",
+        "ref": "Theorem 1, equation (2.4), p.1499",
+        "citation": "Stella Brassesco, A Note on Planar Brownian Motion, Ann. Probab. 20(3), 1498–1503 (1992), Theorem 1, equation (2.4), p.1499, DOI 10.1214/aop/1176989703.",
+        "url": "https://projecteuclid.org/journals/annals-of-probability/volume-20/issue-3/A-Note-on-Planar-Brownian-Motion/10.1214/aop/1176989703.pdf",
+        "in_project": false,
+        "version": "1992 published article"
+      },
+      "dependencies": [
+        "IFACE-planar-wiener-001",
+        "ID-lifted-backward-test-001"
+      ],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.liftedEndpointLaw_eq_density_from_grid",
+        "module": "BrownianWinding.LiftedDensityFromGrid",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "conditions": "Planar Brownian motion starts away from the observation point; t,r,r′>0. The reference density uses r′ dr′ dθ.",
+      "notes": "The stopped Gaussian-grid Laplace–Fourier proof gives the joint radius and lifted-angle density with reference r′ dr′ dθ, through the original public density statement.",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "EXT-yor-bridge-atom-001",
+      "type": "EXT",
+      "title": "For an arbitrary-endpoint planar Brownian bridge and k≠0, the winding atom equals exp(-u cos φ) times the difference of Yor's functions Φ_u at θ−π and θ+π.",
+      "statement": "For an arbitrary-endpoint planar Brownian bridge and k≠0, the winding atom equals exp(-u cos φ) times the difference of Yor's functions Φ_u at θ−π and θ+π.",
+      "source": {
+        "kind": "paper",
+        "id": "Yor1980",
+        "ref": "Theorem (6.2), Eq. (6.4), pp. 89–90 and Eq. (5.3), p. 84",
+        "citation": "Marc Yor, Loi de l'indice du lacet Brownien, et distribution de Hartman-Watson, Z. Wahrscheinlichkeitstheorie verw. Gebiete 53 (1980), 71–95, Theorem (6.2), equations (5.3) and (6.4).",
+        "url": "https://link.springer.com/content/pdf/10.1007/BF00531612.pdf#page=20",
+        "in_project": false,
+        "version": "1980 published article"
+      },
+      "dependencies": [
+        "EXT-cover-heat-kernel-001",
+        "EXT-bessel-dlmf-001",
+        "ID-terminal-bridge-disintegration-001"
+      ],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.External.yorBridgeAtom",
+        "module": "BrownianWinding.External.YorBridgeLaw",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "conditions": "Translate the observation point to zero. Duration h>0, observation point off the segment between endpoints, and k∈ℤ nonzero.",
+      "notes": "Terminal bridge disintegration, polar branches, continuities, and the exact lifted density identify the atom at every endpoint off the chord.",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "EXT-wiener-coordinate-maximal-001",
+      "type": "EXT",
+      "title": "For a standard real Wiener path on [0,1], the probability its absolute maximum is at least a is at most 2 exp(−a²/2). Apply this to either real coordinate of the standard planar path.",
+      "statement": "For a standard real Wiener path on [0,1], the probability its absolute maximum is at least a is at most 2 exp(−a²/2). Apply this to either real coordinate of the standard planar path.",
+      "source": {
+        "kind": "classical",
+        "id": "vanZantenWienerMax",
+        "ref": "Theorem 2.4.3, p. 42",
+        "citation": "Harry van Zanten, An Introduction to Stochastic Processes in Continuous Time, 2004, Theorem 2.4.3, p. 42.",
+        "url": "https://public.econ.duke.edu/~get/browse/courses/883/Spr16/COURSE-MATERIALS/Z_Papers/sp_new.pdf#page=48",
+        "in_project": false,
+        "version": "2004 lecture notes"
+      },
+      "dependencies": [],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.External.wiener_coordinate_sup_tail",
+        "module": "BrownianWinding.External.WienerSupremum",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "conditions": "Standard planar Wiener law on continuous paths, either coordinate, a≥0. The boundary a=0 is the trivial probability ≤1.",
+      "notes": "The exact proof used in the paper passed the complete native audit.",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "OBJ-planar-wiener-001",
+      "type": "OBJ",
+      "title": "标准平面 Wiener 概率测度",
+      "statement": "标准平面 Wiener 概率测度",
+      "source": {
+        "kind": "paper",
+        "id": "BrownianWinding",
+        "version": "0d4a818d1edec4638ce7e8caa86bdb35a8b5de5508dbe7b934cb08db62043ed6",
+        "ref": "§1.2 and §2",
+        "in_project": true
+      },
+      "dependencies": [],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.planarWienerMeasure",
+        "module": "BrownianWinding.PlanarWienerFromContinuousVersion",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "constructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "IFACE-planar-wiener-001",
+      "type": "IFACE",
+      "title": "规范 Wiener 测度实现独立高斯增量和零起点",
+      "statement": "规范 Wiener 测度实现独立高斯增量和零起点",
+      "source": {
+        "kind": "paper",
+        "id": "BrownianWinding",
+        "version": "0d4a818d1edec4638ce7e8caa86bdb35a8b5de5508dbe7b934cb08db62043ed6",
+        "ref": "§1.2 and §2",
+        "in_project": true
+      },
+      "dependencies": [
+        "OBJ-planar-wiener-001"
+      ],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.isPlanarWienerLaw_planarWienerMeasure",
+        "module": "BrownianWinding.PlanarWienerFromContinuousVersion",
+        "promotion": "none"
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "complete",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "OBJ-planar-bridge-001",
+      "type": "OBJ",
+      "title": "规范 Wiener 测度上的桥律与单位根环路",
+      "statement": "规范 Wiener 测度上的桥律与单位根环路",
+      "source": {
+        "kind": "paper",
+        "id": "BrownianWinding",
+        "version": "0d4a818d1edec4638ce7e8caa86bdb35a8b5de5508dbe7b934cb08db62043ed6",
+        "ref": "§1.2 and §2",
+        "in_project": true
+      },
+      "dependencies": [
+        "IFACE-planar-wiener-001"
+      ],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.bridgeLaw",
+        "module": "BrownianWinding.Paths",
+        "promotion": "none",
+        "supporting_declarations": [
+          "BrownianWinding.measurable_bridgePath"
+        ]
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "constructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "ID-terminal-bridge-disintegration-001",
+      "type": "ID",
+      "title": "实际 Wiener 路径的终点高斯律与桥分解",
+      "statement": "实际 Wiener 路径的终点高斯律与桥分解",
+      "source": {
+        "kind": "paper",
+        "id": "BrownianWinding",
+        "version": "0d4a818d1edec4638ce7e8caa86bdb35a8b5de5508dbe7b934cb08db62043ed6",
+        "ref": "§1.2 and §2",
+        "in_project": true
+      },
+      "dependencies": [
+        "OBJ-planar-bridge-001"
+      ],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.lintegral_motion_terminal_joint",
+        "module": "BrownianWinding.TerminalDisintegration",
+        "promotion": "none",
+        "supporting_declarations": [
+          "BrownianWinding.motion_terminal_gaussian_density"
+        ]
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "ID-lifted-backward-test-001",
+      "type": "ID",
+      "title": "实际提升路径的高斯停时后向变换与精确 Bessel 系数",
+      "statement": "实际提升路径的高斯停时后向变换与精确 Bessel 系数",
+      "source": {
+        "kind": "paper",
+        "id": "BrownianWinding",
+        "version": "0d4a818d1edec4638ce7e8caa86bdb35a8b5de5508dbe7b934cb08db62043ed6",
+        "ref": "§1.2 and §2",
+        "in_project": true
+      },
+      "dependencies": [
+        "IFACE-planar-wiener-001"
+      ],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.integral_liftedBackwardTest_terminal",
+        "module": "BrownianWinding.LiftedBackwardGridLimit",
+        "promotion": "none",
+        "supporting_declarations": [
+          "BrownianWinding.liftedEndpoint_power_laplace_fourier_transform_explicit"
+        ]
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    },
+    {
+      "id": "INST-canonical-paper-results-001",
+      "type": "INST",
+      "title": "规范运动和环路上的五项原始主结论",
+      "statement": "规范运动和环路上的五项原始主结论",
+      "source": {
+        "kind": "paper",
+        "id": "BrownianWinding",
+        "version": "0d4a818d1edec4638ce7e8caa86bdb35a8b5de5508dbe7b934cb08db62043ed6",
+        "ref": "§1.2 and §2",
+        "in_project": true
+      },
+      "dependencies": [
+        "OBJ-planar-bridge-001",
+        "EXT-yor-bridge-atom-001",
+        "EXT-loop-mean-001"
+      ],
+      "accepted_conditional_deps": [],
+      "children": [],
+      "in_main_closure": true,
+      "status": "resolved",
+      "evidence_ref": "audit/validation.json",
+      "formalization": {
+        "status": "full",
+        "declaration": "BrownianWinding.wienerSingleLevelAsymptotics",
+        "module": "BrownianWinding.CanonicalPaperResults",
+        "promotion": "none",
+        "supporting_declarations": [
+          "BrownianWinding.wienerWernerConventionAsymptotics",
+          "BrownianWinding.wienerLoopSectorMoments",
+          "BrownianWinding.wienerMotionSectorMeans",
+          "BrownianWinding.wienerCumulativeAsymptotics",
+          "BrownianWinding.wienerSingleSectorOccupation"
+        ]
+      },
+      "verification": {
+        "status": "formalized",
+        "conditional_on": []
+      },
+      "layers": {
+        "formalTarget": "full",
+        "proof": "complete",
+        "object": "notConstructed",
+        "interface": "notStarted",
+        "commonImplementation": "notStarted",
+        "downstream": "integrated",
+        "evidence": "current"
+      },
+      "project": "S2-P1",
+      "evidence_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96"
+    }
+  ]
+}

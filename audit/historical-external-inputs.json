@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0",
+  "historical_external_inputs": [
+    {
+      "external_input": {
+        "id": "EXT-skew-bessel",
+        "statement": "Planar Brownian skew-product with independent angular Brownian motion; Bessel transition and change of index laws.",
+        "input_kind": "literature_candidate",
+        "source": {
+          "kind": "classical",
+          "id": "skew-bessel",
+          "ref": "Ch. V §2; Ch. XI §1",
+          "citation": "Revuz and Yor, Continuous Martingales and Brownian Motion, 3rd ed. (1999), Ch. V §2 and Ch. XI §1; Yor (1980), pp. 71–95.",
+          "in_project": false
+        },
+        "conditions": "Observation point distinct from initial point, r>0 and h>0.",
+        "lean_interface": null,
+        "used_by": [
+          "T-lifted-density"
+        ],
+        "stage2_plan": "Build real/Bessel processes and use the standard density and Radon–Nikodym identities.",
+        "status": "open",
+        "origin": "external_known",
+        "notes": "G1A literature dependency; no Lean assumption or closure is attested."
+      },
+      "obligation": {
+        "id": "EXT-skew-bessel-001",
+        "type": "EXT",
+        "title": "Planar Brownian skew-product with independent angular Brownian motion; Bessel transition and change of index laws.",
+        "statement": "Planar Brownian skew-product with independent angular Brownian motion; Bessel transition and change of index laws.",
+        "source": {
+          "kind": "classical",
+          "id": "skew-bessel",
+          "ref": "Ch. V §2; Ch. XI §1",
+          "citation": "Revuz and Yor, Continuous Martingales and Brownian Motion, 3rd ed. (1999), Ch. V §2 and Ch. XI §1; Yor (1980), pp. 71–95.",
+          "in_project": false,
+          "version": "Revuz–Yor 3rd ed. (1999), Yor (1980)"
+        },
+        "dependencies": [
+          "IFACE-planar-wiener-001"
+        ],
+        "accepted_conditional_deps": [],
+        "children": [],
+        "in_main_closure": false,
+        "status": "pending",
+        "evidence_ref": null,
+        "formalization": {
+          "status": "none",
+          "declaration": null,
+          "module": null,
+          "promotion": "none"
+        },
+        "verification": {
+          "status": "literature",
+          "conditional_on": []
+        },
+        "layers": {
+          "formalTarget": "missing",
+          "proof": "unproved",
+          "object": "notConstructed",
+          "interface": "notStarted",
+          "commonImplementation": "notStarted",
+          "downstream": "notIntegrated",
+          "evidence": "none"
+        },
+        "project": "S2-P1",
+        "conditions": "Observation point distinct from initial point, r>0 and h>0.",
+        "notes": "Build real/Bessel processes and use the standard density and Radon–Nikodym identities."
+      },
+      "previous_edges": [
+        {
+          "from": "T-lifted-density",
+          "to": "EXT-skew-bessel",
+          "kind": "planned",
+          "note": "Alternative Stage 2 derivation."
+        },
+        {
+          "from": "EXT-skew-bessel-001",
+          "to": "IFACE-planar-wiener-001",
+          "kind": "current",
+          "note": "阶段二形式化依赖。"
+        }
+      ],
+      "previous_documentation": "## `EXT-skew-bessel`\n\nPlanar Brownian skew-product with independent angular Brownian motion; Bessel transition and change of index laws.\n\nObservation point distinct from initial point, r>0 and h>0.\n\nRevuz and Yor, Continuous Martingales and Brownian Motion, 3rd ed. (1999), Ch. V §2 and Ch. XI §1; Yor (1980), pp. 71–95.\n\n下游目标 `T-lifted-density`。\n\nBuild real/Bessel processes and use the standard density and Radon–Nikodym identities.",
+      "retired_at_source_commit": "ac85a3bfcb4500eadca54d99cceb79a54be92b96",
+      "disposition": "Historical paper proof route. The direct stopped Gaussian-grid proof supplies the active lifted law."
+    }
+  ]
+}

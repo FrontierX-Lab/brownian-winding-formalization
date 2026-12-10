@@ -1,0 +1,25 @@
+Section 4 pinned proof verification
+Host xjmember (xj-member.bitahub.com)
+Completed 2026-12-08 17:51:40 Asia/Shanghai
+Lean runtime /tmp/wp-v5-s2/runtime-local-v4341/bin/lean (v4.34.1)
+Mathlib manifest revision d13f23b723b8a846827a245b89c10fc7d3f11612
+Source root /tmp/local-jump-proof.lJfmqY/final
+
+The tail module compiled first in /tmp/local-jump-proof.lJfmqY using the same toolchain and Mathlib. Its identical source and .olean were copied into final/. The final main module was compiled and the axiom audit was run with set -eu and the following commands. The final process exited 0.
+
+n=/tmp/local-jump-proof.lJfmqY/final
+repo=/tmp/wp-v5-g1r/repo
+export LEAN_PATH="$n/lib:$(printf '%s:' "$repo"/.lake/packages/*/.lake/build/lib/lean)"
+lean=/tmp/wp-v5-s2/runtime-local-v4341/bin/lean
+"$lean" -j1 --root="$n" -o "$n/lib/BrownianWinding/LocalJump.olean" "$n/BrownianWinding/LocalJump.lean"
+printf '%s\n' 'import BrownianWinding.LocalJump' '#print axioms BrownianWinding.truncated_abs_moment_le' '#print axioms BrownianWinding.oneBigJump_remainder_le' '#print axioms BrownianWinding.oneBigJump' '#print axioms BrownianWinding.oneBigJumpAtLogScale' | "$lean" -j1 --stdin
+sha256sum "$n"/BrownianWinding/LocalJump*.lean
+
+Observed final axiom and digest output (verbatim):
+
+'BrownianWinding.truncated_abs_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.oneBigJump_remainder_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.oneBigJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.oneBigJumpAtLogScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+dbad4374200b0e1c53a341351a21d7d40cb2232cc66e49ca9550edb23707853f  /tmp/local-jump-proof.lJfmqY/final/BrownianWinding/LocalJump.lean
+01abe696a316f6f715ad9e5df489054c81bd58d96325c6a04879eaee59cc3f4e  /tmp/local-jump-proof.lJfmqY/final/BrownianWinding/LocalJumpTail.lean

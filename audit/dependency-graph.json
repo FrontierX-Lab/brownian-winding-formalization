@@ -1,0 +1,1085 @@
+{
+  "schema_version": "2.0",
+  "edges": [
+    {
+      "from": "T-winding",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-sectors",
+      "to": "T-winding",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-occupation",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-occupation",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-kernel",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-lifted-density",
+      "to": "T-heat",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-prop-2.1",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-prop-2.1",
+      "to": "T-winding",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-prop-2.1",
+      "to": "T-kernel",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-prop-2.1",
+      "to": "T-lifted-density",
+      "kind": "historical",
+      "note": "Alternative Fourier route in the source paper. The Lean proof instead uses Yor's prior atom formula."
+    },
+    {
+      "from": "T-kernel-bound",
+      "to": "T-kernel",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-bessel-bound",
+      "to": "T-kernel",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-lem-2.2",
+      "to": "T-kernel",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-lem-2.2",
+      "to": "T-prop-2.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-lem-2.2",
+      "to": "T-kernel-bound",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-lem-2.2",
+      "to": "T-bessel-bound",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-prop-3.1",
+      "to": "T-heat",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-prop-3.1",
+      "to": "T-kernel",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-coefficient-weight",
+      "to": "T-lem-2.2",
+      "kind": "historical",
+      "note": "The paper cites the deterministic coefficient part of (2.7)."
+    },
+    {
+      "from": "T-lem-3.3",
+      "to": "T-prop-3.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-lem-3.3",
+      "to": "T-coefficient-weight",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-mean-reflection",
+      "to": "T-winding",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-mean-reflection",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-mean-reflection",
+      "to": "T-prop-3.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-prop-1.4",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-prop-1.4",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-prop-1.4",
+      "to": "T-lem-2.2",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-prop-1.4",
+      "to": "T-lem-3.3",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-prop-1.4",
+      "to": "T-mean-reflection",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-jump-split",
+      "to": "T-atom-tail",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-lem-4.1",
+      "to": "T-atom-tail",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-lem-4.1",
+      "to": "T-jump-split",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-cor-4.3",
+      "to": "T-rate",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-cor-4.3",
+      "to": "T-lem-4.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-mesh",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-mesh",
+      "to": "T-winding",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-mesh-potential",
+      "to": "T-mesh",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-mesh-overlap",
+      "to": "T-mesh",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-mesh-overlap",
+      "to": "T-mesh-potential",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-mesh-winding",
+      "to": "T-mesh",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-mesh-winding",
+      "to": "T-mesh-potential",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-lem-5.1",
+      "to": "T-mesh",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-lem-5.1",
+      "to": "T-mesh-overlap",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-lem-5.1",
+      "to": "T-mesh-winding",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-confinement",
+      "to": "T-mesh",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-confinement",
+      "to": "T-lem-5.1",
+      "kind": "historical",
+      "note": "The deterministic estimates accept a good configuration."
+    },
+    {
+      "from": "T-index-sum",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-index-sum",
+      "to": "T-mesh",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-index-sum",
+      "to": "T-lem-5.1",
+      "kind": "historical",
+      "note": "The deterministic target shift uses the good-configuration bound."
+    },
+    {
+      "from": "T-pointwise-confined",
+      "to": "T-rate",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-pointwise-confined",
+      "to": "T-kernel",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-pointwise-confined",
+      "to": "T-index-sum",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-pointwise-confined",
+      "to": "T-confinement",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-pointwise-confined",
+      "to": "T-lem-2.2",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-pointwise-confined",
+      "to": "T-cor-4.3",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-mass-loss",
+      "to": "T-pointwise-confined",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-mass-loss",
+      "to": "T-prop-3.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-mass-loss",
+      "to": "T-lem-3.3",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-prop-6.1",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-prop-6.1",
+      "to": "T-rate",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-prop-6.1",
+      "to": "T-mass-loss",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-concentration",
+      "to": "T-confinement",
+      "kind": "historical",
+      "note": "Concentration uses the confined product measure. The total-variation bound transfers it afterward."
+    },
+    {
+      "from": "T-concentration",
+      "to": "T-index-sum",
+      "kind": "historical",
+      "note": "The single-coordinate oscillation is its own geometric lemma."
+    },
+    {
+      "from": "T-tail",
+      "to": "T-rate",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-tail",
+      "to": "T-concentration",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-tail",
+      "to": "T-prop-6.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-tail",
+      "to": "T-confinement",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-tail",
+      "to": "T-lem-5.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-area-bound",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-area-bound",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-thm-1.1",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-thm-1.1",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-thm-1.1",
+      "to": "T-rate",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-thm-1.1",
+      "to": "T-tail",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-thm-1.1",
+      "to": "T-area-bound",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-thm-1.1",
+      "to": "T-borel-cantelli",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-remark-1.2",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-remark-1.2",
+      "to": "T-index-sum",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-remark-1.2",
+      "to": "T-thm-1.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-remark-1.2",
+      "to": "T-thm-1.6",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-cor-1.3",
+      "to": "T-thm-1.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-cor-1.5",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-cor-1.5",
+      "to": "T-rate",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-cor-1.5",
+      "to": "T-thm-1.1",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-cor-1.5",
+      "to": "T-prop-1.4",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-cor-1.5",
+      "to": "T-series-tail",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-weighted-tail",
+      "to": "T-occupation",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-weighted-tail",
+      "to": "T-concentration",
+      "kind": "historical",
+      "note": "The weighted proof applies bounded differences to a new test functional."
+    },
+    {
+      "from": "T-weighted-tail",
+      "to": "T-tail",
+      "kind": "historical",
+      "note": "The weighted proof repeats the transfer argument of (7.2)."
+    },
+    {
+      "from": "T-thm-1.6",
+      "to": "T-occupation",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-thm-1.6",
+      "to": "T-rate",
+      "kind": "definition",
+      "note": "Statement uses this mathematical object."
+    },
+    {
+      "from": "T-thm-1.6",
+      "to": "T-weighted-tail",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-thm-1.6",
+      "to": "T-area-bound",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-thm-1.6",
+      "to": "T-borel-cantelli",
+      "kind": "proof",
+      "note": "Proof uses this result or intermediate estimate."
+    },
+    {
+      "from": "T-thm-1.6",
+      "to": "T-thm-1.1",
+      "kind": "historical",
+      "note": "Section 8 reuses the moment proof method. The constant 1 joins the weighted test family."
+    },
+    {
+      "from": "T-lifted-density",
+      "to": "EXT-bessel-dlmf",
+      "kind": "historical",
+      "note": "Published proof route uses the Bessel I-series."
+    },
+    {
+      "from": "T-prop-2.1",
+      "to": "EXT-bessel-dlmf",
+      "kind": "historical",
+      "note": "Alternative Fourier route in the source paper. The Lean proof instead uses Yor's prior atom formula."
+    },
+    {
+      "from": "T-bessel-bound",
+      "to": "EXT-bessel-dlmf",
+      "kind": "historical",
+      "note": "The pinned Lean estimate uses the integral definition of K₀."
+    },
+    {
+      "from": "T-cor-1.3",
+      "to": "EXT-loop-mean",
+      "kind": "proof",
+      "note": "Literature input used as indicated at the source location."
+    },
+    {
+      "from": "T-cor-1.5",
+      "to": "EXT-loop-mean",
+      "kind": "proof",
+      "note": "Literature input used as indicated at the source location."
+    },
+    {
+      "from": "T-mesh-potential",
+      "to": "EXT-kac-moments",
+      "kind": "proof",
+      "note": "Literature input used as indicated at the source location."
+    },
+    {
+      "from": "T-mesh-winding",
+      "to": "EXT-freedman",
+      "kind": "proof",
+      "note": "Literature input used as indicated at the source location."
+    },
+    {
+      "from": "T-concentration",
+      "to": "EXT-bounded-differences",
+      "kind": "proof",
+      "note": "Literature input used as indicated at the source location."
+    },
+    {
+      "from": "T-prop-2.1",
+      "to": "EXT-cover-heat-kernel",
+      "kind": "historical",
+      "note": "Alternative Fourier route in the source paper. The Lean proof instead uses Yor's prior atom formula."
+    },
+    {
+      "from": "T-prop-2.1",
+      "to": "EXT-yor-bridge-atom",
+      "kind": "proof",
+      "note": "Subtract the two resolvents in Yor's formula to obtain the paper's winding kernel."
+    },
+    {
+      "from": "T-confinement",
+      "to": "EXT-wiener-coordinate-maximal",
+      "kind": "proof",
+      "note": "The unit-time absolute Wiener coordinate maximum has a Gaussian tail."
+    },
+    {
+      "from": "T-area-bound",
+      "to": "EXT-wiener-coordinate-maximal",
+      "kind": "proof",
+      "note": "The unit-time absolute Wiener coordinate maximum has a Gaussian tail."
+    },
+    {
+      "from": "T-lifted-density",
+      "to": "T-path",
+      "kind": "statement",
+      "note": "The pushforward is for planar motion."
+    },
+    {
+      "from": "T-lifted-density",
+      "to": "EXT-cover-heat-kernel",
+      "kind": "proof",
+      "note": "Exact classical implementation obligation."
+    },
+    {
+      "from": "T-coefficient-weight",
+      "to": "T-kernel",
+      "kind": "definition",
+      "note": "Use the explicit coefficient c."
+    },
+    {
+      "from": "T-coefficient-weight",
+      "to": "T-bessel-bound",
+      "kind": "proof",
+      "note": "Analytic logarithmic bound without the bridge atom formula."
+    },
+    {
+      "from": "T-loop-half-comparison",
+      "to": "T-path",
+      "kind": "statement",
+      "note": "Rooted unit loop and unconditioned motion."
+    },
+    {
+      "from": "T-loop-half-comparison",
+      "to": "T-heat",
+      "kind": "statement",
+      "note": "Explicit terminal heat-kernel ratio."
+    },
+    {
+      "from": "T-mesh-range-increments",
+      "to": "T-mesh",
+      "kind": "statement",
+      "note": "Vertex range and consecutive mesh steps."
+    },
+    {
+      "from": "T-mesh-range-increments",
+      "to": "EXT-wiener-coordinate-maximal",
+      "kind": "proof",
+      "note": "Control the original continuous Wiener path range."
+    },
+    {
+      "from": "T-mesh-range-increments",
+      "to": "T-loop-half-comparison",
+      "kind": "proof",
+      "note": "Transfer the estimates to the loop halves."
+    },
+    {
+      "from": "T-mesh-tube-volume",
+      "to": "T-mesh",
+      "kind": "statement",
+      "note": "Length and the area of the tube about the closed polygon."
+    },
+    {
+      "from": "T-mesh-overlap",
+      "to": "T-loop-half-comparison",
+      "kind": "proof",
+      "note": "Loop half-path transfer in the vertex disk-count bound."
+    },
+    {
+      "from": "T-mesh-overlap",
+      "to": "T-mesh-range-increments",
+      "kind": "proof",
+      "note": "The range estimate localizes the overlap to the finite translated lattice."
+    },
+    {
+      "from": "T-mesh-winding",
+      "to": "T-loop-half-comparison",
+      "kind": "proof",
+      "note": "First and reversed second half for loop winding."
+    },
+    {
+      "from": "T-mesh-winding",
+      "to": "T-mesh-range-increments",
+      "kind": "proof",
+      "note": "The range event confines the spatial search to a finite deterministic lattice."
+    },
+    {
+      "from": "T-mesh-winding",
+      "to": "T-index-sum",
+      "kind": "proof",
+      "note": "The polygon is assembled from line segments, so the lifted angle is the sum of the edge angles."
+    },
+    {
+      "from": "T-lem-5.1",
+      "to": "T-mesh-range-increments",
+      "kind": "proof",
+      "note": "Range and increment components of the same good event."
+    },
+    {
+      "from": "T-lem-5.1",
+      "to": "T-mesh-tube-volume",
+      "kind": "proof",
+      "note": "Tube-volume component of the same good event."
+    },
+    {
+      "from": "T-mesh-disintegration",
+      "to": "T-path",
+      "kind": "statement",
+      "note": "Condition both laws on their vertex data."
+    },
+    {
+      "from": "T-mesh-disintegration",
+      "to": "T-mesh",
+      "kind": "statement",
+      "note": "Use actual mesh restrictions and vertex evaluations."
+    },
+    {
+      "from": "T-mesh-disintegration",
+      "to": "T-heat",
+      "kind": "proof",
+      "note": "Gaussian transition densities factor over cells."
+    },
+    {
+      "from": "T-confined-oscillation",
+      "to": "T-mesh",
+      "kind": "statement",
+      "note": "Coordinate replacement of a glued path."
+    },
+    {
+      "from": "T-confined-oscillation",
+      "to": "T-sectors",
+      "kind": "statement",
+      "note": "The only possibly changed membership lies in one disk."
+    },
+    {
+      "from": "T-confined-oscillation",
+      "to": "T-index-sum",
+      "kind": "proof",
+      "note": "Winding and angle additivity plus the convex disk argument."
+    },
+    {
+      "from": "T-mass-loss",
+      "to": "T-confinement",
+      "kind": "proof",
+      "note": "The original exit bound controls the mass omitted outside disks in (6.6)."
+    },
+    {
+      "from": "T-mass-loss",
+      "to": "T-mesh-tube-volume",
+      "kind": "proof",
+      "note": "Estimate the size of the removed tube in (6.7)."
+    },
+    {
+      "from": "T-concentration",
+      "to": "T-mesh",
+      "kind": "statement",
+      "note": "Good mesh geometry and product of confined laws."
+    },
+    {
+      "from": "T-concentration",
+      "to": "T-sectors",
+      "kind": "statement",
+      "note": "Conditional confined sector area."
+    },
+    {
+      "from": "T-concentration",
+      "to": "T-confined-oscillation",
+      "kind": "proof",
+      "note": "Use the unweighted coordinate oscillation."
+    },
+    {
+      "from": "T-tail",
+      "to": "T-mesh-disintegration",
+      "kind": "proof",
+      "note": "Transfer a conditional bound to the original process."
+    },
+    {
+      "from": "T-area-bound",
+      "to": "T-loop-half-comparison",
+      "kind": "historical",
+      "note": "The paper’s Gaussian-loop-tail route uses the half comparison. The verified coarse moment uses direct Gaussian-bridge representation."
+    },
+    {
+      "from": "T-weighted-tail",
+      "to": "T-mesh-disintegration",
+      "kind": "proof",
+      "note": "Compare the original-law expectations and transfer the weighted tail."
+    },
+    {
+      "from": "T-weighted-tail",
+      "to": "T-lem-5.1",
+      "kind": "proof",
+      "note": "Add the probability of the complement of the good event."
+    },
+    {
+      "from": "T-weighted-tail",
+      "to": "T-confinement",
+      "kind": "proof",
+      "note": "Use the exit event and total-variation cost."
+    },
+    {
+      "from": "T-weighted-concentration",
+      "to": "T-mesh",
+      "kind": "statement",
+      "note": "Confined mesh product and good mesh condition."
+    },
+    {
+      "from": "T-weighted-concentration",
+      "to": "T-occupation",
+      "kind": "statement",
+      "note": "The functional uses the normalized sector measure."
+    },
+    {
+      "from": "T-weighted-concentration",
+      "to": "EXT-bounded-differences",
+      "kind": "proof",
+      "note": "Use the finite product concentration inequality."
+    },
+    {
+      "from": "T-weighted-concentration",
+      "to": "T-confined-oscillation",
+      "kind": "proof",
+      "note": "Bound the change in the normalized sector integral."
+    },
+    {
+      "from": "T-weighted-tail",
+      "to": "T-weighted-concentration",
+      "kind": "proof",
+      "note": "Apply conditional concentration before transfer to the original law."
+    },
+    {
+      "from": "T-concentration",
+      "to": "T-weighted-concentration",
+      "kind": "proof",
+      "note": "The Lean proof specializes the test to the constant one."
+    },
+    {
+      "from": "T-prop-6.1",
+      "to": "T-prop-3.1",
+      "kind": "proof",
+      "note": "The bridge occupation identity supplies the full coefficient mass."
+    },
+    {
+      "from": "T-prop-6.1",
+      "to": "T-lem-3.3",
+      "kind": "proof",
+      "note": "The small-set bound controls the coefficient mass on the discarded tube."
+    },
+    {
+      "from": "T-prop-6.1",
+      "to": "T-confinement",
+      "kind": "proof",
+      "note": "The short-bridge exit estimate bounds lost mass and is less than one."
+    },
+    {
+      "from": "T-weighted-tail",
+      "to": "T-weighted-conditional-mean",
+      "kind": "proof",
+      "note": "Use the conditional mean estimate against the left mesh sum."
+    },
+    {
+      "from": "T-weighted-tail",
+      "to": "T-weighted-occupation-mesh",
+      "kind": "proof",
+      "note": "Control the actual occupation on the support of the confined product."
+    },
+    {
+      "from": "T-weighted-conditional-mean",
+      "to": "T-mesh",
+      "kind": "definition",
+      "note": "Use the prescribed mesh and good vertices."
+    },
+    {
+      "from": "T-weighted-conditional-mean",
+      "to": "T-occupation",
+      "kind": "definition",
+      "note": "Use the normalized sector and occupation integrals."
+    },
+    {
+      "from": "T-weighted-occupation-mesh",
+      "to": "T-mesh",
+      "kind": "definition",
+      "note": "Use the prescribed mesh and left vertices."
+    },
+    {
+      "from": "T-weighted-occupation-mesh",
+      "to": "T-occupation",
+      "kind": "definition",
+      "note": "Use the normalized occupation integral."
+    },
+    {
+      "from": "T-weighted-conditional-mean",
+      "to": "T-pointwise-confined",
+      "kind": "proof",
+      "note": "Integrate (6.4) against the bounded test."
+    },
+    {
+      "from": "T-weighted-conditional-mean",
+      "to": "T-mass-loss",
+      "kind": "proof",
+      "note": "Restore coefficient mass discarded on the tube and outside the disks."
+    },
+    {
+      "from": "T-weighted-conditional-mean",
+      "to": "T-prop-3.1",
+      "kind": "proof",
+      "note": "Identify the full weighted coefficient with expected occupation."
+    },
+    {
+      "from": "T-weighted-conditional-mean",
+      "to": "T-confinement",
+      "kind": "proof",
+      "note": "Use the short-bridge exit bound in the occupation estimate."
+    },
+    {
+      "from": "T-weighted-occupation-mesh",
+      "to": "T-confinement",
+      "kind": "proof",
+      "note": "Use confinement of each short bridge in the deterministic bound."
+    },
+    {
+      "from": "EXT-loop-mean",
+      "to": "EXT-yor-bridge-atom",
+      "kind": "proof",
+      "note": "Integrate the exact endpoint atom of the unit rooted loop in squared radial coordinates."
+    },
+    {
+      "from": "EXT-cover-heat-kernel-001",
+      "to": "IFACE-planar-wiener-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "EXT-cover-heat-kernel-001",
+      "to": "ID-lifted-backward-test-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "EXT-loop-mean-001",
+      "to": "EXT-yor-bridge-atom-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "EXT-yor-bridge-atom-001",
+      "to": "EXT-cover-heat-kernel-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "EXT-yor-bridge-atom-001",
+      "to": "EXT-bessel-dlmf-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "EXT-yor-bridge-atom-001",
+      "to": "ID-terminal-bridge-disintegration-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "ID-lifted-backward-test-001",
+      "to": "IFACE-planar-wiener-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "ID-terminal-bridge-disintegration-001",
+      "to": "OBJ-planar-bridge-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "IFACE-planar-wiener-001",
+      "to": "OBJ-planar-wiener-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "INST-canonical-paper-results-001",
+      "to": "OBJ-planar-bridge-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "INST-canonical-paper-results-001",
+      "to": "EXT-yor-bridge-atom-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "INST-canonical-paper-results-001",
+      "to": "EXT-loop-mean-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "OBJ-planar-bridge-001",
+      "to": "IFACE-planar-wiener-001",
+      "kind": "current",
+      "note": "阶段二形式化依赖。"
+    },
+    {
+      "from": "EXT-yor-bridge-atom",
+      "to": "EXT-cover-heat-kernel",
+      "kind": "proof",
+      "note": "Verso 中的正式证明依赖。"
+    },
+    {
+      "from": "EXT-yor-bridge-atom",
+      "to": "EXT-bessel-dlmf",
+      "kind": "proof",
+      "note": "Verso 中的正式证明依赖。"
+    },
+    {
+      "from": "T-cor-1.3",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Verso 陈述使用此数学对象。"
+    },
+    {
+      "from": "T-cor-1.3",
+      "to": "T-sectors",
+      "kind": "definition",
+      "note": "Verso 陈述使用此数学对象。"
+    },
+    {
+      "from": "T-cor-1.3",
+      "to": "T-rate",
+      "kind": "definition",
+      "note": "Verso 陈述使用此数学对象。"
+    },
+    {
+      "from": "T-cor-1.5",
+      "to": "T-path",
+      "kind": "definition",
+      "note": "Verso 陈述使用此数学对象。"
+    }
+  ]
+}

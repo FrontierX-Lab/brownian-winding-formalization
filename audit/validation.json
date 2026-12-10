@@ -1,0 +1,2743 @@
+{
+  "schema_version": "2.0",
+  "audited_at": "2026-12-09T09:12:40.675349+00:00",
+  "project_dir": "/tmp/bw-verso-g1.YCI5uF/acceptance-native-repo",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "lake_bin": "/tmp/bw-verso-g1.YCI5uF/stage2-direct-sysroot/bin/recorded-lake",
+  "git": {
+    "commit": "1bbece763fdef3b0e7f0ce4673f05242be66696d",
+    "branch": "HEAD",
+    "dirty": false
+  },
+  "build": {
+    "command": "/tmp/bw-verso-g1.YCI5uF/stage2-direct-sysroot/bin/recorded-lake build",
+    "targets": [
+      "<default>"
+    ],
+    "passed": true,
+    "returncode": 0,
+    "elapsed_sec": 14.18,
+    "output_tail": [
+      "warning: BrownianWinding/G2/SchlafliOrderContinuity.lean:49:100: This line exceeds the 100 character limit, please shorten it!",
+      "",
+      "Note: This linter can be disabled with `set_option linter.style.longLine false`",
+      "warning: BrownianWinding/G2/SchlafliOrderContinuity.lean:56:100: This line exceeds the 100 character limit, please shorten it!",
+      "",
+      "Note: This linter can be disabled with `set_option linter.style.longLine false`",
+      "info: BrownianWinding/G2/SchlafliOrderContinuity.lean:95:0: 'BrownianWinding.besselIFirst_eq_schlafliI_of_ae_order' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "info: BrownianWinding/G2/SchlafliOrderContinuity.lean:96:0: 'BrownianWinding.besselIFirst_eq_schlafliI' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "info: BrownianWinding/G2/SchlafliOrderContinuity.lean:97:0: 'BrownianWinding.besselIFirst_eq_schlafli_abelform' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "⚠ [4200/4203] Replayed BrownianWinding.G2.BesselRepresentations",
+      "warning: BrownianWinding/G2/BesselRepresentations.lean:4:0: The module doc-string for a file should be the first command after the imports.",
+      "Please, add a module doc-string (`/-! ... -/`) before `namespace BrownianWinding`.",
+      "",
+      "Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.",
+      "",
+      "Note: This linter can be disabled with `set_option linter.style.header false`",
+      "warning: BrownianWinding/G2/BesselRepresentations.lean:1:1: * `-/`:",
+      "Copyright too short!",
+      "",
+      "",
+      "Note: This linter can be disabled with `set_option linter.style.header false`",
+      "⚠ [4201/4203] Replayed BrownianWinding.CanonicalPaperResults",
+      "warning: BrownianWinding/CanonicalPaperResults.lean:5:0: The module doc-string for a file should be the first command after the imports.",
+      "Please, add a module doc-string (`/-! ... -/`) before `namespace BrownianWinding`.",
+      "",
+      "Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.",
+      "",
+      "Note: This linter can be disabled with `set_option linter.style.header false`",
+      "warning: BrownianWinding/CanonicalPaperResults.lean:1:1: * `-/`:",
+      "Copyright too short!",
+      "",
+      "",
+      "Note: This linter can be disabled with `set_option linter.style.header false`",
+      "info: BrownianWinding/CanonicalPaperResults.lean:81:0: 'BrownianWinding.wienerSingleLevelAsymptotics' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "info: BrownianWinding/CanonicalPaperResults.lean:82:0: 'BrownianWinding.wienerLoopSectorMoments' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "info: BrownianWinding/CanonicalPaperResults.lean:83:0: 'BrownianWinding.wienerMotionSectorMeans' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "info: BrownianWinding/CanonicalPaperResults.lean:84:0: 'BrownianWinding.wienerCumulativeAsymptotics' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "info: BrownianWinding/CanonicalPaperResults.lean:85:0: 'BrownianWinding.wienerSingleSectorOccupation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "info: BrownianWinding/CanonicalPaperResults.lean:86:0: 'BrownianWinding.wienerWernerConventionAsymptotics' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "Build completed successfully (4203 jobs)."
+    ]
+  },
+  "scan": {
+    "files_scanned": 251,
+    "core_sorries": [],
+    "external_sorries": [],
+    "def_sorries": [],
+    "custom_axioms": [],
+    "suspicious_trivial": [],
+    "import_cycles": []
+  },
+  "axioms": {
+    "declarations_checked": 221,
+    "sorry_axiom_decls": [],
+    "custom_axiom_decls": [],
+    "failed_decls": [],
+    "details": {
+      "BrownianWinding.PlanarPath": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.PlanarPath : Type"
+      },
+      "BrownianWinding.IsPlanarWienerLaw": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.IsPlanarWienerLaw : MeasureTheory.Measure BrownianWinding.PlanarPath → Prop"
+      },
+      "BrownianWinding.bridgeLaw": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeLaw : MeasureTheory.Measure BrownianWinding.PlanarPath →\n  ℝ → ℂ → ℂ → MeasureTheory.Measure BrownianWinding.PlanarPath"
+      },
+      "BrownianWinding.logLift": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.logLift : (w : BrownianWinding.PlanarPath) →\n  (y : ℂ) → y ∉ BrownianWinding.pathTrace w → BrownianWinding.PlanarPath"
+      },
+      "BrownianWinding.angularIncrement_eq_arg_add_index": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.angularIncrement_eq_arg_add_index : ∀ (w : BrownianWinding.PlanarPath),\n  ∀ y ∉ BrownianWinding.pathTrace w,\n    BrownianWinding.angularIncrement w y =\n      ((w 1 - y) / (w 0 - y)).arg + ↑(BrownianWinding.chordClosedIndex w y) * (2 * Real.pi)"
+      },
+      "BrownianWinding.angularIncrement": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.angularIncrement : BrownianWinding.PlanarPath → ℂ → ℝ"
+      },
+      "BrownianWinding.chordClosedIndex": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.chordClosedIndex : BrownianWinding.PlanarPath → ℂ → ℤ"
+      },
+      "BrownianWinding.sector": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sector : BrownianWinding.Convention → BrownianWinding.PlanarPath → ℤ → Set ℂ"
+      },
+      "BrownianWinding.cumulativeArea": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.cumulativeArea : BrownianWinding.PlanarPath → ℕ → ℝ"
+      },
+      "BrownianWinding.sectorMeasure": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sectorMeasure : BrownianWinding.Convention → BrownianWinding.PlanarPath → ℤ → MeasureTheory.Measure ℂ"
+      },
+      "BrownianWinding.occupationMeasure": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.occupationMeasure : ℝ → BrownianWinding.PlanarPath → MeasureTheory.Measure ℂ"
+      },
+      "BrownianWinding.sectorRate": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sectorRate : ℕ → ℝ"
+      },
+      "BrownianWinding.IsAlmostSureSectorBound": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.IsAlmostSureSectorBound : MeasureTheory.Measure BrownianWinding.PlanarPath →\n  (ℤ → BrownianWinding.PlanarPath → ℝ) → Prop"
+      },
+      "BrownianWinding.reciprocalSquare_shift_error": {
+        "ok": true,
+        "module": "BrownianWinding.MeanEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.reciprocalSquare_shift_error : ∀ {x s : ℝ},\n  3 ≤ |x| → |s| ≤ 1 → |1 / (x + s) ^ 2 - 1 / x ^ 2 + 2 * s / x ^ 3| ≤ 9 / |x| ^ 4"
+      },
+      "BrownianWinding.tsum_inverseFourth_shift_le": {
+        "ok": true,
+        "module": "BrownianWinding.MeanEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.tsum_inverseFourth_shift_le : ∀ (N : ℕ), 1 ≤ N → ∑' (m : ℕ), 1 / ↑(m + N) ^ 4 ≤ 2 / ↑N ^ 3"
+      },
+      "BrownianWinding.inverseSquareTail_scaled_error": {
+        "ok": true,
+        "module": "BrownianWinding.MeanEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.inverseSquareTail_scaled_error : ∀ (N : ℕ),\n  1 ≤ N → |↑N * ∑' (m : ℕ), 1 / ↑(m + N) ^ 2 - 1 - 1 / (2 * ↑N)| ≤ 1 / ↑N ^ 2"
+      },
+      "BrownianWinding.logPowerCubicTail_bound": {
+        "ok": true,
+        "module": "BrownianWinding.MeanEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.logPowerCubicTail_bound : ∃ C,\n  0 < C ∧\n    ∀ (N : ℕ),\n      3 ≤ N →\n        (Summable fun m => Real.log ↑(m + N) ^ 13 / ↑(m + N) ^ 3) ∧\n          ∑' (m : ℕ), Real.log ↑(m + N) ^ 13 / ↑(m + N) ^ 3 ≤ C * Real.log ↑N ^ 13 / ↑N ^ 2"
+      },
+      "BrownianWinding.cumulative_mean_error_of_level_mean_error": {
+        "ok": true,
+        "module": "BrownianWinding.MeanEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.cumulative_mean_error_of_level_mean_error : ∀ (mean : ℕ → ℝ) (N : ℕ),\n  1 ≤ N →\n    ∀ (C : ℝ),\n      0 ≤ C →\n        (∀ (k : ℕ), N ≤ k → |mean k - 1 / ↑k ^ 2| ≤ C / ↑k ^ 4) →\n          |↑N * ∑' (m : ℕ), mean (m + N) - 1 - 1 / (2 * ↑N)| ≤ (2 * C + 1) / ↑N ^ 2"
+      },
+      "BrownianWinding.normalizedIncrementShift_mem": {
+        "ok": true,
+        "module": "BrownianWinding.AngularShift",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.normalizedIncrementShift_mem : ∀ {q : ℝ},\n  -1 / 2 ≤ q ∧ q ≤ 1 / 2 →\n    0 ≤ BrownianWinding.normalizedIncrementShift q ∧ BrownianWinding.normalizedIncrementShift q < 1"
+      },
+      "BrownianWinding.normalizedIncrementShift_reflect": {
+        "ok": true,
+        "module": "BrownianWinding.AngularShift",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.normalizedIncrementShift_reflect : ∀ {q : ℝ},\n  q ≠ 0 → BrownianWinding.normalizedIncrementShift q + BrownianWinding.normalizedIncrementShift (-q) = 1"
+      },
+      "BrownianWinding.increment_sector_iff_index": {
+        "ok": true,
+        "module": "BrownianWinding.AngularShift",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.increment_sector_iff_index : ∀ {n k : ℤ} {q : ℝ},\n  -1 / 2 ≤ q ∧ q ≤ 1 / 2 → (↑n ≤ ↑k + q ∧ ↑k + q < ↑n + 1 ↔ k = n + if 0 ≤ q then 0 else 1)"
+      },
+      "BrownianWinding.increment_sector_index_abs_ge_two": {
+        "ok": true,
+        "module": "BrownianWinding.AngularShift",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.increment_sector_index_abs_ge_two : ∀ {n : ℤ}, 3 ≤ |n| → ∀ (q : ℝ), 2 ≤ |n + if 0 ≤ q then 0 else 1|"
+      },
+      "BrownianWinding.volume_chordLine_zero": {
+        "ok": true,
+        "module": "BrownianWinding.ChordReflection",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.volume_chordLine_zero : ∀ {z : ℂ}, z ≠ 0 → MeasureTheory.MeasureSpace.volume ↑(ℝ ∙ z) = 0"
+      },
+      "BrownianWinding.normalizedEndpointAngle_reflect": {
+        "ok": true,
+        "module": "BrownianWinding.ChordReflection",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.normalizedEndpointAngle_reflect : ∀ {z y : ℂ} (hz : z ≠ 0),\n  y ∉ ℝ ∙ z →\n    BrownianWinding.normalizedEndpointAngle z ((BrownianWinding.chordReflection z hz) y) =\n      -BrownianWinding.normalizedEndpointAngle z y"
+      },
+      "BrownianWinding.integral_weight_mul_endpointAngle_zero": {
+        "ok": true,
+        "module": "BrownianWinding.ChordReflection",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_weight_mul_endpointAngle_zero : ∀ {z : ℂ} (hz : z ≠ 0) (w : ℂ → ℝ),\n  (∀ᵐ (y : ℂ), w ((BrownianWinding.chordReflection z hz) y) = w y) →\n    ∫ (y : ℂ), w y * BrownianWinding.normalizedEndpointAngle z y = 0"
+      },
+      "BrownianWinding.integral_weight_mul_incrementShift": {
+        "ok": true,
+        "module": "BrownianWinding.ChordReflection",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_weight_mul_incrementShift : ∀ {z : ℂ} (hz : z ≠ 0) (w : ℂ → ℝ),\n  (∀ᵐ (y : ℂ), w ((BrownianWinding.chordReflection z hz) y) = w y) →\n    MeasureTheory.Integrable\n        (fun y => w y * BrownianWinding.normalizedIncrementShift (BrownianWinding.normalizedEndpointAngle z y))\n        MeasureTheory.MeasureSpace.volume →\n      ∫ (y : ℂ), w y * BrownianWinding.normalizedIncrementShift (BrownianWinding.normalizedEndpointAngle z y) =\n        1 / 2 * ∫ (y : ℂ), w y"
+      },
+      "BrownianWinding.cumulativeSector_eq_iUnion_chord": {
+        "ok": true,
+        "module": "BrownianWinding.CumulativeArea",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.cumulativeSector_eq_iUnion_chord : ∀ (w : BrownianWinding.PlanarPath) (N : ℕ),\n  BrownianWinding.cumulativeSector w N = ⋃ m, BrownianWinding.sector BrownianWinding.Convention.chord w ↑(m + N)"
+      },
+      "BrownianWinding.cumulativeArea_eq_tsum_sectorArea": {
+        "ok": true,
+        "module": "BrownianWinding.CumulativeArea",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.cumulativeArea_eq_tsum_sectorArea : ∀ {w : BrownianWinding.PlanarPath} (N : ℕ),\n  (∀ (m : ℕ), MeasurableSet (BrownianWinding.sector BrownianWinding.Convention.chord w ↑(m + N))) →\n    MeasureTheory.MeasureSpace.volume (BrownianWinding.cumulativeSector w N) ≠ ⊤ →\n      BrownianWinding.cumulativeArea w N =\n        ∑' (m : ℕ), BrownianWinding.sectorArea BrownianWinding.Convention.chord w ↑(m + N)"
+      },
+      "BrownianWinding.cumulativeArea_mean_estimate_of_level_means": {
+        "ok": true,
+        "module": "BrownianWinding.CumulativeArea",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.cumulativeArea_mean_estimate_of_level_means : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath)\n  (N : ℕ),\n  1 ≤ N →\n    ∀ (C : ℝ),\n      0 ≤ C →\n        (∀ᵐ (w : BrownianWinding.PlanarPath) ∂μ,\n            (∀ (m : ℕ), MeasurableSet (BrownianWinding.sector BrownianWinding.Convention.chord w ↑(m + N))) ∧\n              MeasureTheory.MeasureSpace.volume (BrownianWinding.cumulativeSector w N) ≠ ⊤) →\n          (∀ (m : ℕ),\n              MeasureTheory.Integrable (fun w => BrownianWinding.sectorArea BrownianWinding.Convention.chord w ↑(m + N))\n                μ) →\n            (Summable fun m =>\n                ∫ (w : BrownianWinding.PlanarPath),\n                  BrownianWinding.sectorArea BrownianWinding.Convention.chord w ↑(m + N) ∂μ) →\n              (∀ (k : ℕ),\n                  N ≤ k →\n                    |2 * Real.pi *\n                            ∫ (w : BrownianWinding.PlanarPath),\n                              BrownianWinding.sectorArea BrownianWinding.Convention.chord w ↑k ∂μ -\n                          1 / ↑k ^ 2| ≤\n                      C / ↑k ^ 4) →\n                |2 * Real.pi * ↑N * ∫ (w : BrownianWinding.PlanarPath), BrownianWinding.cumulativeArea w N ∂μ - 1 -\n                      1 / (2 * ↑N)| ≤\n                  (2 * C + 1) / ↑N ^ 2"
+      },
+      "BrownianWinding.heatKernel": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.heatKernel : ℝ → ℂ → ℂ → ℝ"
+      },
+      "BrownianWinding.bridgeU": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeU : ℝ → ℂ → ℂ → ℂ → ℝ"
+      },
+      "BrownianWinding.bridgePhi": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgePhi : ℂ → ℂ → ℂ → ℝ"
+      },
+      "BrownianWinding.besselKZero": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.besselKZero : ℝ → ℝ"
+      },
+      "BrownianWinding.bridgeCoefficient": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeCoefficient : ℝ → ℂ → ℂ → ℂ → ℝ"
+      },
+      "BrownianWinding.windingKernel": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.windingKernel : ℝ → ℝ → ℝ"
+      },
+      "BrownianWinding.windingKernel_bounds": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.windingKernel_bounds : ∀ {θ : ℝ},\n  3 * Real.pi ≤ |θ| →\n    ∀ (s : ℝ),\n      |BrownianWinding.windingKernel θ s| ≤ 32 / θ ^ 2 ∧\n        |BrownianWinding.windingKernel θ s - 1 / θ ^ 2| ≤ 512 * (1 + s ^ 2) / θ ^ 4"
+      },
+      "BrownianWinding.exp_mul_besselKZero_le": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.exp_mul_besselKZero_le : ∀ {u : ℝ},\n  0 < u → Real.exp u * BrownianWinding.besselKZero u ≤ 3 + BrownianWinding.logPlus (1 / u)"
+      },
+      "BrownianWinding.besselKZero_weighted_bound": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.besselKZero_weighted_bound : ∃ C,\n  0 < C ∧\n    ∀ (u : ℝ),\n      0 < u →\n        ∫ (s : ℝ) in Set.Ioi 0, (1 + s ^ 2) * Real.exp (-u * Real.cosh s) ≤\n          C * (1 + BrownianWinding.logPlus (1 / u) ^ 2) * BrownianWinding.besselKZero u"
+      },
+      "BrownianWinding.bridgeCoefficient_eq_occupation_density": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridgeCoefficient_eq_occupation_density : ∀ {h : ℝ} {x z y : ℂ},\n  0 < h →\n    y ∉ segment ℝ x z →\n      BrownianWinding.bridgeCoefficient h x z y =\n        1 / (2 * Real.pi) *\n          ∫ (s : ℝ) in Set.Ioo 0 h,\n            BrownianWinding.heatKernel s x y * BrownianWinding.heatKernel (h - s) y z / BrownianWinding.heatKernel h x z"
+      },
+      "BrownianWinding.integral_bridgeCoefficient": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_bridgeCoefficient : ∀ {h : ℝ},\n  0 < h → ∀ (x z : ℂ), ∫ (y : ℂ), BrownianWinding.bridgeCoefficient h x z y = h / (2 * Real.pi)"
+      },
+      "BrownianWinding.bridgeCoefficient_endpoint_log_bound": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeCoefficient_endpoint_log_bound : ∃ C,\n  0 < C ∧\n    ∀ (h : ℝ) (x z y : ℂ),\n      0 < h →\n        y ∉ segment ℝ x z →\n          BrownianWinding.bridgeCoefficient h x z y ≤\n            C * (1 + BrownianWinding.logPlus (√h / ‖y - x‖) + BrownianWinding.logPlus (√h / ‖y - z‖))"
+      },
+      "BrownianWinding.bridgeCoefficient_small_set_bound": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeCoefficient_small_set_bound : ∃ C,\n  0 < C ∧\n    ∀ (h : ℝ) (T : ℕ) (x z : Fin T → ℂ) (E : Set ℂ),\n      0 < h →\n        MeasurableSet E →\n          MeasureTheory.MeasureSpace.volume E ≠ ⊤ →\n            have α := (MeasureTheory.MeasureSpace.volume E).toReal;\n            ∫ (y : ℂ) in E, ∑ i, BrownianWinding.bridgeCoefficient h (x i) (z i) y ≤\n              C * ↑T * α * (1 + BrownianWinding.logPlus (Real.pi * h / α))"
+      },
+      "BrownianWinding.bridgeCoefficient_log_weighted_bound": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeCoefficient_log_weighted_bound : ∃ C,\n  0 < C ∧\n    ∀ (h : ℝ) (x z : ℂ),\n      0 < h →\n        ∫ (y : ℂ),\n            BrownianWinding.bridgeCoefficient h x z y *\n              (1 + BrownianWinding.logPlus (1 / BrownianWinding.bridgeU h x z y) ^ 2) ≤\n          C * h"
+      },
+      "BrownianWinding.liftedEndpointLaw_eq_density": {
+        "ok": true,
+        "module": "BrownianWinding.External.BridgeDensity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.liftedEndpointLaw_eq_density : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ} {x y : ℂ},\n      0 < h →\n        x ≠ y →\n          MeasureTheory.Measure.map\n              (fun w =>\n                have path := { toFun := fun t => x + (BrownianWinding.motionPath h w) t, continuous_toFun := ⋯ };\n                (‖path 1 - y‖, BrownianWinding.angularIncrement path y))\n              μ =\n            MeasureTheory.MeasureSpace.volume.withDensity fun p =>\n              if 0 < p.1 then ENNReal.ofReal (p.1 * BrownianWinding.liftedEndpointDensity h ‖x - y‖ p.1 p.2) else 0"
+      },
+      "BrownianWinding.yorPhi_sub_eq_two_kernel_integral": {
+        "ok": true,
+        "module": "BrownianWinding.YorReduction",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.yorPhi_sub_eq_two_kernel_integral : ∀ {u θ : ℝ},\n  0 < u →\n    θ - Real.pi ≠ 0 →\n      θ + Real.pi ≠ 0 →\n        BrownianWinding.External.yorPhi u (θ - Real.pi) - BrownianWinding.External.yorPhi u (θ + Real.pi) =\n          2 * ∫ (s : ℝ) in Set.Ioi 0, Real.exp (-u * Real.cosh s) * BrownianWinding.windingKernel θ s"
+      },
+      "BrownianWinding.continuousOn_angularIncrement": {
+        "ok": true,
+        "module": "BrownianWinding.PathContinuity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.continuousOn_angularIncrement : ContinuousOn (fun q => BrownianWinding.angularIncrement q.1 q.2)\n  BrownianWinding.AdmissiblePoint"
+      },
+      "BrownianWinding.measurable_angularIncrement_joint": {
+        "ok": true,
+        "module": "BrownianWinding.PathContinuity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.measurable_angularIncrement_joint : Measurable fun p => BrownianWinding.angularIncrement p.1 p.2"
+      },
+      "BrownianWinding.measurable_sectorArea": {
+        "ok": true,
+        "module": "BrownianWinding.PathContinuity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.measurable_sectorArea : ∀ (c : BrownianWinding.Convention) (n : ℤ),\n  Measurable fun w => BrownianWinding.sectorArea c w n"
+      },
+      "BrownianWinding.measurable_cumulativeArea": {
+        "ok": true,
+        "module": "BrownianWinding.PathContinuity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.measurable_cumulativeArea : ∀ (N : ℕ), Measurable fun w => BrownianWinding.cumulativeArea w N"
+      },
+      "BrownianWinding.bridgeCoefficient_chordReflection_ae": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeReflection",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeCoefficient_chordReflection_ae : ∀ (h : ℝ) {z : ℂ} (hz : z ≠ 0),\n  ∀ᵐ (y : ℂ),\n    BrownianWinding.bridgeCoefficient h 0 z ((BrownianWinding.chordReflection z hz) y) =\n      BrownianWinding.bridgeCoefficient h 0 z y"
+      },
+      "BrownianWinding.integral_coefficient_mul_endpointAngle_zero": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeReflection",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.integral_coefficient_mul_endpointAngle_zero : ∀ (h : ℝ) {z : ℂ},\n  z ≠ 0 → ∫ (y : ℂ), BrownianWinding.bridgeCoefficient h 0 z y * BrownianWinding.normalizedEndpointAngle z y = 0"
+      },
+      "BrownianWinding.integral_coefficient_mul_incrementShift": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeReflection",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_coefficient_mul_incrementShift : ∀ {h : ℝ},\n  0 < h →\n    ∀ {z : ℂ},\n      z ≠ 0 →\n        ∫ (y : ℂ),\n            BrownianWinding.bridgeCoefficient h 0 z y *\n              BrownianWinding.normalizedIncrementShift (BrownianWinding.normalizedEndpointAngle z y) =\n          h / (4 * Real.pi)"
+      },
+      "BrownianWinding.integral_wiener_disintegrate_terminal": {
+        "ok": true,
+        "module": "BrownianWinding.TerminalBridgeIntegral",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_wiener_disintegrate_terminal : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (F : BrownianWinding.PlanarPath → ℝ),\n      Measurable F →\n        MeasureTheory.Integrable F μ →\n          ∫ (w : BrownianWinding.PlanarPath), F w ∂μ =\n            ∫ (z : ℂ),\n              ∫ (v : BrownianWinding.PlanarPath),\n                F v ∂BrownianWinding.bridgeLaw μ 1 0 z ∂BrownianWinding.gaussianIncrement 1"
+      },
+      "BrownianWinding.bridgeLaw_eval_marginal": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeMarginal",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridgeLaw_eval_marginal : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ},\n      0 ≤ h →\n        ∀ (x z : ℂ) (t : ↑unitInterval),\n          MeasureTheory.Measure.map (fun w => w t) (BrownianWinding.bridgeLaw μ h x z) =\n            MeasureTheory.Measure.map (fun u => (1 - ↑t) • x + ↑t • z + u)\n              (BrownianWinding.gaussianIncrement (h * ↑t * (1 - ↑t)).toNNReal)"
+      },
+      "BrownianWinding.gaussianIncrement_density": {
+        "ok": true,
+        "module": "BrownianWinding.GaussianHeatDensity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.gaussianIncrement_density : ∀ (v : NNReal),\n  v ≠ 0 →\n    BrownianWinding.gaussianIncrement v =\n      MeasureTheory.MeasureSpace.volume.withDensity fun y =>\n        ENNReal.ofReal (BrownianWinding.planarGaussianDensity (↑v) 0 y)"
+      },
+      "BrownianWinding.bridgeLaw_eval_density": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeMarginalDensity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridgeLaw_eval_density : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ},\n      0 < h →\n        ∀ (x z : ℂ) (t : ↑unitInterval),\n          0 < ↑t →\n            ↑t < 1 →\n              MeasureTheory.Measure.map (fun w => w t) (BrownianWinding.bridgeLaw μ h x z) =\n                MeasureTheory.MeasureSpace.volume.withDensity fun y =>\n                  ENNReal.ofReal (BrownianWinding.planarGaussianDensity (h * ↑t * (1 - ↑t)) ((1 - ↑t) • x + ↑t • z) y)"
+      },
+      "BrownianWinding.bridgeLaw_eval_transitionDensity": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeDensityHeatRatio",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridgeLaw_eval_transitionDensity : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ},\n      0 < h →\n        ∀ (x z : ℂ) (t : ↑unitInterval),\n          0 < ↑t →\n            ↑t < 1 →\n              MeasureTheory.Measure.map (fun w => w t) (BrownianWinding.bridgeLaw μ h x z) =\n                MeasureTheory.MeasureSpace.volume.withDensity fun y =>\n                  ENNReal.ofReal\n                    (BrownianWinding.heatKernel (h * ↑t) x y * BrownianWinding.heatKernel (h - h * ↑t) y z /\n                      BrownianWinding.heatKernel h x z)"
+      },
+      "BrownianWinding.pi_normalizeRestrict_event_error": {
+        "ok": true,
+        "module": "BrownianWinding.ConfinementGeneric",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.pi_normalizeRestrict_event_error : ∀ {ι : Type u_1} [inst : Fintype ι] {Ω : ι → Type u_2}\n  [inst_1 : (i : ι) → MeasurableSpace (Ω i)] (μ : (i : ι) → MeasureTheory.Measure (Ω i))\n  [∀ (i : ι), MeasureTheory.IsProbabilityMeasure (μ i)] (E : (i : ι) → Set (Ω i)),\n  (∀ (i : ι), MeasurableSet (E i)) →\n    (∀ (i : ι), (μ i) (E i) ≠ 0) →\n      ∀ {A : Set ((i : ι) → Ω i)},\n        MeasurableSet A →\n          |(MeasureTheory.Measure.pi μ).real A -\n                (MeasureTheory.Measure.pi fun i => ((μ i) (E i))⁻¹ • (μ i).restrict (E i)).real A| ≤\n            ∑ i, (μ i).real (E i)ᶜ"
+      },
+      "BrownianWinding.bridgeWindingMass_eq_kernel": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridgeWindingMass_eq_kernel : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ} {x z y : ℂ},\n      0 < h →\n        y ∉ segment ℝ x z →\n          ∀ {k : ℤ},\n            k ≠ 0 →\n              BrownianWinding.bridgeWindingMass μ h x z y k =\n                2 * Real.exp (-BrownianWinding.bridgeU h x z y * Real.cos (BrownianWinding.bridgePhi x z y)) *\n                  ∫ (s : ℝ) in Set.Ioi 0,\n                    Real.exp (-BrownianWinding.bridgeU h x z y * Real.cosh s) *\n                      BrownianWinding.windingKernel (2 * Real.pi * ↑k + BrownianWinding.bridgePhi x z y) s"
+      },
+      "BrownianWinding.bridgeWindingMass_uniform_expansion": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeWindingMass_uniform_expansion : ∃ C,\n  0 < C ∧\n    ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n      BrownianWinding.IsPlanarWienerLaw μ →\n        ∀ (h : ℝ) (x z y : ℂ) (k : ℤ),\n          0 < h →\n            y ∉ segment ℝ x z →\n              2 ≤ k.natAbs →\n                have p := BrownianWinding.bridgeWindingMass μ h x z y k;\n                have c := BrownianWinding.bridgeCoefficient h x z y;\n                have u := BrownianWinding.bridgeU h x z y;\n                have φ := BrownianWinding.bridgePhi x z y;\n                have a := ↑k;\n                |p - c / (a + φ / (2 * Real.pi)) ^ 2| ≤ C * c * (1 + BrownianWinding.logPlus (1 / u) ^ 2) / a ^ 4 ∧\n                  |p - c / a ^ 2| ≤ C * c / a ^ 2 * (1 / |a| + (1 + BrownianWinding.logPlus (1 / u) ^ 2) / a ^ 2) ∧\n                    p ≤ C * c / a ^ 2 ∧ c ≤ C * (1 + BrownianWinding.logPlus (1 / u))"
+      },
+      "BrownianWinding.wiener_terminal_law": {
+        "ok": true,
+        "module": "BrownianWinding.EndpointLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.wiener_terminal_law : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ → MeasureTheory.Measure.map (fun w => w 1) μ = BrownianWinding.gaussianIncrement 1"
+      },
+      "BrownianWinding.ae_wiener_terminal_ne_zero": {
+        "ok": true,
+        "module": "BrownianWinding.EndpointLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.ae_wiener_terminal_ne_zero : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ → ∀ᵐ (w : BrownianWinding.PlanarPath) ∂μ, w 1 ≠ 0"
+      },
+      "BrownianWinding.integral_wiener_eq_terminal_bridge_integral": {
+        "ok": true,
+        "module": "BrownianWinding.EndpointLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_wiener_eq_terminal_bridge_integral : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ProbabilityTheory.IndepFun (fun w => w 1) (BrownianWinding.bridgePath 1 0 0) μ →\n      ∀ (F : BrownianWinding.PlanarPath → ℝ),\n        Measurable F →\n          MeasureTheory.Integrable F μ →\n            ∫ (w : BrownianWinding.PlanarPath), F w ∂μ =\n              ∫ (z : ℂ),\n                ∫ (v : BrownianWinding.PlanarPath),\n                  F v ∂BrownianWinding.bridgeLaw μ 1 0 z ∂BrownianWinding.gaussianIncrement 1"
+      },
+      "BrownianWinding.gaussianIncrement_covariance": {
+        "ok": true,
+        "module": "BrownianWinding.EndpointIndependence",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.gaussianIncrement_covariance : ∀ (v : NNReal) (L M : StrongDual ℝ ℂ),\n  ProbabilityTheory.covariance (⇑L) (⇑M) (BrownianWinding.gaussianIncrement v) =\n    ↑v * (L 1 * M 1 + L Complex.I * M Complex.I)"
+      },
+      "BrownianWinding.wiener_isGaussianProcess": {
+        "ok": true,
+        "module": "BrownianWinding.EndpointIndependence",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.wiener_isGaussianProcess : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ → ProbabilityTheory.IsGaussianProcess (fun t w => w t) μ"
+      },
+      "BrownianWinding.wiener_terminal_residual_covariance_zero": {
+        "ok": true,
+        "module": "BrownianWinding.EndpointIndependence",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.wiener_terminal_residual_covariance_zero : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (t : ↑unitInterval) (L M : StrongDual ℝ ℂ),\n      ProbabilityTheory.covariance (fun w => L (w 1)) (fun w => M ((BrownianWinding.bridgePath 1 0 0 w) t)) μ = 0"
+      },
+      "BrownianWinding.wiener_terminal_indep_pinnedResidual": {
+        "ok": true,
+        "module": "BrownianWinding.EndpointIndependence",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.wiener_terminal_indep_pinnedResidual : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ → ProbabilityTheory.IndepFun (fun w => w 1) (BrownianWinding.bridgePath 1 0 0) μ"
+      },
+      "BrownianWinding.integerAtom": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJump",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integerAtom : {Ω : Type u_1} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → (Ω → ℤ) → ℤ → ℝ"
+      },
+      "BrownianWinding.AtomTailBounds": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJump",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.AtomTailBounds : {m : ℕ} → (Fin m → ℤ → ℝ) → (Fin m → ℝ) → ℝ → ℝ → Prop"
+      },
+      "BrownianWinding.oneBigJump_dominant_unique": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJump",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.oneBigJump_dominant_unique : ∀ {m : ℕ} (x : Fin m → ℤ) (v : ℤ),\n  0 < |↑v| →\n    ∑ i, x i = v →\n      ∀ (i j : Fin m), BrownianWinding.otherAbsSum x i ≤ |↑v| / 4 → BrownianWinding.otherAbsSum x j ≤ |↑v| / 4 → i = j"
+      },
+      "BrownianWinding.oneBigJump_exists_large_pair": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJump",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.oneBigJump_exists_large_pair : ∀ {m : ℕ} (x : Fin m → ℤ) (v : ℤ),\n  0 < |↑v| →\n    ∑ i, x i = v →\n      (∀ (i : Fin m), |↑v| / 4 < BrownianWinding.otherAbsSum x i) →\n        ∃ i j, i ≠ j ∧ |↑v| ≤ ↑m * |↑(x i)| ∧ |↑v| < 4 * ↑m * |↑(x j)|"
+      },
+      "BrownianWinding.exactSum_given_countable_rest": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJump",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.exactSum_given_countable_rest : ∀ {Ω : Type u_1} {β : Type u_2} [inst : MeasurableSpace Ω]\n  [inst_1 : MeasurableSpace β] [MeasurableSingletonClass β] [Countable β] {μ : MeasureTheory.Measure Ω} {X : Ω → ℤ}\n  {Y : Ω → β},\n  Measurable X →\n    Measurable Y →\n      ProbabilityTheory.IndepFun X Y μ →\n        ∀ (f : β → ℤ) (E : Set β) (v : ℤ),\n          μ {ω | X ω + f (Y ω) = v ∧ Y ω ∈ E} = ∑' (y : ↑E), μ (X ⁻¹' {v - f ↑y}) * μ (Y ⁻¹' {↑y})"
+      },
+      "BrownianWinding.oneBigJump_split_probability": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJump",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.oneBigJump_split_probability : ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω]\n  {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {m : ℕ} {X : Fin m → Ω → ℤ},\n  (∀ (i : Fin m), Measurable (X i)) →\n    ∀ {v : ℤ},\n      0 < |↑v| →\n        ∃ R,\n          0 ≤ R ∧\n            BrownianWinding.sumAtom μ X v = ∑ i, μ.real (BrownianWinding.dominantAtomSet X v i) + R ∧\n              R ≤ ∑ i, ∑ j ∈ Finset.univ.erase i, μ.real (BrownianWinding.twoLargeAtomsSet X v i j)"
+      },
+      "BrownianWinding.oneBigJump_remainder_le": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJump",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.oneBigJump_remainder_le : ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure μ] {m : ℕ} {X : Fin m → Ω → ℤ},\n  (∀ (i : Fin m), Measurable (X i)) →\n    ProbabilityTheory.iIndepFun X μ →\n      ∀ {c : Fin m → ℝ} {C₀ L : ℝ},\n        BrownianWinding.AtomTailBounds (fun i => BrownianWinding.integerAtom μ (X i)) c C₀ L →\n          ∀ {v : ℤ},\n            Max.max (8 * ↑m) 8 ≤ |↑v| →\n              ∃ R,\n                0 ≤ R ∧\n                  BrownianWinding.sumAtom μ X v = ∑ i, μ.real (BrownianWinding.dominantAtomSet X v i) + R ∧\n                    R ≤ 16 * Max.max C₀ 0 ^ 2 * ↑m ^ 3 * (∑ i, c i) ^ 2 / |↑v| ^ 3"
+      },
+      "BrownianWinding.oneBigJump": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJump",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.oneBigJump : ∀ (C₀ : ℝ),\n  ∃ K,\n    0 < K ∧\n      ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ]\n        {m : ℕ} (X : Fin m → Ω → ℤ),\n        (∀ (i : Fin m), Measurable (X i)) →\n          ProbabilityTheory.iIndepFun X μ →\n            ∀ (c : Fin m → ℝ) (L : ℝ),\n              BrownianWinding.AtomTailBounds (fun i => BrownianWinding.integerAtom μ (X i)) c C₀ L →\n                ∀ (v : ℤ),\n                  Max.max (8 * ↑m) 8 ≤ |↑v| →\n                    have Cstar := ∑ i, c i;\n                    |BrownianWinding.sumAtom μ X v - Cstar / ↑v ^ 2| ≤\n                      K * Cstar / ↑v ^ 2 * ((1 + ↑m + Cstar * Real.log |↑v| + ↑m ^ 3 * Cstar) / |↑v| + L ^ 2 / ↑v ^ 2)"
+      },
+      "BrownianWinding.oneBigJumpAtLogScale": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJump",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.oneBigJumpAtLogScale : ∀ (C₀ D : ℝ),\n  ∃ K,\n    0 < K ∧\n      ∃ N,\n        3 ≤ N ∧\n          ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n            [MeasureTheory.IsProbabilityMeasure μ] {m : ℕ} (X : Fin m → Ω → ℤ),\n            (∀ (i : Fin m), Measurable (X i)) →\n              ProbabilityTheory.iIndepFun X μ →\n                ∀ (c : Fin m → ℝ) (L : ℝ),\n                  BrownianWinding.AtomTailBounds (fun i => BrownianWinding.integerAtom μ (X i)) c C₀ L →\n                    ∀ (n : ℕ),\n                      N ≤ n →\n                        ∀ (v : ℤ),\n                          ↑m ≤ D * Real.log ↑n ^ 3 →\n                            L ≤ D * Real.log ↑n →\n                              ||↑v| - ↑n| ≤ D * Real.log ↑n ^ 2 + 1 →\n                                have Cstar := ∑ i, c i;\n                                Cstar ≤ Max.max C₀ 0 * Max.max D 0 ^ 2 * Real.log ↑n ^ 4 ∧\n                                  |BrownianWinding.sumAtom μ X v - Cstar / ↑n ^ 2| ≤\n                                    K * Cstar * Real.log ↑n ^ 13 / ↑n ^ 3"
+      },
+      "BrownianWinding.measureReal_abs_tail_le": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJumpTail",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.measureReal_abs_tail_le : ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsFiniteMeasure μ] {X : Ω → ℤ},\n  Measurable X →\n    ∀ {a : ℝ},\n      0 ≤ a →\n        (∀ (k : ℤ), 2 ≤ |↑k| → μ.real {ω | X ω = k} ≤ a / ↑k ^ 2) →\n          ∀ {t : ℝ}, 2 ≤ t → μ.real {ω | t < |↑(X ω)|} ≤ 4 * a / t"
+      },
+      "BrownianWinding.truncated_abs_moment_le": {
+        "ok": true,
+        "module": "BrownianWinding.LocalJumpTail",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.truncated_abs_moment_le : ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure μ] {X : Ω → ℤ},\n  Measurable X →\n    ∀ {a : ℝ},\n      0 ≤ a →\n        (∀ (k : ℤ), 2 ≤ |↑k| → μ.real {ω | X ω = k} ≤ a / ↑k ^ 2) →\n          ∀ {t : ℝ},\n            1 ≤ t →\n              MeasureTheory.IntegrableOn (fun ω => |↑(X ω)|) {ω | |↑(X ω)| ≤ t} μ ∧\n                ∫ (ω : Ω) in {ω | |↑(X ω)| ≤ t}, |↑(X ω)| ∂μ ≤ 1 + 2 * a * (1 + Real.log t)"
+      },
+      "BrownianWinding.meshSize": {
+        "ok": true,
+        "module": "BrownianWinding.MeshCore",
+        "axioms": [
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.meshSize : ℕ → ℕ"
+      },
+      "BrownianWinding.meshPolygon": {
+        "ok": true,
+        "module": "BrownianWinding.MeshCore",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshPolygon : {n : ℕ} → BrownianWinding.Vertices n → BrownianWinding.PlanarPath"
+      },
+      "BrownianWinding.polygonTube": {
+        "ok": true,
+        "module": "BrownianWinding.MeshCore",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.polygonTube : {n : ℕ} → BrownianWinding.Vertices n → Set ℂ"
+      },
+      "BrownianWinding.GoodMesh": {
+        "ok": true,
+        "module": "BrownianWinding.MeshCore",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.GoodMesh : {n : ℕ} → ℝ → ℝ → BrownianWinding.Vertices n → Prop"
+      },
+      "BrownianWinding.goodMeshProbability": {
+        "ok": true,
+        "module": "BrownianWinding.Mesh",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.goodMeshProbability : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (β : ℝ),\n      0 < β →\n        ∃ κ > 0,\n          ∃ C > 0,\n            ∀ (n : ℕ),\n              3 ≤ n →\n                ∀ (loop : Bool),\n                  have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n                  ∃ E,\n                    MeasurableSet E ∧\n                      P ((fun w => BrownianWinding.meshVertices w n) ⁻¹' E)ᶜ ≤ ENNReal.ofReal (C * ↑n ^ (-β)) ∧\n                        ∀ z ∈ E, BrownianWinding.GoodMesh κ C z"
+      },
+      "BrownianWinding.meshBridgeExit": {
+        "ok": true,
+        "module": "BrownianWinding.MeshBridgeExit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.meshBridgeExit : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∃ C > 0,\n      ∀ {n : ℕ},\n        3 ≤ n →\n          ∀ {κ : ℝ},\n            0 < κ →\n              ∀ {B : ℝ} {z : BrownianWinding.Vertices n},\n                BrownianWinding.GoodMesh κ B z →\n                  ∀ (i : Fin (BrownianWinding.meshSize n)),\n                    (BrownianWinding.meshBridgeLaw μ z i)\n                        (BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i))ᶜ ≤\n                      ENNReal.ofReal (C * Real.exp (-BrownianWinding.meshRange κ n ^ 2 / C))"
+      },
+      "BrownianWinding.confinedConditionalMean": {
+        "ok": true,
+        "module": "BrownianWinding.Mesh",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.confinedConditionalMean : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (B : ℝ),\n      0 < B →\n        ∃ κ₀ > 0,\n          ∀ (κ : ℝ),\n            κ₀ ≤ κ →\n              ∃ C > 0,\n                ∀ (k : ℤ),\n                  3 ≤ k.natAbs →\n                    ∀ (z : BrownianWinding.Vertices k.natAbs),\n                      BrownianWinding.GoodMesh κ B z →\n                        ∀ (c : BrownianWinding.Convention),\n                          |2 * Real.pi * ↑k ^ 2 * BrownianWinding.confinedAreaMean μ κ z c k - 1| ≤\n                            C * BrownianWinding.sectorRate k.natAbs"
+      },
+      "BrownianWinding.confinedConcentration": {
+        "ok": true,
+        "module": "BrownianWinding.ConfinedConcentration",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.confinedConcentration : ∀ {k : ℤ},\n  3 ≤ k.natAbs →\n    ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n      BrownianWinding.IsPlanarWienerLaw μ →\n        ∀ {κ B : ℝ},\n          0 < κ →\n            ∀ (z : BrownianWinding.Vertices k.natAbs),\n              BrownianWinding.GoodMesh κ B z →\n                ∀ (c : BrownianWinding.Convention) (a : ℝ),\n                  0 < a →\n                    (BrownianWinding.confinedProductLaw μ κ z)\n                        {w |\n                          a <\n                            |2 * Real.pi * ↑k ^ 2 *\n                                (BrownianWinding.sectorArea c (BrownianWinding.glueMesh z w) k -\n                                  BrownianWinding.confinedAreaMean μ κ z c k)|} ≤\n                      ENNReal.ofReal\n                        (2 *\n                          Real.exp\n                            (-(a ^ 2 * ↑(BrownianWinding.meshSize k.natAbs)) /\n                              (2 * Real.pi ^ 4 * ↑k ^ 4 * BrownianWinding.meshRange κ k.natAbs ^ 4)))"
+      },
+      "BrownianWinding.sectorArea_le_radius": {
+        "ok": true,
+        "module": "BrownianWinding.RadiusBound",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sectorArea_le_radius : ∀ (w : BrownianWinding.PlanarPath) (c : BrownianWinding.Convention) (n : ℤ),\n  2 ≤ n.natAbs →\n    0 ≤ BrownianWinding.sectorArea c w n ∧ BrownianWinding.sectorArea c w n ≤ Real.pi * BrownianWinding.pathRadius w ^ 2"
+      },
+      "BrownianWinding.mem_sector_iff_targetIndex": {
+        "ok": true,
+        "module": "BrownianWinding.GeometryCore",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.mem_sector_iff_targetIndex : ∀ (w : BrownianWinding.PlanarPath) (c : BrownianWinding.Convention)\n  (k : ℤ),\n  ∀ y ∉ BrownianWinding.pathTrace w,\n    y ∉ BrownianWinding.closingChord w →\n      (y ∈ BrownianWinding.sector c w k ↔ BrownianWinding.chordClosedIndex w y = BrownianWinding.targetIndex w c k y)"
+      },
+      "BrownianWinding.wernerTargetIndex_near": {
+        "ok": true,
+        "module": "BrownianWinding.GeometryCore",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wernerTargetIndex_near : ∀ (w : BrownianWinding.PlanarPath) (k : ℤ) (y : ℂ),\n  (BrownianWinding.targetIndex w BrownianWinding.Convention.werner k y - k).natAbs ≤ 1"
+      },
+      "BrownianWinding.sectorArea_moment_bound": {
+        "ok": true,
+        "module": "BrownianWinding.SectorAreaMoment",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sectorArea_moment_bound : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ p > 0,\n      ∃ C > 0,\n        ∀ (loop : Bool) (c : BrownianWinding.Convention) (k : ℤ),\n          2 ≤ k.natAbs →\n            have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n            MeasureTheory.MemLp (BrownianWinding.areaError c 1 k) (ENNReal.ofReal (2 * p)) P ∧\n              MeasureTheory.eLpNorm (BrownianWinding.areaError c 1 k) (ENNReal.ofReal (2 * p)) P ≤\n                ENNReal.ofReal (C * ↑k ^ 2)"
+      },
+      "BrownianWinding.confinedCoefficientMassEstimates": {
+        "ok": true,
+        "module": "BrownianWinding.ConfinedMeanIntegrated",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.confinedCoefficientMassEstimates : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (κ B : ℝ),\n      0 < κ →\n        0 < B →\n          ∃ C > 0,\n            ∃ N,\n              3 ≤ N ∧\n                ∀ (k : ℤ),\n                  N ≤ k.natAbs →\n                    ∀ (z : BrownianWinding.Vertices k.natAbs),\n                      BrownianWinding.GoodMesh κ B z →\n                        ∀ (η : ℝ),\n                          0 ≤ η →\n                            (∀ (i : Fin (BrownianWinding.meshSize k.natAbs)),\n                                (BrownianWinding.meshBridgeLaw μ z i)\n                                    (BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i))ᶜ ≤\n                                  ENNReal.ofReal η) →\n                              (∀ (i : Fin (BrownianWinding.meshSize k.natAbs)),\n                                  (BrownianWinding.meshBridgeLaw μ z i)\n                                      (BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i)) ≠\n                                    0) →\n                                have α := (MeasureTheory.MeasureSpace.volume (BrownianWinding.polygonTube z)).toReal;\n                                (∀ (c : BrownianWinding.Convention),\n                                    |2 * Real.pi * ↑k ^ 2 * BrownianWinding.confinedAreaMean μ κ z c k -\n                                          2 * Real.pi *\n                                            ∫ (y : ℂ) in (BrownianWinding.polygonTube z)ᶜ,\n                                              BrownianWinding.activeCoefficient κ z y| ≤\n                                      C *\n                                        (BrownianWinding.sectorRate k.natAbs +\n                                            ↑k ^ 2 * BrownianWinding.meshRange κ k.natAbs ^ 2 * η +\n                                          ↑k ^ 2 * α)) ∧\n                                  ∑ i,\n                                        ∫ (y : ℂ) in (BrownianWinding.confinementDisk κ z i)ᶜ,\n                                          BrownianWinding.bridgeCoefficient (BrownianWinding.meshStep k.natAbs)\n                                            (z i.castSucc) (z i.succ) y ≤\n                                      η / (2 * Real.pi) ∧\n                                    ↑k ^ 2 * α ≤ C * (1 / ↑k.natAbs ^ 33) * √(Real.log ↑k.natAbs) ∧\n                                      ↑(BrownianWinding.meshSize k.natAbs) * α *\n                                          (1 +\n                                            BrownianWinding.logPlus (Real.pi * BrownianWinding.meshStep k.natAbs / α)) ≤\n                                        C * (1 / ↑k.natAbs ^ 25) * Real.log ↑k.natAbs ^ (3 / 2)"
+      },
+      "BrownianWinding.gluedIndex_eq_sum": {
+        "ok": true,
+        "module": "BrownianWinding.GeometryCore",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.gluedIndex_eq_sum : ∀ {n : ℕ} {κ : ℝ} (z : BrownianWinding.Vertices n)\n  (w : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath),\n  (∀ (i : Fin (BrownianWinding.meshSize n)), (w i) 0 = z i.castSucc ∧ (w i) 1 = z i.succ) →\n    (∀ (i : Fin (BrownianWinding.meshSize n)), w i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i)) →\n      ∀ y ∉ BrownianWinding.polygonTube z,\n        y ∉ BrownianWinding.pathTrace (BrownianWinding.glueMesh z w) →\n          BrownianWinding.chordClosedIndex (BrownianWinding.glueMesh z w) y =\n            BrownianWinding.chordClosedIndex (BrownianWinding.meshPolygon z) y +\n              ∑ i, if y ∈ BrownianWinding.confinementDisk κ z i then BrownianWinding.chordClosedIndex (w i) y else 0"
+      },
+      "BrownianWinding.pointwiseConfinedSector": {
+        "ok": true,
+        "module": "BrownianWinding.ConfinedSectorAssembly",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.pointwiseConfinedSector : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (κ B : ℝ),\n      0 < κ →\n        0 < B →\n          ∃ C > 0,\n            ∃ N,\n              3 ≤ N ∧\n                ∀ (k : ℤ),\n                  N ≤ k.natAbs →\n                    ∀ (z : BrownianWinding.Vertices k.natAbs),\n                      BrownianWinding.GoodMesh κ B z →\n                        ∀ (η : ℝ),\n                          0 ≤ η →\n                            (∀ (i : Fin (BrownianWinding.meshSize k.natAbs)),\n                                (BrownianWinding.meshBridgeLaw μ z i)\n                                    (BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i))ᶜ ≤\n                                  ENNReal.ofReal η) →\n                              (∀ (i : Fin (BrownianWinding.meshSize k.natAbs)),\n                                  (BrownianWinding.meshBridgeLaw μ z i)\n                                      (BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i)) ≠\n                                    0) →\n                                ∀ y ∉ BrownianWinding.polygonTube z,\n                                  ∀ (c : BrownianWinding.Convention),\n                                    have p :=\n                                      ((BrownianWinding.confinedProductLaw μ κ z)\n                                          {w | y ∈ BrownianWinding.sector c (BrownianWinding.glueMesh z w) k}).toReal;\n                                    have a := BrownianWinding.activeCoefficient κ z y;\n                                    |p - a / ↑k ^ 2| ≤\n                                      C * BrownianWinding.sectorRate k.natAbs * a / ↑k ^ 2 +\n                                        ↑(BrownianWinding.overlapCount κ z y) * η"
+      },
+      "BrownianWinding.walkPotential_exponential_tail": {
+        "ok": true,
+        "module": "BrownianWinding.SampledWienerOccupation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.walkPotential_exponential_tail : ∀ (T : ℕ) (f : ℂ → ℝ),\n  Measurable f →\n    (∀ (z : ℂ), 0 ≤ f z ∧ f z ≤ 1) →\n      ∀ {U : ℝ},\n        0 < U →\n          (∀ (x : ℂ), BrownianWinding.walkPotential T f x ≤ U) →\n            ∀ (x : ℂ) (a : ℝ),\n              0 ≤ a →\n                (BrownianWinding.gaussianWalkLaw T)\n                    {v | 2 * U * a < ∑ j, f (BrownianWinding.gaussianWalkPosition x v ↑j)} ≤\n                  ENNReal.ofReal (2 * Real.exp (-a))"
+      },
+      "BrownianWinding.gaussianWalk_potential_bounds": {
+        "ok": true,
+        "module": "BrownianWinding.SampledWienerOccupation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.gaussianWalk_potential_bounds : ∃ C > 0,\n  ∀ (T : ℕ) (x y : ℂ) (b : ℝ),\n    1 ≤ b →\n      BrownianWinding.walkPotential T ((Metric.closedBall y b).indicator fun x => 1) x ≤ C * b ^ 2 * Real.log (↑T + 2) ∧\n        BrownianWinding.walkPotential T (fun z => BrownianWinding.inverseSquareTest (z - y)) x ≤\n          C * Real.log (↑T + 2) ^ 2"
+      },
+      "BrownianWinding.meshOverlapProbability": {
+        "ok": true,
+        "module": "BrownianWinding.MeshOverlapEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.meshOverlapProbability : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (β : ℝ),\n      0 < β →\n        ∃ κ > 0,\n          ∃ C > 0,\n            ∀ (n : ℕ),\n              3 ≤ n →\n                ∀ (loop : Bool),\n                  have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n                  P\n                      {w |\n                        ∃ y,\n                          C * Real.log ↑n ^ 3 <\n                            ↑(BrownianWinding.overlapCount κ (BrownianWinding.meshVertices w n) y)} ≤\n                    ENNReal.ofReal (C * ↑n ^ (-β))"
+      },
+      "BrownianWinding.meshOverlapProbability_uniform": {
+        "ok": true,
+        "module": "BrownianWinding.MeshOverlapEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.meshOverlapProbability_uniform : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (β : ℝ),\n      0 < β →\n        ∀ (κ : ℝ),\n          128 * (β + 10) ≤ κ →\n            ∃ C > 0,\n              ∀ (n : ℕ),\n                3 ≤ n →\n                  ∀ (loop : Bool),\n                    have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n                    P\n                        {w |\n                          ∃ y,\n                            C * Real.log ↑n ^ 3 <\n                              ↑(BrownianWinding.overlapCount κ (BrownianWinding.meshVertices w n) y)} ≤\n                      ENNReal.ofReal (C * ↑n ^ (-β))"
+      },
+      "BrownianWinding.gaussianAngle_secondMoment": {
+        "ok": true,
+        "module": "BrownianWinding.GaussianAngle",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.gaussianAngle_secondMoment : ∃ C > 0,\n  ∀ {h : NNReal},\n    0 < h →\n      ∀ (z y : ℂ),\n        z ≠ y →\n          ∫ (v : ℂ), ((z + v - y) / (z - y)).arg ^ 2 ∂BrownianWinding.gaussianIncrement h ≤\n            C * Min.min 1 (↑h / ‖z - y‖ ^ 2)"
+      },
+      "BrownianWinding.wiener_angularIncrement_condExp_bounds": {
+        "ok": true,
+        "module": "BrownianWinding.WienerAngularConditional",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wiener_angularIncrement_condExp_bounds : ∃ C > 0,\n  ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n    BrownianWinding.IsPlanarWienerLaw μ →\n      ∀ {s t : ↑unitInterval},\n        s < t →\n          ∀ (y : ℂ),\n            (∀ᵐ (w : BrownianWinding.PlanarPath) ∂μ, w s ≠ y) →\n              have m := BrownianWinding.wienerClippedFiltration s;\n              have X := fun w => ((w t - y) / (w s - y)).arg;\n              have D := fun w => C * Min.min 1 ((↑t - ↑s) / ‖w s - y‖ ^ 2);\n              Measurable X ∧\n                Measurable D ∧\n                  (∀ (w : BrownianWinding.PlanarPath), |X w| ≤ Real.pi) ∧\n                    μ[X | m] =ᵐ[μ] 0 ∧ ∀ᵐ (w : BrownianWinding.PlanarPath) ∂μ, μ[fun z => X z ^ 2 | m] w ≤ D w"
+      },
+      "BrownianWinding.sampledWienerAngle_freedman": {
+        "ok": true,
+        "module": "BrownianWinding.WienerSampledAngleTail",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sampledWienerAngle_freedman : ∃ C > 0,\n  ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n    BrownianWinding.IsPlanarWienerLaw μ →\n      ∀ (N : ℕ) (t : ℕ → ↑unitInterval),\n        Monotone t →\n          (∀ j < N, t j < t (j + 1)) →\n            ∀ (y : ℂ),\n              y ≠ 0 →\n                ∀ {x v : ℝ},\n                  0 ≤ x →\n                    0 < v →\n                      x / (2 * v) * Real.pi ≤ 1 →\n                        μ\n                            {w |\n                              x ≤ |∑ j ∈ Finset.range N, BrownianWinding.sampledAngleIncrement t y j w| ∧\n                                ∑ j ∈ Finset.range N, BrownianWinding.sampledAngleVarianceCap t y C j w ≤ v} ≤\n                          ENNReal.ofReal (2 * Real.exp (-(x ^ 2 / (4 * v))))"
+      },
+      "BrownianWinding.sampledWiener_inverseSquare_cap_tail": {
+        "ok": true,
+        "module": "BrownianWinding.MeshAngleTail",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.sampledWiener_inverseSquare_cap_tail : ∀ {m : ℕ}\n  {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (t : Fin (m + 1) → ↑unitInterval),\n      Monotone t →\n        t 0 = 0 →\n          ∀ {h : ℝ},\n            0 < h →\n              (∀ (i : Fin m), ↑(t i.succ) - ↑(t i.castSucc) = h) →\n                ∀ (y : ℂ) (U a : ℝ),\n                  0 < U →\n                    0 ≤ a →\n                      (∀ (x : ℂ),\n                          BrownianWinding.walkPotential m (fun z => BrownianWinding.inverseSquareTest (z - (√h)⁻¹ • y))\n                              x ≤\n                            U) →\n                        μ\n                            {w |\n                              2 * U * a <\n                                BrownianWinding.leftEndpointSum (fun z => Min.min 1 (h / ‖z - y‖ ^ 2)) fun i =>\n                                  w (t i)} ≤\n                          ENNReal.ofReal (2 * Real.exp (-a))"
+      },
+      "BrownianWinding.sampledWiener_angleTail_polynomial": {
+        "ok": true,
+        "module": "BrownianWinding.MeshAngleTail",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sampledWiener_angleTail_polynomial : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (β : ℝ),\n      0 < β →\n        ∃ B > 0,\n          ∃ N,\n            3 ≤ N ∧\n              ∀ n ≥ N,\n                ∀ {m : ℕ},\n                  m ≤ BrownianWinding.meshSize n →\n                    ∀ (t : Fin (m + 1) → ↑unitInterval),\n                      Monotone t →\n                        t 0 = 0 →\n                          ∀ {h : ℝ},\n                            0 < h →\n                              (∀ (i : Fin m), ↑(t i.succ) - ↑(t i.castSucc) = h) →\n                                ∀ {y : ℂ},\n                                  y ≠ 0 →\n                                    μ\n                                        {w |\n                                          B * Real.log ↑n ^ 2 <\n                                            |∑ i, ((w (t i.succ) - y) / (w (t i.castSucc) - y)).arg|} ≤\n                                      ENNReal.ofReal (4 * ↑n ^ (-(β + 84)))"
+      },
+      "BrownianWinding.meshPolygonPrincipalAngleSum_eq_half_diff": {
+        "ok": true,
+        "module": "BrownianWinding.MeshOverlapHalf",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshPolygonPrincipalAngleSum_eq_half_diff : ∀ {n : ℕ},\n  0 < n →\n    ∀ (w : BrownianWinding.PlanarPath) (y : ℂ),\n      (∀ (i : Fin (BrownianWinding.meshSize n)),\n          y ∉ segment ℝ (BrownianWinding.meshVertices w n i.castSucc) (BrownianWinding.meshVertices w n i.succ)) →\n        BrownianWinding.meshPolygonPrincipalAngleSum (BrownianWinding.meshVertices w n) y =\n          BrownianWinding.halfMeshPrincipalAngleSum n (BrownianWinding.firstHalfPath w) y -\n            BrownianWinding.halfMeshPrincipalAngleSum n\n              (BrownianWinding.firstHalfPath (BrownianWinding.reversePlanarPath w)) y"
+      },
+      "BrownianWinding.meshPolygonPrincipalAngleSum_loop_tail": {
+        "ok": true,
+        "module": "BrownianWinding.MeshOverlapHalf",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshPolygonPrincipalAngleSum_loop_tail : ∀ {n : ℕ},\n  0 < n →\n    ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n      BrownianWinding.IsPlanarWienerLaw μ →\n        ∀ (y : ℂ) (a : ℝ),\n          (BrownianWinding.bridgeLaw μ 1 0 0)\n              {w |\n                (∀ (i : Fin (BrownianWinding.meshSize n)),\n                    y ∉\n                      segment ℝ (BrownianWinding.meshVertices w n i.castSucc)\n                        (BrownianWinding.meshVertices w n i.succ)) ∧\n                  2 * a < |BrownianWinding.meshPolygonPrincipalAngleSum (BrownianWinding.meshVertices w n) y|} ≤\n            4 * μ {w | a < |BrownianWinding.halfMeshPrincipalAngleSum n (BrownianWinding.firstHalfPath w) y|}"
+      },
+      "BrownianWinding.meshPolygon_abs_index_le_of_grid_angle_bounds_off_trace": {
+        "ok": true,
+        "module": "BrownianWinding.PolygonWindingOffTrace",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshPolygon_abs_index_le_of_grid_angle_bounds_off_trace : ∀ {n : ℕ},\n  0 < n →\n    ∀ (z : BrownianWinding.Vertices n),\n      (∀ (i : Fin (BrownianWinding.meshSize n + 1)), ‖z i‖ ≤ ↑n) →\n        ∀ {B : ℝ},\n          0 ≤ B →\n            (∀ j ∈ BrownianWinding.meshGrid n,\n                BrownianWinding.meshGridPoint n j ∉ BrownianWinding.pathTrace (BrownianWinding.meshPolygon z) →\n                  |BrownianWinding.meshPolygonPrincipalAngleSum z (BrownianWinding.meshGridPoint n j)| ≤ B) →\n              ∀ {y : ℂ},\n                y ∉ BrownianWinding.polygonTube z →\n                  |↑(BrownianWinding.chordClosedIndex (BrownianWinding.meshPolygon z) y)| ≤\n                    (B + Real.pi) / (2 * Real.pi)"
+      },
+      "BrownianWinding.meshWindingProbability": {
+        "ok": true,
+        "module": "BrownianWinding.MeshWindingEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.meshWindingProbability : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (β : ℝ),\n      0 < β →\n        ∃ C > 0,\n          ∀ (n : ℕ),\n            3 ≤ n →\n              ∀ (loop : Bool),\n                have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n                P\n                    {w |\n                      ∃ y ∉ BrownianWinding.polygonTube (BrownianWinding.meshVertices w n),\n                        C * Real.log ↑n ^ 2 <\n                          |↑(BrownianWinding.chordClosedIndex\n                                (BrownianWinding.meshPolygon (BrownianWinding.meshVertices w n)) y)|} ≤\n                  ENNReal.ofReal (C * ↑n ^ (-β))"
+      },
+      "BrownianWinding.meshBridgeDisintegration": {
+        "ok": true,
+        "module": "BrownianWinding.MeshEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.meshBridgeDisintegration : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (n : ℕ),\n      3 ≤ n →\n        ∀ (loop : Bool)\n          (F : BrownianWinding.Vertices n → (Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath) → ℝ),\n          (Measurable fun p => F p.1 p.2) →\n            (∃ K,\n                ∀ (z : BrownianWinding.Vertices n) (w : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath),\n                  |F z w| ≤ K) →\n              have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n              ∫ (w : BrownianWinding.PlanarPath),\n                  F (BrownianWinding.meshVertices w n) (BrownianWinding.meshRestriction w) ∂P =\n                ∫ (z : BrownianWinding.Vertices n),\n                  ∫ (w : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath),\n                    F z\n                      w ∂MeasureTheory.Measure.pi\n                      (BrownianWinding.meshBridgeLaw μ\n                        z) ∂MeasureTheory.Measure.map (fun w => BrownianWinding.meshVertices w n) P"
+      },
+      "BrownianWinding.confinedProduct_event_error": {
+        "ok": true,
+        "module": "BrownianWinding.MeshEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.confinedProduct_event_error : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {n : ℕ} (z : BrownianWinding.Vertices n) (κ : ℝ)\n      (A : Set (Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath)),\n      MeasurableSet A →\n        (∀ (i : Fin (BrownianWinding.meshSize n)),\n            (BrownianWinding.meshBridgeLaw μ z i) (BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i)) ≠\n              0) →\n          |(MeasureTheory.Measure.pi (BrownianWinding.meshBridgeLaw μ z)).real A -\n                (BrownianWinding.confinedProductLaw μ κ z).real A| ≤\n            ∑ i,\n              (BrownianWinding.meshBridgeLaw μ z i).real\n                (BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i))ᶜ"
+      },
+      "BrownianWinding.integral_le_threshold_add_tail": {
+        "ok": true,
+        "module": "BrownianWinding.MomentSplit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_le_threshold_add_tail : ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω]\n  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] {f : Ω → ℝ},\n  Measurable f →\n    (∀ (x : Ω), 0 ≤ f x) →\n      MeasureTheory.MemLp f 2 μ →\n        ∀ {a : ℝ}, 0 ≤ a → ∫ (x : Ω), f x ∂μ ≤ a + (∫ (x : Ω), f x ^ 2 ∂μ) ^ (1 / 2) * μ.real {x | a < f x} ^ (1 / 2)"
+      },
+      "BrownianWinding.integral_abs_rpow_le_windingRate_of_tail": {
+        "ok": true,
+        "module": "BrownianWinding.MomentSplit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_abs_rpow_le_windingRate_of_tail : ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω]\n  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] {X : Ω → ℝ},\n  Measurable X →\n    ∀ {n p β K M J : ℝ},\n      3 ≤ n →\n        0 < p →\n          6 * p < β →\n            0 ≤ K →\n              0 ≤ M →\n                0 ≤ J →\n                  MeasureTheory.MemLp (fun x => |X x| ^ p) 2 μ →\n                    (∫ (x : Ω), |X x| ^ (2 * p) ∂μ) ^ (1 / 2) ≤ M * n ^ (2 * p) →\n                      μ.real {x | K * (Real.log n ^ 13 / n) < |X x|} ≤ J * n ^ (-β) →\n                        ∫ (x : Ω), |X x| ^ p ∂μ ≤ (K ^ p + M * J ^ (1 / 2)) * (Real.log n ^ 13 / n) ^ p"
+      },
+      "BrownianWinding.singleLevelTail": {
+        "ok": true,
+        "module": "BrownianWinding.MainResult",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.singleLevelTail : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (c : BrownianWinding.Convention) (loop : Bool) (β : ℝ),\n      0 < β →\n        ∃ C > 0,\n          ∀ (n : ℤ),\n            3 ≤ n.natAbs →\n              have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n              P {w | C * BrownianWinding.sectorRate n.natAbs < |BrownianWinding.areaError c 1 n w|} ≤\n                ENNReal.ofReal (C * ↑n.natAbs ^ (-β) + 2 * Real.exp (-↑n.natAbs ^ 4 * Real.log ↑n.natAbs ^ 24 / C))"
+      },
+      "BrownianWinding.singleLevelAsymptotics": {
+        "ok": true,
+        "module": "BrownianWinding.MainResult",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.singleLevelAsymptotics : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    (∀ (c : BrownianWinding.Convention),\n        BrownianWinding.HasSectorRate (BrownianWinding.bridgeLaw μ 1 0 0) (BrownianWinding.areaError c 1)) ∧\n      (∀ (c : BrownianWinding.Convention), BrownianWinding.HasSectorRate μ (BrownianWinding.areaError c 1)) ∧\n        ∀ (c : BrownianWinding.Convention) (h : ℝ),\n          0 < h →\n            BrownianWinding.HasSectorRate (MeasureTheory.Measure.map (BrownianWinding.motionPath h) μ)\n              (BrownianWinding.areaError c h)"
+      },
+      "BrownianWinding.loopSectorMoments": {
+        "ok": true,
+        "module": "BrownianWinding.MainResult",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.loopSectorMoments : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    have P := BrownianWinding.bridgeLaw μ 1 0 0;\n    (∀ (p : ℝ),\n        0 < p →\n          Filter.Tendsto\n            (fun n =>\n              ↑n.natAbs ^ (2 * p) *\n                ∫ (w : BrownianWinding.PlanarPath),\n                  BrownianWinding.sectorArea BrownianWinding.Convention.chord w n ^ p ∂P)\n            BrownianWinding.highLevels (nhds ((2 * Real.pi) ^ (-p)))) ∧\n      ∃ C > 0,\n        ∀ (n : ℤ),\n          3 ≤ n.natAbs →\n            have r :=\n              ↑n ^ 4 *\n                  ∫ (w : BrownianWinding.PlanarPath),\n                    BrownianWinding.sectorArea BrownianWinding.Convention.chord w n ^ 2 ∂P -\n                1 / (4 * Real.pi ^ 2);\n            0 ≤ r ∧ r ≤ C * BrownianWinding.sectorRate n.natAbs ^ 2"
+      },
+      "BrownianWinding.motionSectorMeans": {
+        "ok": true,
+        "module": "BrownianWinding.MainResult",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.motionSectorMeans : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    (∃ C > 0,\n        ∀ (n : ℤ),\n          3 ≤ n.natAbs →\n            |∫ (w : BrownianWinding.PlanarPath),\n                      2 * Real.pi * ↑n ^ 2 * BrownianWinding.sectorArea BrownianWinding.Convention.angle w n ∂μ -\n                    (1 - 1 / ↑n)| ≤\n                C / ↑n ^ 2 ∧\n              |∫ (w : BrownianWinding.PlanarPath),\n                      2 * Real.pi * ↑n ^ 2 * BrownianWinding.sectorArea BrownianWinding.Convention.chord w n ∂μ -\n                    1| ≤\n                C / ↑n ^ 2) ∧\n      ∀ (p : ℝ),\n        1 ≤ p →\n          ∃ C > 0,\n            ∀ (n : ℤ),\n              3 ≤ n.natAbs →\n                ENNReal.ofReal (1 / |↑n| - C / ↑n ^ 2) ≤\n                  MeasureTheory.eLpNorm (BrownianWinding.areaError BrownianWinding.Convention.angle 1 n)\n                    (ENNReal.ofReal p) μ"
+      },
+      "BrownianWinding.cumulativeAsymptotics": {
+        "ok": true,
+        "module": "BrownianWinding.MainResult",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.cumulativeAsymptotics : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (loop : Bool),\n      have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n      (∀ (p : ℝ),\n          0 < p →\n            ∃ C > 0,\n              ∀ (N : ℕ),\n                3 ≤ N →\n                  MeasureTheory.MemLp (BrownianWinding.cumulativeError N) (ENNReal.ofReal p) P ∧\n                    MeasureTheory.eLpNorm (BrownianWinding.cumulativeError N) (ENNReal.ofReal p) P ≤\n                      ENNReal.ofReal (C * BrownianWinding.sectorRate N)) ∧\n        (∀ᵐ (w : BrownianWinding.PlanarPath) ∂P,\n            ∃ C > 0,\n              ∃ M ≥ 3, ∀ (N : ℕ), M ≤ N → |BrownianWinding.cumulativeError N w| ≤ C * BrownianWinding.sectorRate N) ∧\n          (∃ C > 0,\n              ∀ (N : ℕ),\n                3 ≤ N →\n                  |∫ (w : BrownianWinding.PlanarPath), 2 * Real.pi * ↑N * BrownianWinding.cumulativeArea w N ∂P -\n                        (1 + 1 / (2 * ↑N))| ≤\n                    C / ↑N ^ 2) ∧\n            ∀ (p : ℝ),\n              1 ≤ p →\n                ∃ C > 0,\n                  ∀ (N : ℕ),\n                    3 ≤ N →\n                      ENNReal.ofReal (1 / (2 * ↑N) - C / ↑N ^ 2) ≤\n                        MeasureTheory.eLpNorm (BrownianWinding.cumulativeError N) (ENNReal.ofReal p) P"
+      },
+      "BrownianWinding.meshExpectedOccupation_close_to_meshOccupationSum": {
+        "ok": true,
+        "module": "BrownianWinding.WeightedMeshOccupationMean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.meshExpectedOccupation_close_to_meshOccupationSum : ∀\n  (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {n : ℕ},\n      0 < n →\n        ∀ (κ : ℝ) (z : BrownianWinding.Vertices n) (f : BoundedContinuousFunction ℂ ℝ) {L : NNReal},\n          LipschitzWith L ⇑f →\n            ∀ {η : ℝ},\n              0 ≤ η →\n                (∀ (i : Fin (BrownianWinding.meshSize n)),\n                    (BrownianWinding.meshBridgeLaw μ z i)\n                        (BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i))ᶜ ≤\n                      ENNReal.ofReal η) →\n                  |BrownianWinding.meshExpectedOccupation μ z f - BrownianWinding.meshOccupationSum f z| ≤\n                    ↑L * BrownianWinding.meshRadius κ n + 2 * ‖f‖ * η"
+      },
+      "BrownianWinding.confinedWeightedMean_close_to_expectedOccupation": {
+        "ok": true,
+        "module": "BrownianWinding.WeightedConditionalMean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.confinedWeightedMean_close_to_expectedOccupation : ∀\n  (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (B : ℝ),\n      0 < B →\n        ∀ (κ : ℝ),\n          2048 ≤ κ →\n            ∃ C > 0,\n              ∃ N,\n                3 ≤ N ∧\n                  ∀ (k : ℤ),\n                    N ≤ k.natAbs →\n                      ∀ (z : BrownianWinding.Vertices k.natAbs),\n                        BrownianWinding.GoodMesh κ B z →\n                          ∀ (c : BrownianWinding.Convention) (f : BoundedContinuousFunction ℂ ℝ),\n                            |BrownianWinding.confinedWeightedMean μ κ z c k f -\n                                  BrownianWinding.meshExpectedOccupation μ z f| ≤\n                              ‖f‖ * (C * BrownianWinding.sectorRate k.natAbs)"
+      },
+      "BrownianWinding.confinedWeightedMean_sectorRate": {
+        "ok": true,
+        "module": "BrownianWinding.WeightedConditionalMean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.confinedWeightedMean_sectorRate : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (B : ℝ),\n      0 < B →\n        ∀ (κ : ℝ),\n          2048 ≤ κ →\n            ∀ (f : BoundedContinuousFunction ℂ ℝ) (L : NNReal),\n              LipschitzWith L ⇑f →\n                ∃ C > 0,\n                  ∃ N,\n                    3 ≤ N ∧\n                      ∀ (k : ℤ),\n                        N ≤ k.natAbs →\n                          ∀ (z : BrownianWinding.Vertices k.natAbs),\n                            BrownianWinding.GoodMesh κ B z →\n                              ∀ (c : BrownianWinding.Convention),\n                                |BrownianWinding.confinedWeightedMean μ κ z c k f -\n                                      BrownianWinding.meshOccupationSum f z| ≤\n                                  C * BrownianWinding.sectorRate k.natAbs"
+      },
+      "BrownianWinding.meshOccupation_glueMesh_close_of_confined": {
+        "ok": true,
+        "module": "BrownianWinding.WeightedSectorTail",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshOccupation_glueMesh_close_of_confined : ∀ {n : ℕ},\n  0 < n →\n    ∀ (κ : ℝ) (z : BrownianWinding.Vertices n) (w : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath),\n      (∀ (i : Fin (BrownianWinding.meshSize n)), w i ∈ BrownianWinding.confinedBridgePaths κ z i) →\n        ∀ (f : BoundedContinuousFunction ℂ ℝ) {L : NNReal},\n          LipschitzWith L ⇑f →\n            |∫ (y : ℂ), f y ∂BrownianWinding.occupationMeasure 1 (BrownianWinding.glueMesh z w) -\n                  BrownianWinding.meshOccupationSum f z| ≤\n              ↑L * BrownianWinding.meshRadius κ n"
+      },
+      "BrownianWinding.weightedSectorTail": {
+        "ok": true,
+        "module": "BrownianWinding.MainResult",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.weightedSectorTail : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (c : BrownianWinding.Convention) (loop : Bool) (f : BoundedContinuousFunction ℂ ℝ) (L : NNReal),\n      LipschitzWith L ⇑f →\n        ∀ (β : ℝ),\n          0 < β →\n            ∃ C > 0,\n              ∀ (n : ℤ),\n                3 ≤ n.natAbs →\n                  have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n                  P {w | C * BrownianWinding.sectorRate n.natAbs < |BrownianWinding.weightedSectorError c 1 (⇑f) n w|} ≤\n                    ENNReal.ofReal (C * ↑n.natAbs ^ (-β) + 2 * Real.exp (-↑n.natAbs ^ 4 * Real.log ↑n.natAbs ^ 24 / C))"
+      },
+      "BrownianWinding.singleSectorOccupation": {
+        "ok": true,
+        "module": "BrownianWinding.MainResult",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.singleSectorOccupation : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    (∀ (c : BrownianWinding.Convention),\n        BrownianWinding.HasOccupationAsymptotics (BrownianWinding.bridgeLaw μ 1 0 0) c 1) ∧\n      (∀ (c : BrownianWinding.Convention), BrownianWinding.HasOccupationAsymptotics μ c 1) ∧\n        ∀ (c : BrownianWinding.Convention) (h : ℝ),\n          0 < h →\n            BrownianWinding.HasOccupationAsymptotics (MeasureTheory.Measure.map (BrownianWinding.motionPath h) μ) c h"
+      },
+      "BrownianWinding.bridge_expected_occupation_heatKernel": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeOccupation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridge_expected_occupation_heatKernel : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ},\n      0 < h →\n        ∀ (x z : ℂ) {f : ℂ → ENNReal},\n          Measurable f →\n            ∫⁻ (w : BrownianWinding.PlanarPath),\n                ∫⁻ (y : ℂ), f y ∂BrownianWinding.occupationMeasure h w ∂BrownianWinding.bridgeLaw μ h x z =\n              ENNReal.ofReal h *\n                ∫⁻ (t : ↑unitInterval),\n                  ∫⁻ (y : ℂ),\n                    ENNReal.ofReal\n                        (BrownianWinding.heatKernel (h * ↑t) x y * BrownianWinding.heatKernel (h - h * ↑t) y z /\n                          BrownianWinding.heatKernel h x z) *\n                      f y ∂BrownianWinding.normalizedTimeMeasure"
+      },
+      "BrownianWinding.bridge_expected_occupation_physical_heatKernel": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeOccupationPhysical",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridge_expected_occupation_physical_heatKernel : ∀\n  {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ},\n      0 < h →\n        ∀ (x z : ℂ) {f : ℂ → ENNReal},\n          Measurable f →\n            ∫⁻ (w : BrownianWinding.PlanarPath),\n                ∫⁻ (y : ℂ), f y ∂BrownianWinding.occupationMeasure h w ∂BrownianWinding.bridgeLaw μ h x z =\n              ∫⁻ (s : ℝ) in Set.Ioo 0 h,\n                ∫⁻ (y : ℂ),\n                  ENNReal.ofReal\n                      (BrownianWinding.heatKernel s x y * BrownianWinding.heatKernel (h - s) y z /\n                        BrownianWinding.heatKernel h x z) *\n                    f y"
+      },
+      "BrownianWinding.bridge_expected_occupation_coefficient": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeOccupationCoefficient",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridge_expected_occupation_coefficient : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ},\n      0 < h →\n        ∀ (x z : ℂ) {f : ℂ → ENNReal},\n          Measurable f →\n            ∫⁻ (w : BrownianWinding.PlanarPath),\n                ∫⁻ (y : ℂ), f y ∂BrownianWinding.occupationMeasure h w ∂BrownianWinding.bridgeLaw μ h x z =\n              ∫⁻ (y : ℂ), ENNReal.ofReal (2 * Real.pi * BrownianWinding.bridgeCoefficient h x z y) * f y"
+      },
+      "BrownianWinding.hasSectorRate_of_tail_and_moment": {
+        "ok": true,
+        "module": "BrownianWinding.RateReduction",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.hasSectorRate_of_tail_and_moment : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath)\n  [MeasureTheory.IsProbabilityMeasure μ] (X : ℤ → BrownianWinding.PlanarPath → ℝ),\n  (∀ (n : ℤ), Measurable (X n)) →\n    (∀ (β : ℝ),\n        0 < β →\n          ∃ K > 0,\n            ∃ J > 0,\n              ∀ (n : ℤ),\n                3 ≤ n.natAbs →\n                  μ {w | K * BrownianWinding.sectorRate n.natAbs < |X n w|} ≤ ENNReal.ofReal (J * ↑n.natAbs ^ (-β))) →\n      (∀ (p : ℝ),\n          0 < p →\n            ∃ M > 0,\n              ∀ (n : ℤ),\n                3 ≤ n.natAbs →\n                  MeasureTheory.MemLp (fun w => |X n w| ^ p) 2 μ ∧\n                    (∫ (w : BrownianWinding.PlanarPath), |X n w| ^ (2 * p) ∂μ) ^ (1 / 2) ≤ M * ↑n.natAbs ^ (2 * p)) →\n        BrownianWinding.HasSectorRate μ X"
+      },
+      "BrownianWinding.bridgePath_dist_le": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeExit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgePath_dist_le : ∀ (h : ℝ) (x z : ℂ) (w : BrownianWinding.PlanarPath) (t : ↑unitInterval),\n  Dist.dist ((BrownianWinding.bridgePath h x z w) t) x ≤ ‖z - x‖ + √h * (2 * ‖w‖)"
+      },
+      "BrownianWinding.bridgeExit_le_wienerSup": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeExit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeExit_le_wienerSup : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath) {h R : ℝ},\n  0 < h →\n    ∀ (x z : ℂ),\n      ‖z - x‖ ≤ R * √h / 2 →\n        (BrownianWinding.bridgeLaw μ h x z) (BrownianWinding.staysIn (Metric.ball x (R * √h)))ᶜ ≤ μ {w | R / 4 ≤ ‖w‖}"
+      },
+      "BrownianWinding.cellTime_meshCellParameter": {
+        "ok": true,
+        "module": "BrownianWinding.GluedPieces",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.cellTime_meshCellParameter : ∀ {n : ℕ} (i : Fin (BrownianWinding.meshSize n)) (s : ↑unitInterval),\n  BrownianWinding.cellTime i (BrownianWinding.meshCellParameter i s) = s"
+      },
+      "BrownianWinding.meshPolygon_meshCellParameter": {
+        "ok": true,
+        "module": "BrownianWinding.GluedPieces",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshPolygon_meshCellParameter : ∀ {n : ℕ} (z : BrownianWinding.Vertices n)\n  (i : Fin (BrownianWinding.meshSize n)) (s : ↑unitInterval),\n  (BrownianWinding.meshPolygon z) (BrownianWinding.meshCellParameter i s) = (1 - ↑s) • z i.castSucc + ↑s • z i.succ"
+      },
+      "BrownianWinding.glueMesh_meshCellParameter": {
+        "ok": true,
+        "module": "BrownianWinding.GluedPieces",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.glueMesh_meshCellParameter : ∀ {n : ℕ} (z : BrownianWinding.Vertices n)\n  (w : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath),\n  (∀ (i : Fin (BrownianWinding.meshSize n)), (w i) 0 = z i.castSucc ∧ (w i) 1 = z i.succ) →\n    ∀ (i : Fin (BrownianWinding.meshSize n)) (s : ↑unitInterval),\n      (BrownianWinding.glueMesh z w) (BrownianWinding.meshCellParameter i s) = (w i) s"
+      },
+      "BrownianWinding.not_mem_pathTrace_of_not_mem_glueMesh": {
+        "ok": true,
+        "module": "BrownianWinding.GluedPieces",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.not_mem_pathTrace_of_not_mem_glueMesh : ∀ {n : ℕ} {z : BrownianWinding.Vertices n}\n  {w : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath},\n  (∀ (i : Fin (BrownianWinding.meshSize n)), (w i) 0 = z i.castSucc ∧ (w i) 1 = z i.succ) →\n    ∀ {y : ℂ},\n      y ∉ BrownianWinding.pathTrace (BrownianWinding.glueMesh z w) →\n        ∀ (i : Fin (BrownianWinding.meshSize n)), y ∉ BrownianWinding.pathTrace (w i)"
+      },
+      "BrownianWinding.wiener_sup_tail": {
+        "ok": true,
+        "module": "BrownianWinding.MeshBridgeExit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wiener_sup_tail : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ → ∀ {a : ℝ}, 0 ≤ a → μ {w | a ≤ ‖w‖} ≤ ENNReal.ofReal (4 * Real.exp (-a ^ 2 / 8))"
+      },
+      "BrownianWinding.angularIncrement_affineChordPath": {
+        "ok": true,
+        "module": "BrownianWinding.AffineChord",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.angularIncrement_affineChordPath : ∀ (x z y : ℂ),\n  y ∉ BrownianWinding.pathTrace (BrownianWinding.affineChordPath x z) →\n    BrownianWinding.angularIncrement (BrownianWinding.affineChordPath x z) y = ((z - y) / (x - y)).arg"
+      },
+      "BrownianWinding.angularIncrement_eq_of_log_lift": {
+        "ok": true,
+        "module": "BrownianWinding.GluedAngular",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.angularIncrement_eq_of_log_lift : ∀ (w : BrownianWinding.PlanarPath),\n  ∀ y ∉ BrownianWinding.pathTrace w,\n    ∀ (L : BrownianWinding.PlanarPath),\n      (∀ (t : ↑unitInterval), Complex.exp (L t) = w t - y) → BrownianWinding.angularIncrement w y = (L 1 - L 0).im"
+      },
+      "BrownianWinding.gluedAngularIncrement_eq_sum": {
+        "ok": true,
+        "module": "BrownianWinding.GluedAngular",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.gluedAngularIncrement_eq_sum : ∀ {n : ℕ},\n  0 < BrownianWinding.meshSize n →\n    ∀ (z : BrownianWinding.Vertices n) (w : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath),\n      (∀ (i : Fin (BrownianWinding.meshSize n)), (w i) 0 = z i.castSucc ∧ (w i) 1 = z i.succ) →\n        ∀ y ∉ BrownianWinding.pathTrace (BrownianWinding.glueMesh z w),\n          BrownianWinding.angularIncrement (BrownianWinding.glueMesh z w) y =\n            ∑ i, BrownianWinding.angularIncrement (w i) y"
+      },
+      "BrownianWinding.chordClosedIndex_eq_zero_of_staysIn_ball": {
+        "ok": true,
+        "module": "BrownianWinding.GluedInactive",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.chordClosedIndex_eq_zero_of_staysIn_ball : ∀ {w : BrownianWinding.PlanarPath} {c y : ℂ} {r : ℝ},\n  (∀ (t : ↑unitInterval), w t ∈ Metric.ball c r) → y ∉ Metric.ball c r → BrownianWinding.chordClosedIndex w y = 0"
+      },
+      "BrownianWinding.sum_bridgeIndices_eq_active_sum": {
+        "ok": true,
+        "module": "BrownianWinding.GluedInactive",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.sum_bridgeIndices_eq_active_sum : ∀ {n : ℕ} {κ : ℝ} (z : BrownianWinding.Vertices n)\n  (w : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath),\n  (∀ (i : Fin (BrownianWinding.meshSize n)), w i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i)) →\n    ∀ (y : ℂ),\n      ∑ i, BrownianWinding.chordClosedIndex (w i) y =\n        ∑ i, if y ∈ BrownianWinding.confinementDisk κ z i then BrownianWinding.chordClosedIndex (w i) y else 0"
+      },
+      "BrownianWinding.bridgeCoefficient_lintegral_outside_confinement_le": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeConfinementMass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridgeCoefficient_lintegral_outside_confinement_le : ∀\n  {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ},\n      0 < h →\n        ∀ (x z : ℂ) {D : Set ℂ},\n          MeasurableSet D →\n            ∫⁻ (y : ℂ) in Dᶜ, ENNReal.ofReal (2 * Real.pi * BrownianWinding.bridgeCoefficient h x z y) ≤\n              ENNReal.ofReal h * (BrownianWinding.bridgeLaw μ h x z) {w | ∀ (t : ↑unitInterval), w t ∈ D}ᶜ"
+      },
+      "BrownianWinding.bridgeCoefficient_integral_outside_confinement_le": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeConfinementMass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridgeCoefficient_integral_outside_confinement_le : ∀\n  {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ},\n      0 < h →\n        ∀ (x z : ℂ) {D : Set ℂ},\n          MeasurableSet D →\n            ∫ (y : ℂ) in Dᶜ, BrownianWinding.bridgeCoefficient h x z y ≤\n              h * (BrownianWinding.bridgeLaw μ h x z).real {w | ∀ (t : ↑unitInterval), w t ∈ D}ᶜ / (2 * Real.pi)"
+      },
+      "BrownianWinding.bridgeCoefficient_integral_outside_ball_le": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeConfinementMass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.bridgeCoefficient_integral_outside_ball_le : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ},\n      0 < h →\n        ∀ (x z center : ℂ) (r : ℝ),\n          ∫ (y : ℂ) in (Metric.ball center r)ᶜ, BrownianWinding.bridgeCoefficient h x z y ≤\n            h * (BrownianWinding.bridgeLaw μ h x z).real {w | ∀ (t : ↑unitInterval), w t ∈ Metric.ball center r}ᶜ /\n              (2 * Real.pi)"
+      },
+      "BrownianWinding.sum_bridgeCoefficient_integral_outside_confinement_le": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeConfinementMass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.sum_bridgeCoefficient_integral_outside_confinement_le : ∀\n  {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {ι : Type u_1} (I : Finset ι) (h : ι → ℝ) (x z : ι → ℂ) (D : ι → Set ℂ) (η : ℝ),\n      (∀ i ∈ I, 0 < h i) →\n        (∀ i ∈ I, MeasurableSet (D i)) →\n          (∀ i ∈ I, (BrownianWinding.bridgeLaw μ (h i) (x i) (z i)).real {w | ∀ (t : ↑unitInterval), w t ∈ D i}ᶜ ≤ η) →\n            ∑ i ∈ I, ∫ (y : ℂ) in (D i)ᶜ, BrownianWinding.bridgeCoefficient (h i) (x i) (z i) y ≤\n              (∑ i ∈ I, h i) * η / (2 * Real.pi)"
+      },
+      "BrownianWinding.meshCoefficient_massOutside_le": {
+        "ok": true,
+        "module": "BrownianWinding.MeshCoefficientMass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshCoefficient_massOutside_le : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {n : ℕ},\n      3 ≤ n →\n        ∀ (κ : ℝ) (z : BrownianWinding.Vertices n) {η : ℝ},\n          0 ≤ η →\n            (∀ (i : Fin (BrownianWinding.meshSize n)),\n                (BrownianWinding.meshBridgeLaw μ z i)\n                    (BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i))ᶜ ≤\n                  ENNReal.ofReal η) →\n              ∑ i,\n                  ∫ (y : ℂ) in (BrownianWinding.confinementDisk κ z i)ᶜ,\n                    BrownianWinding.bridgeCoefficient (BrownianWinding.meshStep n) (z i.castSucc) (z i.succ) y ≤\n                η / (2 * Real.pi)"
+      },
+      "BrownianWinding.bridgeKernelMass_uniform_expansion": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeAnalytic",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeKernelMass_uniform_expansion : ∃ C,\n  0 < C ∧\n    ∀ (u φ k : ℝ),\n      0 < u →\n        |φ| ≤ Real.pi →\n          2 ≤ |k| →\n            have p := BrownianWinding.bridgeKernelMass u φ k;\n            have c := Real.exp (-u * Real.cos φ) * BrownianWinding.besselKZero u / (2 * Real.pi ^ 2);\n            have l := BrownianWinding.logPlus (1 / u);\n            |p - c / (k + φ / (2 * Real.pi)) ^ 2| ≤ C * c * (1 + l ^ 2) / k ^ 4 ∧\n              |p - c / k ^ 2| ≤ C * c / k ^ 2 * (1 / |k| + (1 + l ^ 2) / k ^ 2) ∧ p ≤ C * c / k ^ 2 ∧ c ≤ C * (1 + l)"
+      },
+      "BrownianWinding.meshTargetIndex_displacement": {
+        "ok": true,
+        "module": "BrownianWinding.MeshTarget",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshTargetIndex_displacement : ∀ {n : ℕ} {κ C : ℝ} {z : BrownianWinding.Vertices n},\n  BrownianWinding.GoodMesh κ C z →\n    ∀ (w : BrownianWinding.PlanarPath) (c : BrownianWinding.Convention) (k : ℤ),\n      ∀ y ∉ BrownianWinding.polygonTube z,\n        |↑(BrownianWinding.targetIndex w c k y - BrownianWinding.chordClosedIndex (BrownianWinding.meshPolygon z) y -\n                k)| ≤\n          C * Real.log ↑n ^ 2 + 1"
+      },
+      "BrownianWinding.integrable_rpow_of_gaussian_tail": {
+        "ok": true,
+        "module": "BrownianWinding.GaussianTailMoments",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integrable_rpow_of_gaussian_tail : ∀ {Ω : Type u_1} [inst : MeasurableSpace Ω]\n  (μ : MeasureTheory.Measure Ω) (f : Ω → ℝ),\n  AEMeasurable f μ →\n    (∀ (w : Ω), 0 ≤ f w) →\n      ∀ {C b : ℝ},\n        0 ≤ C →\n          0 < b →\n            (∀ a ≥ 0, μ {w | a ≤ f w} ≤ ENNReal.ofReal (C * Real.exp (-b * a ^ 2))) →\n              ∀ {p : ℝ}, 0 < p → MeasureTheory.Integrable (fun w => f w ^ p) μ"
+      },
+      "BrownianWinding.memLp_of_norm_gaussian_tail": {
+        "ok": true,
+        "module": "BrownianWinding.GaussianTailMoments",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.memLp_of_norm_gaussian_tail : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω]\n  [inst_1 : NormedAddCommGroup E] {μ : MeasureTheory.Measure Ω} {f : Ω → E},\n  MeasureTheory.AEStronglyMeasurable f μ →\n    ∀ {C b : ℝ},\n      0 ≤ C →\n        0 < b →\n          (∀ a ≥ 0, μ {w | a ≤ ‖f w‖} ≤ ENNReal.ofReal (C * Real.exp (-b * a ^ 2))) →\n            ∀ {p : ℝ}, 0 < p → MeasureTheory.MemLp f (ENNReal.ofReal p) μ"
+      },
+      "BrownianWinding.wiener_path_memLp": {
+        "ok": true,
+        "module": "BrownianWinding.WienerSupMoments",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wiener_path_memLp : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ → ∀ {p : ℝ}, 0 < p → MeasureTheory.MemLp id (ENNReal.ofReal p) μ"
+      },
+      "BrownianWinding.wiener_sup_memLp": {
+        "ok": true,
+        "module": "BrownianWinding.WienerSupMoments",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wiener_sup_memLp : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ → ∀ {p : ℝ}, 0 < p → MeasureTheory.MemLp (fun w => ‖w‖) (ENNReal.ofReal p) μ"
+      },
+      "BrownianWinding.unitBridge_path_memLp": {
+        "ok": true,
+        "module": "BrownianWinding.WienerSupMoments",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.unitBridge_path_memLp : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {p : ℝ}, 0 < p → MeasureTheory.MemLp id (ENNReal.ofReal p) (BrownianWinding.bridgeLaw μ 1 0 0)"
+      },
+      "BrownianWinding.unitBridge_sup_memLp": {
+        "ok": true,
+        "module": "BrownianWinding.WienerSupMoments",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.unitBridge_sup_memLp : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {p : ℝ}, 0 < p → MeasureTheory.MemLp (fun w => ‖w‖) (ENNReal.ofReal p) (BrownianWinding.bridgeLaw μ 1 0 0)"
+      },
+      "BrownianWinding.activeCoefficient_eq_sum_activeBridgeIndices": {
+        "ok": true,
+        "module": "BrownianWinding.PointwiseLeaves",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.activeCoefficient_eq_sum_activeBridgeIndices : ∀ {n : ℕ} (κ : ℝ) (z : BrownianWinding.Vertices n)\n  (y : ℂ),\n  BrownianWinding.activeCoefficient κ z y =\n    ∑ i ∈ BrownianWinding.activeBridgeIndices κ z y,\n      BrownianWinding.bridgeCoefficient (BrownianWinding.meshStep n) (z i.castSucc) (z i.succ) y"
+      },
+      "BrownianWinding.activeCoefficient_eq_sum_activeBridgeEnumeration": {
+        "ok": true,
+        "module": "BrownianWinding.PointwiseLeaves",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.activeCoefficient_eq_sum_activeBridgeEnumeration : ∀ {n : ℕ} (κ : ℝ) (z : BrownianWinding.Vertices n)\n  (y : ℂ),\n  BrownianWinding.activeCoefficient κ z y =\n    ∑ j,\n      have i := ↑((BrownianWinding.activeBridgeEnumeration κ z y) j);\n      BrownianWinding.bridgeCoefficient (BrownianWinding.meshStep n) (z i.castSucc) (z i.succ) y"
+      },
+      "BrownianWinding.activeCoefficient_nonneg": {
+        "ok": true,
+        "module": "BrownianWinding.PointwiseLeaves",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.activeCoefficient_nonneg : ∀ {n : ℕ} (κ : ℝ) (z : BrownianWinding.Vertices n) (y : ℂ),\n  0 ≤ BrownianWinding.activeCoefficient κ z y"
+      },
+      "BrownianWinding.activeCoefficient_le_sum_bridgeCoefficient": {
+        "ok": true,
+        "module": "BrownianWinding.PointwiseLeaves",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.activeCoefficient_le_sum_bridgeCoefficient : ∀ {n : ℕ} (κ : ℝ) (z : BrownianWinding.Vertices n)\n  (y : ℂ),\n  BrownianWinding.activeCoefficient κ z y ≤\n    ∑ i, BrownianWinding.bridgeCoefficient (BrownianWinding.meshStep n) (z i.castSucc) (z i.succ) y"
+      },
+      "BrownianWinding.chordClosedIndex_nonzero_atom_eq_off_trace": {
+        "ok": true,
+        "module": "BrownianWinding.PointwiseLeaves",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.chordClosedIndex_nonzero_atom_eq_off_trace : ∀ (y : ℂ) {k : ℤ},\n  k ≠ 0 →\n    {w | BrownianWinding.chordClosedIndex w y = k} =\n      {w | y ∉ BrownianWinding.pathTrace w ∧ BrownianWinding.chordClosedIndex w y = k}"
+      },
+      "BrownianWinding.not_mem_meshSegment_of_not_mem_polygonTube": {
+        "ok": true,
+        "module": "BrownianWinding.PointwiseLeaves",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.not_mem_meshSegment_of_not_mem_polygonTube : ∀ {n : ℕ} {z : BrownianWinding.Vertices n} {y : ℂ},\n  y ∉ BrownianWinding.polygonTube z → ∀ (i : Fin (BrownianWinding.meshSize n)), y ∉ segment ℝ (z i.castSucc) (z i.succ)"
+      },
+      "BrownianWinding.logPlus_inv_bridgeU_le_off_polygonTube": {
+        "ok": true,
+        "module": "BrownianWinding.PointwiseLeaves",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.logPlus_inv_bridgeU_le_off_polygonTube : ∀ {n : ℕ},\n  3 ≤ n →\n    ∀ {z : BrownianWinding.Vertices n} {y : ℂ},\n      y ∉ BrownianWinding.polygonTube z →\n        ∀ (i : Fin (BrownianWinding.meshSize n)),\n          BrownianWinding.logPlus\n              (1 / BrownianWinding.bridgeU (BrownianWinding.meshStep n) (z i.castSucc) (z i.succ) y) ≤\n            80 * Real.log ↑n"
+      },
+      "BrownianWinding.meshBridge_integerAtom_eq_bridgeWindingMass": {
+        "ok": true,
+        "module": "BrownianWinding.MeshAtomTail",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshBridge_integerAtom_eq_bridgeWindingMass : ∀ {n : ℕ}\n  (μ : MeasureTheory.Measure BrownianWinding.PlanarPath) (z : BrownianWinding.Vertices n)\n  (i : Fin (BrownianWinding.meshSize n)) (y : ℂ) {k : ℤ},\n  k ≠ 0 →\n    BrownianWinding.integerAtom (BrownianWinding.meshBridgeLaw μ z i) (fun w => BrownianWinding.chordClosedIndex w y)\n        k =\n      BrownianWinding.bridgeWindingMass μ (BrownianWinding.meshStep n) (z i.castSucc) (z i.succ) y k"
+      },
+      "BrownianWinding.meshBridge_atomTailBounds": {
+        "ok": true,
+        "module": "BrownianWinding.MeshAtomTail",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.meshBridge_atomTailBounds : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∃ C₀ > 0,\n      ∀ {n : ℕ},\n        3 ≤ n →\n          ∀ (z : BrownianWinding.Vertices n) {y : ℂ},\n            y ∉ BrownianWinding.polygonTube z →\n              ∀ {m : ℕ} (σ : Fin m → Fin (BrownianWinding.meshSize n)),\n                BrownianWinding.AtomTailBounds\n                  (fun i k =>\n                    BrownianWinding.integerAtom (BrownianWinding.meshBridgeLaw μ z (σ i))\n                      (fun w => BrownianWinding.chordClosedIndex w y) k)\n                  (fun i =>\n                    BrownianWinding.bridgeCoefficient (BrownianWinding.meshStep n) (z (σ i).castSucc) (z (σ i).succ) y)\n                  C₀ (81 * Real.log ↑n)"
+      },
+      "BrownianWinding.sectorArea_moment_bound_of_wiener_radius": {
+        "ok": true,
+        "module": "BrownianWinding.SectorMomentsFromRadius",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sectorArea_moment_bound_of_wiener_radius : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    (∀ (p : ℝ), 0 < p → MeasureTheory.MemLp (fun w => ‖w‖ ^ 2) (ENNReal.ofReal (2 * p)) μ) →\n      ∀ p > 0,\n        ∃ C > 0,\n          ∀ (loop : Bool) (c : BrownianWinding.Convention) (k : ℤ),\n            2 ≤ k.natAbs →\n              have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n              MeasureTheory.MemLp (BrownianWinding.areaError c 1 k) (ENNReal.ofReal (2 * p)) P ∧\n                MeasureTheory.eLpNorm (BrownianWinding.areaError c 1 k) (ENNReal.ofReal (2 * p)) P ≤\n                  ENNReal.ofReal (C * ↑k ^ 2)"
+      },
+      "BrownianWinding.meshExponentialTail_le_rpow": {
+        "ok": true,
+        "module": "BrownianWinding.MeshTailBounds",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.meshExponentialTail_le_rpow : ∀ {C : ℝ},\n  0 < C → ∀ (β : ℝ), ∃ D > 0, ∀ (x : ℝ), 3 ≤ x → Real.exp (-(x ^ 4 * Real.log x ^ 24 / C)) ≤ D * x ^ (-β)"
+      },
+      "BrownianWinding.singleLevelPolynomialTail": {
+        "ok": true,
+        "module": "BrownianWinding.MeshTailAbsorption",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.singleLevelPolynomialTail : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (c : BrownianWinding.Convention) (loop : Bool) (β : ℝ),\n      0 < β →\n        ∃ K > 0,\n          ∃ J > 0,\n            ∀ (n : ℤ),\n              3 ≤ n.natAbs →\n                have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n                P {w | K * BrownianWinding.sectorRate n.natAbs < |BrownianWinding.areaError c 1 n w|} ≤\n                  ENNReal.ofReal (J * ↑n.natAbs ^ (-β))"
+      },
+      "BrownianWinding.integral_disk_log": {
+        "ok": true,
+        "module": "BrownianWinding.SharpDiskLog",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_disk_log : ∀ {a : ℝ},\n  0 < a → ∀ (v : ℂ), ∫ (y : ℂ), BrownianWinding.logPlus (a / ‖y - v‖) = Real.pi * a ^ 2 / 2"
+      },
+      "BrownianWinding.integral_logPlus_ratio_on_set_sharp": {
+        "ok": true,
+        "module": "BrownianWinding.SharpDiskLog",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_logPlus_ratio_on_set_sharp : ∀ {a : ℝ},\n  0 < a →\n    ∀ (v : ℂ) (E : Set ℂ),\n      MeasureTheory.MeasureSpace.volume E ≠ ⊤ →\n        ∫ (y : ℂ) in E, BrownianWinding.logPlus (a / ‖y - v‖) ≤\n          (MeasureTheory.MeasureSpace.volume E).toReal / 2 *\n            (1 + BrownianWinding.logPlus (Real.pi * a ^ 2 / (MeasureTheory.MeasureSpace.volume E).toReal))"
+      },
+      "BrownianWinding.sectorArea_motionPath": {
+        "ok": true,
+        "module": "BrownianWinding.MotionScaling",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sectorArea_motionPath : ∀ (w : BrownianWinding.PlanarPath) {h : ℝ},\n  0 < h →\n    ∀ (c : BrownianWinding.Convention) (k : ℤ),\n      BrownianWinding.sectorArea c (BrownianWinding.motionPath h w) k = h * BrownianWinding.sectorArea c w k"
+      },
+      "BrownianWinding.areaError_motionPath": {
+        "ok": true,
+        "module": "BrownianWinding.MotionScaling",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.areaError_motionPath : ∀ (w : BrownianWinding.PlanarPath) {h : ℝ},\n  0 < h →\n    ∀ (c : BrownianWinding.Convention) (k : ℤ),\n      BrownianWinding.areaError c h k (BrownianWinding.motionPath h w) = h * BrownianWinding.areaError c 1 k w"
+      },
+      "BrownianWinding.integrable_bridgeCoefficient": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integrable_bridgeCoefficient : ∀ {h : ℝ},\n  0 < h →\n    ∀ (x z : ℂ), MeasureTheory.Integrable (BrownianWinding.bridgeCoefficient h x z) MeasureTheory.MeasureSpace.volume"
+      },
+      "BrownianWinding.ae_off_bridge_segment": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.ae_off_bridge_segment : ∀ (x z : ℂ), ∀ᵐ (y : ℂ), y ∉ segment ℝ x z"
+      },
+      "BrownianWinding.bridgeCoefficient_log_weighted_integrable_bound": {
+        "ok": true,
+        "module": "BrownianWinding.BridgeEstimates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.bridgeCoefficient_log_weighted_integrable_bound : ∃ C,\n  0 < C ∧\n    ∀ (h : ℝ) (x z : ℂ),\n      0 < h →\n        MeasureTheory.Integrable\n            (fun y =>\n              BrownianWinding.bridgeCoefficient h x z y *\n                (1 + BrownianWinding.logPlus (1 / BrownianWinding.bridgeU h x z y) ^ 2))\n            MeasureTheory.MeasureSpace.volume ∧\n          ∫ (y : ℂ),\n              BrownianWinding.bridgeCoefficient h x z y *\n                (1 + BrownianWinding.logPlus (1 / BrownianWinding.bridgeU h x z y) ^ 2) ≤\n            C * h"
+      },
+      "MeasureTheory.ae_finite_setOfPred_mem": {
+        "ok": true,
+        "module": "Mathlib.MeasureTheory.OuterMeasure.BorelCantelli",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@MeasureTheory.ae_finite_setOfPred_mem : ∀ {α : Type u_1} {ι : Type u_2} {F : Type u_3}\n  [inst : FunLike F (Set α) ENNReal] [inst_1 : MeasureTheory.OuterMeasureClass F α] [Countable ι] {μ : F}\n  {s : ι → Set α}, ∑' (i : ι), μ (s i) ≠ ⊤ → ∀ᵐ (x : α) ∂μ, {i | x ∈ s i}.Finite"
+      },
+      "BrownianWinding.sectorArea": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.sectorArea : BrownianWinding.Convention → BrownianWinding.PlanarPath → ℤ → ℝ"
+      },
+      "BrownianWinding.motionSectorMeans_core": {
+        "ok": true,
+        "module": "BrownianWinding.MotionMeanKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.motionSectorMeans_core : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    (∃ C > 0,\n        ∀ (n : ℤ),\n          3 ≤ n.natAbs →\n            |∫ (w : BrownianWinding.PlanarPath),\n                      2 * Real.pi * ↑n ^ 2 * BrownianWinding.sectorArea BrownianWinding.Convention.angle w n ∂μ -\n                    (1 - 1 / ↑n)| ≤\n                C / ↑n ^ 2 ∧\n              |∫ (w : BrownianWinding.PlanarPath),\n                      2 * Real.pi * ↑n ^ 2 * BrownianWinding.sectorArea BrownianWinding.Convention.chord w n ∂μ -\n                    1| ≤\n                C / ↑n ^ 2) ∧\n      ∀ (p : ℝ),\n        1 ≤ p →\n          ∃ C > 0,\n            ∀ (n : ℤ),\n              3 ≤ n.natAbs →\n                ENNReal.ofReal (1 / |↑n| - C / ↑n ^ 2) ≤\n                  MeasureTheory.eLpNorm\n                    (fun w =>\n                      2 * Real.pi * ↑n ^ 2 * BrownianWinding.sectorArea BrownianWinding.Convention.angle w n - 1)\n                    (ENNReal.ofReal p) μ"
+      },
+      "BrownianWinding.finset_sum_pow_succ_le_suffix": {
+        "ok": true,
+        "module": "BrownianWinding.WalkSuffixMoments",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.finset_sum_pow_succ_le_suffix : ∀ {ι : Type u_1} [inst : LinearOrder ι] (S : Finset ι) (f : ι → ℝ),\n  (∀ (i : ι), 0 ≤ f i) → ∀ (k : ℕ), (∑ i ∈ S, f i) ^ (k + 1) ≤ (↑k + 1) * ∑ i ∈ S, f i * (∑ j ∈ S with i ≤ j, f j) ^ k"
+      },
+      "BrownianWinding.External.yorBridgeAtom": {
+        "ok": true,
+        "module": "BrownianWinding.External.YorBridgeLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.External.yorBridgeAtom : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ} {x z y : ℂ},\n      0 < h →\n        y ∉ segment ℝ x z →\n          ∀ {k : ℤ},\n            k ≠ 0 →\n              have u := BrownianWinding.bridgeU h x z y;\n              have φ := BrownianWinding.bridgePhi x z y;\n              have θ := 2 * Real.pi * ↑k + φ;\n              (BrownianWinding.bridgeLaw μ h x z).real\n                  {w | y ∉ BrownianWinding.pathTrace w ∧ BrownianWinding.chordClosedIndex w y = k} =\n                Real.exp (-u * Real.cos φ) *\n                  (BrownianWinding.External.yorPhi u (θ - Real.pi) - BrownianWinding.External.yorPhi u (θ + Real.pi))"
+      },
+      "BrownianWinding.External.wiener_coordinate_sup_tail": {
+        "ok": true,
+        "module": "BrownianWinding.External.WienerSupremum",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.External.wiener_coordinate_sup_tail : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (imaginary : Bool) {a : ℝ},\n      0 ≤ a →\n        μ {w | ∃ t, a ≤ |if imaginary = Bool.true then (w t).im else (w t).re|} ≤\n          ENNReal.ofReal (2 * Real.exp (-a ^ 2 / 2))"
+      },
+      "BrownianWinding.mem_sector_glueMesh_iff_off_cell_disk": {
+        "ok": true,
+        "module": "BrownianWinding.ConfinedBoundedDifference",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.mem_sector_glueMesh_iff_off_cell_disk : ∀ {n : ℕ} {κ : ℝ} (z : BrownianWinding.Vertices n)\n  (u v : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath) (i : Fin (BrownianWinding.meshSize n)),\n  (∀ (j : Fin (BrownianWinding.meshSize n)), j ≠ i → u j = v j) →\n    (∀ (j : Fin (BrownianWinding.meshSize n)), (u j) 0 = z j.castSucc ∧ (u j) 1 = z j.succ) →\n      (∀ (j : Fin (BrownianWinding.meshSize n)), (v j) 0 = z j.castSucc ∧ (v j) 1 = z j.succ) →\n        u i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i) →\n          v i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i) →\n            ∀ y ∉ BrownianWinding.confinementDisk κ z i,\n              ∀ (c : BrownianWinding.Convention) (k : ℤ),\n                y ∈ BrownianWinding.sector c (BrownianWinding.glueMesh z u) k ↔\n                  y ∈ BrownianWinding.sector c (BrownianWinding.glueMesh z v) k"
+      },
+      "BrownianWinding.sectorArea_glueMesh_bounded_difference": {
+        "ok": true,
+        "module": "BrownianWinding.ConfinedBoundedDifference",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.sectorArea_glueMesh_bounded_difference : ∀ {n : ℕ} {κ : ℝ} (z : BrownianWinding.Vertices n)\n  (u v : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath) (i : Fin (BrownianWinding.meshSize n)),\n  (∀ (j : Fin (BrownianWinding.meshSize n)), j ≠ i → u j = v j) →\n    (∀ (j : Fin (BrownianWinding.meshSize n)), (u j) 0 = z j.castSucc ∧ (u j) 1 = z j.succ) →\n      (∀ (j : Fin (BrownianWinding.meshSize n)), (v j) 0 = z j.castSucc ∧ (v j) 1 = z j.succ) →\n        u i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i) →\n          v i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i) →\n            ∀ (c : BrownianWinding.Convention) (k : ℤ),\n              2 ≤ k.natAbs →\n                |BrownianWinding.sectorArea c (BrownianWinding.glueMesh z u) k -\n                      BrownianWinding.sectorArea c (BrownianWinding.glueMesh z v) k| ≤\n                  Real.pi * BrownianWinding.meshRadius κ n ^ 2"
+      },
+      "BrownianWinding.sectorIntegral_glueMesh_bounded_difference": {
+        "ok": true,
+        "module": "BrownianWinding.ConfinedBoundedDifference",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.sectorIntegral_glueMesh_bounded_difference : ∀ {n : ℕ} {κ : ℝ} (z : BrownianWinding.Vertices n)\n  (u v : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath) (i : Fin (BrownianWinding.meshSize n)),\n  (∀ (j : Fin (BrownianWinding.meshSize n)), j ≠ i → u j = v j) →\n    (∀ (j : Fin (BrownianWinding.meshSize n)), (u j) 0 = z j.castSucc ∧ (u j) 1 = z j.succ) →\n      (∀ (j : Fin (BrownianWinding.meshSize n)), (v j) 0 = z j.castSucc ∧ (v j) 1 = z j.succ) →\n        u i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i) →\n          v i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i) →\n            ∀ (c : BrownianWinding.Convention) (k : ℤ),\n              2 ≤ k.natAbs →\n                ∀ (f : ℂ → ℝ),\n                  Measurable f →\n                    ∀ {M : ℝ},\n                      0 ≤ M →\n                        (∀ (y : ℂ), |f y| ≤ M) →\n                          |(∫ (y : ℂ) in BrownianWinding.sector c (BrownianWinding.glueMesh z u) k, f y) -\n                                ∫ (y : ℂ) in BrownianWinding.sector c (BrownianWinding.glueMesh z v) k, f y| ≤\n                            M * (Real.pi * BrownianWinding.meshRadius κ n ^ 2)"
+      },
+      "BrownianWinding.sectorMeasureIntegral_glueMesh_bounded_difference": {
+        "ok": true,
+        "module": "BrownianWinding.ConfinedBoundedDifference",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.sectorMeasureIntegral_glueMesh_bounded_difference : ∀ {n : ℕ} {κ : ℝ} (z : BrownianWinding.Vertices n)\n  (u v : Fin (BrownianWinding.meshSize n) → BrownianWinding.PlanarPath) (i : Fin (BrownianWinding.meshSize n)),\n  (∀ (j : Fin (BrownianWinding.meshSize n)), j ≠ i → u j = v j) →\n    (∀ (j : Fin (BrownianWinding.meshSize n)), (u j) 0 = z j.castSucc ∧ (u j) 1 = z j.succ) →\n      (∀ (j : Fin (BrownianWinding.meshSize n)), (v j) 0 = z j.castSucc ∧ (v j) 1 = z j.succ) →\n        u i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i) →\n          v i ∈ BrownianWinding.staysIn (BrownianWinding.confinementDisk κ z i) →\n            ∀ (c : BrownianWinding.Convention) (k : ℤ),\n              2 ≤ k.natAbs →\n                ∀ (f : ℂ → ℝ),\n                  Measurable f →\n                    ∀ {M : ℝ},\n                      0 ≤ M →\n                        (∀ (y : ℂ), |f y| ≤ M) →\n                          |∫ (y : ℂ), f y ∂BrownianWinding.sectorMeasure c (BrownianWinding.glueMesh z u) k -\n                                ∫ (y : ℂ), f y ∂BrownianWinding.sectorMeasure c (BrownianWinding.glueMesh z v) k| ≤\n                            2 * Real.pi * ↑k ^ 2 * (M * (Real.pi * BrownianWinding.meshRadius κ n ^ 2))"
+      },
+      "BrownianWinding.subgaussian_centered_of_oscillation": {
+        "ok": true,
+        "module": "BrownianWinding.BoundedOscillation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.subgaussian_centered_of_oscillation : ∀ {Ω : Type u_1} [Nonempty Ω] [inst : MeasurableSpace Ω]\n  (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (f : Ω → ℝ),\n  Measurable f →\n    ∀ (d : NNReal),\n      (∀ (x y : Ω), |f x - f y| ≤ ↑d) →\n        ProbabilityTheory.HasSubgaussianMGF (fun x => f x - ∫ (y : Ω), f y ∂P) ((d / 2) ^ 2) P"
+      },
+      "BrownianWinding.subgaussian_centered_prod": {
+        "ok": true,
+        "module": "BrownianWinding.BoundedDifferencesCore",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.subgaussian_centered_prod : ∀ {A : Type u_1} {B : Type u_2} [inst : MeasurableSpace A]\n  [inst_1 : MeasurableSpace B] (P : MeasureTheory.Measure A) (Q : MeasureTheory.Measure B)\n  [MeasureTheory.IsProbabilityMeasure P] [MeasureTheory.IsProbabilityMeasure Q] (f : A × B → ℝ),\n  Measurable f →\n    ∀ (K : ℝ),\n      (∀ (p : A × B), |f p| ≤ K) →\n        ∀ (c₀ c₁ : NNReal),\n          ProbabilityTheory.HasSubgaussianMGF (fun a => ∫ (b : B), f (a, b) ∂Q - ∫ (p : A × B), f p ∂P.prod Q) c₀ P →\n            (∀ (a : A), ProbabilityTheory.HasSubgaussianMGF (fun b => f (a, b) - ∫ (b' : B), f (a, b') ∂Q) c₁ Q) →\n              ProbabilityTheory.HasSubgaussianMGF (fun p => f p - ∫ (r : A × B), f r ∂P.prod Q) (c₀ + c₁) (P.prod Q)"
+      },
+      "BrownianWinding.subgaussian_fin_boundedDifferences": {
+        "ok": true,
+        "module": "BrownianWinding.BoundedDifferences",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.subgaussian_fin_boundedDifferences : ∀ {n : ℕ} {Ω : Fin n → Type u_1}\n  [inst : (i : Fin n) → MeasurableSpace (Ω i)] [∀ (i : Fin n), Nonempty (Ω i)]\n  (ν : (i : Fin n) → MeasureTheory.Measure (Ω i)) [∀ (i : Fin n), MeasureTheory.IsProbabilityMeasure (ν i)]\n  (f : ((i : Fin n) → Ω i) → ℝ),\n  Measurable f →\n    ∀ (K : ℝ),\n      (∀ (w : (i : Fin n) → Ω i), |f w| ≤ K) →\n        ∀ (d : Fin n → NNReal),\n          (∀ (i : Fin n) (u v : (j : Fin n) → Ω j), (∀ (j : Fin n), j ≠ i → u j = v j) → |f u - f v| ≤ ↑(d i)) →\n            ProbabilityTheory.HasSubgaussianMGF\n              (fun w => f w - ∫ (u : (i : Fin n) → Ω i), f u ∂MeasureTheory.Measure.pi ν) (∑ i, (d i / 2) ^ 2)\n              (MeasureTheory.Measure.pi ν)"
+      },
+      "BrownianWinding.finite_boundedDifferences": {
+        "ok": true,
+        "module": "BrownianWinding.BoundedDifferences",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.finite_boundedDifferences : ∀ {n : ℕ} {Ω : Fin n → Type u_1}\n  [inst : (i : Fin n) → MeasurableSpace (Ω i)] [∀ (i : Fin n), Nonempty (Ω i)]\n  (ν : (i : Fin n) → MeasureTheory.Measure (Ω i)) [∀ (i : Fin n), MeasureTheory.IsProbabilityMeasure (ν i)]\n  (f : ((i : Fin n) → Ω i) → ℝ),\n  Measurable f →\n    ∀ (K : ℝ),\n      (∀ (w : (i : Fin n) → Ω i), |f w| ≤ K) →\n        ∀ (d : Fin n → NNReal),\n          (∀ (i : Fin n) (u v : (j : Fin n) → Ω j), (∀ (j : Fin n), j ≠ i → u j = v j) → |f u - f v| ≤ ↑(d i)) →\n            ∀ (a : ℝ),\n              0 ≤ a →\n                (MeasureTheory.Measure.pi ν)\n                    {w | a < |f w - ∫ (u : (i : Fin n) → Ω i), f u ∂MeasureTheory.Measure.pi ν|} ≤\n                  ENNReal.ofReal (2 * Real.exp (-(2 * a ^ 2) / ∑ i, ↑(d i) ^ 2))"
+      },
+      "BrownianWinding.polygonLength_le_of_vertex_bounds": {
+        "ok": true,
+        "module": "BrownianWinding.MeshTubeVolume",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.polygonLength_le_of_vertex_bounds : ∀ {n : ℕ},\n  0 < BrownianWinding.meshSize n →\n    ∀ (κ : ℝ) (z : BrownianWinding.Vertices n),\n      z 0 = 0 →\n        (∀ (i : Fin (BrownianWinding.meshSize n + 1)), ‖z i‖ ≤ BrownianWinding.meshRange κ n) →\n          (∀ (i : Fin (BrownianWinding.meshSize n)), ‖z i.succ - z i.castSucc‖ ≤ BrownianWinding.meshRadius κ n / 2) →\n            ∑ i, ‖z i.succ - z i.castSucc‖ + ‖z (Fin.last (BrownianWinding.meshSize n)) - z 0‖ ≤\n              BrownianWinding.meshRange κ n * √↑(BrownianWinding.meshSize n) / 2 + BrownianWinding.meshRange κ n"
+      },
+      "BrownianWinding.polygonTube_bounds_of_vertex_bounds": {
+        "ok": true,
+        "module": "BrownianWinding.MeshTubeVolume",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.polygonTube_bounds_of_vertex_bounds : ∀ {n : ℕ},\n  3 ≤ n →\n    ∀ {κ : ℝ},\n      0 ≤ κ →\n        ∀ (z : BrownianWinding.Vertices n),\n          z 0 = 0 →\n            (∀ (i : Fin (BrownianWinding.meshSize n + 1)), ‖z i‖ ≤ BrownianWinding.meshRange κ n) →\n              (∀ (i : Fin (BrownianWinding.meshSize n)),\n                  ‖z i.succ - z i.castSucc‖ ≤ BrownianWinding.meshRadius κ n / 2) →\n                have α := (MeasureTheory.MeasureSpace.volume (BrownianWinding.polygonTube z)).toReal;\n                α ≤\n                    2 * BrownianWinding.tubeRadius n *\n                        (BrownianWinding.meshRange κ n * √↑(BrownianWinding.meshSize n) / 2 +\n                          BrownianWinding.meshRange κ n) +\n                      Real.pi * (↑(BrownianWinding.meshSize n) + 1) * BrownianWinding.tubeRadius n ^ 2 ∧\n                  α ≤ (4 * √κ + 6 * Real.pi) * (1 / ↑n ^ 35) * √(Real.log ↑n)"
+      },
+      "BrownianWinding.confinedWeightedConcentration": {
+        "ok": true,
+        "module": "BrownianWinding.ConfinedWeightedConcentration",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.confinedWeightedConcentration : ∀ {k : ℤ},\n  3 ≤ k.natAbs →\n    ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n      BrownianWinding.IsPlanarWienerLaw μ →\n        ∀ {κ B : ℝ},\n          0 < κ →\n            ∀ (z : BrownianWinding.Vertices k.natAbs),\n              BrownianWinding.GoodMesh κ B z →\n                ∀ (c : BrownianWinding.Convention) (f : ℂ → ℝ),\n                  Measurable f →\n                    ∀ {M : ℝ},\n                      0 < M →\n                        (∀ (y : ℂ), |f y| ≤ M) →\n                          ∀ (a : ℝ),\n                            0 ≤ a →\n                              have P := BrownianWinding.confinedProductLaw μ κ z;\n                              have F := fun w =>\n                                ∫ (y : ℂ), f y ∂BrownianWinding.sectorMeasure c (BrownianWinding.glueMesh z w) k;\n                              P\n                                  {w |\n                                    a <\n                                      |F w -\n                                          ∫ (u : Fin (BrownianWinding.meshSize k.natAbs) → BrownianWinding.PlanarPath),\n                                            F u ∂P|} ≤\n                                ENNReal.ofReal\n                                  (2 *\n                                    Real.exp\n                                      (-(a ^ 2 * ↑(BrownianWinding.meshSize k.natAbs)) /\n                                        (2 * Real.pi ^ 4 * ↑k ^ 4 * M ^ 2 * BrownianWinding.meshRange κ k.natAbs ^ 4)))"
+      },
+      "BrownianWinding.meshRangeIncrementsProbability": {
+        "ok": true,
+        "module": "BrownianWinding.MeshRangeIncrements",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.meshRangeIncrementsProbability : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {β κ : ℝ},\n      0 < β →\n        128 * (β + 10) ≤ κ →\n          ∀ {n : ℕ},\n            3 ≤ n →\n              ∀ (loop : Bool),\n                have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n                P ((fun w => BrownianWinding.meshVertices w n) ⁻¹' BrownianWinding.meshRangeIncrementEvent κ)ᶜ ≤\n                  ENNReal.ofReal (12 * ↑n ^ (-β))"
+      },
+      "BrownianWinding.measurableSet_meshRangeIncrementEvent": {
+        "ok": true,
+        "module": "BrownianWinding.MeshRangeIncrements",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.measurableSet_meshRangeIncrementEvent : ∀ (n : ℕ) (κ : ℝ),\n  MeasurableSet (BrownianWinding.meshRangeIncrementEvent κ)"
+      },
+      "BrownianWinding.halfLoopLikelihood_eq_heatKernel_ratio": {
+        "ok": true,
+        "module": "BrownianWinding.LoopHalfComparison",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.halfLoopLikelihood_eq_heatKernel_ratio : ∀ (z : ℂ),\n  BrownianWinding.halfLoopLikelihood z =\n    ENNReal.ofReal (BrownianWinding.heatKernel (1 / 2) z 0 / BrownianWinding.heatKernel 1 0 0)"
+      },
+      "BrownianWinding.unitLoop_bothHalves_eq_withDensity": {
+        "ok": true,
+        "module": "BrownianWinding.LoopHalfComparison",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.unitLoop_bothHalves_eq_withDensity : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    have L :=\n      (MeasureTheory.Measure.map BrownianWinding.firstHalfPath μ).withDensity fun w =>\n        BrownianWinding.halfLoopLikelihood (w 1);\n    MeasureTheory.Measure.map BrownianWinding.firstHalfPath (BrownianWinding.bridgeLaw μ 1 0 0) = L ∧\n      MeasureTheory.Measure.map (BrownianWinding.firstHalfPath ∘ BrownianWinding.reversePlanarPath)\n          (BrownianWinding.bridgeLaw μ 1 0 0) =\n        L"
+      },
+      "BrownianWinding.unitLoop_bothHalves_le_twice_wiener": {
+        "ok": true,
+        "module": "BrownianWinding.LoopHalfComparison",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.unitLoop_bothHalves_le_twice_wiener : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    have ν := MeasureTheory.Measure.map BrownianWinding.firstHalfPath μ;\n    MeasureTheory.Measure.map BrownianWinding.firstHalfPath (BrownianWinding.bridgeLaw μ 1 0 0) ≤ 2 • ν ∧\n      MeasureTheory.Measure.map (BrownianWinding.firstHalfPath ∘ BrownianWinding.reversePlanarPath)\n          (BrownianWinding.bridgeLaw μ 1 0 0) ≤\n        2 • ν"
+      },
+      "BrownianWinding.measure_abs_sum_le_freedman": {
+        "ok": true,
+        "module": "BrownianWinding.FreedmanSums",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.measure_abs_sum_le_freedman : ∀ {Ω : Type u_1} [mΩ : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure P] (N : ℕ) (m : ℕ → MeasurableSpace Ω),\n  Monotone m →\n    (∀ j ≤ N, m j ≤ mΩ) →\n      ∀ (X D : ℕ → Ω → ℝ),\n        (∀ j < N, Measurable (X j)) →\n          (∀ j < N, Measurable (D j)) →\n            (∀ j < N, P[X j | m j] =ᵐ[P] 0) →\n              (∀ j < N, ∀ᵐ (ω : Ω) ∂P, P[fun z => X j z ^ 2 | m j] ω ≤ D j ω) →\n                ∀ {b x v : ℝ},\n                  0 ≤ x →\n                    0 < v →\n                      (∀ j < N, ∀ᵐ (ω : Ω) ∂P, |X j ω| ≤ b) →\n                        x / (2 * v) * b ≤ 1 →\n                          P {ω | x ≤ |∑ i ∈ Finset.range N, X i ω| ∧ ∑ i ∈ Finset.range N, D i ω ≤ v} ≤\n                            ENNReal.ofReal (2 * Real.exp (-(x ^ 2 / (4 * v))))"
+      },
+      "BrownianWinding.wernerSector_target": {
+        "ok": true,
+        "module": "BrownianWinding.WernerConvention",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wernerSector_target : ∀ (w : BrownianWinding.PlanarPath) (n : ℤ),\n  ∀ y ∉ BrownianWinding.pathTrace w,\n    y ∉ BrownianWinding.closingChord w →\n      (y ∈ BrownianWinding.sector BrownianWinding.Convention.werner w n ↔\n          BrownianWinding.chordClosedIndex w y = BrownianWinding.targetIndex w BrownianWinding.Convention.werner n y) ∧\n        (BrownianWinding.targetIndex w BrownianWinding.Convention.werner n y - n).natAbs ≤ 1 ∧\n          ∀ (v : BrownianWinding.PlanarPath),\n            v 0 = w 0 →\n              v 1 = w 1 →\n                BrownianWinding.targetIndex v BrownianWinding.Convention.werner n y =\n                  BrownianWinding.targetIndex w BrownianWinding.Convention.werner n y"
+      },
+      "BrownianWinding.wernerConventionAsymptotics": {
+        "ok": true,
+        "module": "BrownianWinding.WernerConvention",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wernerConventionAsymptotics : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    (BrownianWinding.HasSectorRate (BrownianWinding.bridgeLaw μ 1 0 0)\n          (BrownianWinding.areaError BrownianWinding.Convention.werner 1) ∧\n        BrownianWinding.HasSectorRate μ (BrownianWinding.areaError BrownianWinding.Convention.werner 1) ∧\n          ∀ (h : ℝ),\n            0 < h →\n              BrownianWinding.HasSectorRate (MeasureTheory.Measure.map (BrownianWinding.motionPath h) μ)\n                (BrownianWinding.areaError BrownianWinding.Convention.werner h)) ∧\n      BrownianWinding.HasOccupationAsymptotics (BrownianWinding.bridgeLaw μ 1 0 0) BrownianWinding.Convention.werner 1 ∧\n        BrownianWinding.HasOccupationAsymptotics μ BrownianWinding.Convention.werner 1 ∧\n          ∀ (h : ℝ),\n            0 < h →\n              BrownianWinding.HasOccupationAsymptotics (MeasureTheory.Measure.map (BrownianWinding.motionPath h) μ)\n                BrownianWinding.Convention.werner h"
+      },
+      "BrownianWinding.besselLaplace_normalization": {
+        "ok": true,
+        "module": "BrownianWinding.G2.LiftedDensityAnalytic",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.besselLaplace_normalization : ∀ {h r α q : ℝ},\n  0 < h →\n    0 < r →\n      0 < q →\n        have d := r / (2 * h);\n        have b := q + 1 / (2 * h);\n        have A := 1 + 2 * h * q;\n        d ^ α * Real.exp (-r ^ 2 / (2 * h)) / (2 * h) * ((1 / b) ^ (α + 1) * Real.exp (d ^ 2 / b)) =\n          r ^ α * (1 / A) ^ (α + 1) * Real.exp (-q * r ^ 2 / A)"
+      },
+      "BrownianWinding.integral_bessel_laplace_series": {
+        "ok": true,
+        "module": "BrownianWinding.G2.LiftedDensityAnalytic",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_bessel_laplace_series : ∀ {α a b : ℝ},\n  0 ≤ α →\n    0 < a →\n      0 < b →\n        ∫ (u : ℝ) in Set.Ioi 0,\n            ∑' (j : ℕ), a ^ j / (↑j.factorial * Real.Gamma (↑j + α + 1)) * (u ^ (↑j + α) * Real.exp (-(b * u))) =\n          (1 / b) ^ (α + 1) * Real.exp (a / b)"
+      },
+      "BrownianWinding.integrableOn_besselIFirst_order": {
+        "ok": true,
+        "module": "BrownianWinding.G2.LiftedDensityAnalytic",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integrableOn_besselIFirst_order : ∀ {u : ℝ},\n  0 < u →\n    MeasureTheory.IntegrableOn (fun ν => BrownianWinding.besselIFirst ν u) (Set.Ici 0) MeasureTheory.MeasureSpace.volume"
+      },
+      "BrownianWinding.harmonicRadial_derivatives": {
+        "ok": true,
+        "module": "BrownianWinding.G2.LiftedDensityAnalytic",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.harmonicRadial_derivatives : ∀ {α r : ℝ},\n  0 < r →\n    ∀ {G G₁ : ℝ → ℝ} {G₂ : ℝ},\n      HasDerivAt G (G₁ (r ^ 2)) (r ^ 2) →\n        HasDerivAt G₁ G₂ (r ^ 2) →\n          have f := fun x => x ^ α * G (x ^ 2);\n          have f₁ := fun x => x ^ α * (α / x * G (x ^ 2) + 2 * x * G₁ (x ^ 2));\n          have f₂ :=\n            r ^ α *\n              (α / r * (α / r * G (r ^ 2) + 2 * r * G₁ (r ^ 2)) - α / r ^ 2 * G (r ^ 2) + (2 * α + 2) * G₁ (r ^ 2) +\n                4 * r ^ 2 * G₂);\n          HasDerivAt f (f₁ r) r ∧\n            HasDerivAt f₁ f₂ r ∧\n              (f₂ + f₁ r / r - α ^ 2 * f r / r ^ 2) / 2 = r ^ α * (2 * (α + 1) * G₁ (r ^ 2) + 2 * r ^ 2 * G₂)"
+      },
+      "BrownianWinding.measurable_liftedEndpointDensity_weight": {
+        "ok": true,
+        "module": "BrownianWinding.G2.LiftedDensityAnalytic",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.measurable_liftedEndpointDensity_weight : ∀ {h r : ℝ},\n  0 < h →\n    0 < r →\n      Measurable fun p =>\n        if 0 < p.1 then ENNReal.ofReal (p.1 * BrownianWinding.liftedEndpointDensity h r p.1 p.2) else 0"
+      },
+      "BrownianWinding.loopChordSectorArea_mean": {
+        "ok": true,
+        "module": "BrownianWinding.LoopRadialYor",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.loopChordSectorArea_mean : ∀ (μ : MeasureTheory.Measure BrownianWinding.PlanarPath),\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {n : ℤ},\n      n ≠ 0 →\n        ∫ (w : BrownianWinding.PlanarPath),\n            BrownianWinding.sectorArea BrownianWinding.Convention.chord w n ∂BrownianWinding.bridgeLaw μ 1 0 0 =\n          1 / (2 * Real.pi * ↑n ^ 2)"
+      },
+      "BrownianWinding.planarWienerMeasure": {
+        "ok": true,
+        "module": "BrownianWinding.PlanarWienerFromContinuousVersion",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.planarWienerMeasure : MeasureTheory.Measure BrownianWinding.PlanarPath"
+      },
+      "BrownianWinding.isPlanarWienerLaw_planarWienerMeasure": {
+        "ok": true,
+        "module": "BrownianWinding.PlanarWienerFromContinuousVersion",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.isPlanarWienerLaw_planarWienerMeasure : BrownianWinding.IsPlanarWienerLaw\n  BrownianWinding.planarWienerMeasure"
+      },
+      "BrownianWinding.measurable_bridgePath": {
+        "ok": true,
+        "module": "BrownianWinding.Paths",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.measurable_bridgePath : ∀ (h : ℝ) (x z : ℂ), Measurable (BrownianWinding.bridgePath h x z)"
+      },
+      "BrownianWinding.besselIFirst": {
+        "ok": true,
+        "module": "BrownianWinding.G2.BesselKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.besselIFirst : ℝ → ℝ → ℝ"
+      },
+      "BrownianWinding.liftedEndpointDensity": {
+        "ok": true,
+        "module": "BrownianWinding.G2.BesselKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.liftedEndpointDensity : ℝ → ℝ → ℝ → ℝ → ℝ"
+      },
+      "BrownianWinding.External.yorPhi": {
+        "ok": true,
+        "module": "BrownianWinding.G2.YorKernel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.External.yorPhi : ℝ → ℝ → ℝ"
+      },
+      "BrownianWinding.besselRepresentations": {
+        "ok": true,
+        "module": "BrownianWinding.G2.BesselRepresentations",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.besselRepresentations : ∀ {ν u : ℝ},\n  0 ≤ ν →\n    0 < u →\n      BrownianWinding.besselIFirst ν u = ∑' (j : ℕ), (u / 2) ^ (2 * ↑j + ν) / (↑j.factorial * Real.Gamma (↑j + ν + 1)) ∧\n        BrownianWinding.besselIFirst ν u =\n            (1 / Real.pi * ∫ (t : ℝ) in Set.Icc 0 Real.pi, Real.exp (u * Real.cos t) * Real.cos (ν * t)) -\n              Real.sin (Real.pi * ν) / Real.pi * ∫ (t : ℝ) in Set.Ioi 0, Real.exp (-u * Real.cosh t - ν * t) ∧\n          BrownianWinding.besselKZero u = ∫ (t : ℝ) in Set.Ioi 0, Real.exp (-u * Real.cosh t)"
+      },
+      "BrownianWinding.besselIFirst_eq_schlafliI": {
+        "ok": true,
+        "module": "BrownianWinding.G2.SchlafliOrderContinuity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.besselIFirst_eq_schlafliI : ∀ {ν u : ℝ},\n  0 ≤ ν → 0 < u → BrownianWinding.besselIFirst ν u = BrownianWinding.schlafliI ν u"
+      },
+      "BrownianWinding.ae_besselIFirst_eq_schlafli_abelform": {
+        "ok": true,
+        "module": "BrownianWinding.G2.SchlafliFirstKind",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.ae_besselIFirst_eq_schlafli_abelform : ∀ {u : ℝ},\n  0 < u →\n    ∀ᵐ (ν : ℝ) ∂MeasureTheory.MeasureSpace.volume.restrict (Set.Ioi 0),\n      BrownianWinding.besselIFirst ν u =\n        (1 / Real.pi * ∫ (t : ℝ) in Set.Icc 0 Real.pi, Real.exp (u * Real.cos t) * Real.cos (ν * t)) -\n          Real.sin (Real.pi * ν) / Real.pi * ∫ (t : ℝ) in Set.Ioi 0, Real.exp (-u * Real.cosh t - ν * t)"
+      },
+      "BrownianWinding.gaussianWalk_kac_moment_bound": {
+        "ok": true,
+        "module": "BrownianWinding.GaussianWalkKac",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.gaussianWalk_kac_moment_bound : ∀ (T : ℕ) {f : ℂ → ℝ},\n  Measurable f →\n    (∀ (z : ℂ), 0 ≤ f z ∧ f z ≤ 1) →\n      ∀ {U : ℝ},\n        0 < U →\n          (∀ (x : ℂ), BrownianWinding.walkPotential T f x ≤ U) →\n            ∀ (k A : ℕ),\n              A ≤ T →\n                ∀ (x : ℂ),\n                  ∫ (v : Fin A → ℂ), BrownianWinding.walkOccupation f x v ^ k ∂BrownianWinding.gaussianWalkLaw A ≤\n                    ↑k.factorial * U ^ k"
+      },
+      "BrownianWinding.liftedEndpointLaw_eq_density_from_grid": {
+        "ok": true,
+        "module": "BrownianWinding.LiftedDensityFromGrid",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.liftedEndpointLaw_eq_density_from_grid : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ {h : ℝ} {x y : ℂ},\n      0 < h →\n        x ≠ y →\n          MeasureTheory.Measure.map (BrownianWinding.liftedMotionEndpoint h x y) μ =\n            MeasureTheory.MeasureSpace.volume.withDensity (BrownianWinding.liftedEndpointDensityWeight h ‖x - y‖)"
+      },
+      "BrownianWinding.integral_liftedBackwardTest_terminal": {
+        "ok": true,
+        "module": "BrownianWinding.LiftedBackwardGridLimit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.integral_liftedBackwardTest_terminal : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (ξ : ℝ) {q h : ℝ},\n      0 < q →\n        0 < h →\n          ∀ {x y : ℂ},\n            x ≠ y →\n              ∫ (w : BrownianWinding.PlanarPath),\n                  BrownianWinding.liftedBackwardTest ξ q h\n                    (h, (BrownianWinding.translatedMotion h x w) 1 - y,\n                      BrownianWinding.angularIncrement (BrownianWinding.translatedMotion h x w) y) ∂μ =\n                BrownianWinding.liftedBackwardTest ξ q h (0, x - y, 0)"
+      },
+      "BrownianWinding.liftedEndpoint_power_laplace_fourier_transform_explicit": {
+        "ok": true,
+        "module": "BrownianWinding.LiftedBackwardGridLimit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.liftedEndpoint_power_laplace_fourier_transform_explicit : ∀\n  {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (ξ : ℝ) {q h : ℝ},\n      0 < q →\n        0 < h →\n          ∀ {x y : ℂ},\n            x ≠ y →\n              ∫ (w : BrownianWinding.PlanarPath),\n                  have W := BrownianWinding.translatedMotion h x w;\n                  ↑(‖W 1 - y‖ ^ |ξ| * Real.exp (-(q * ‖W 1 - y‖ ^ 2))) *\n                    Complex.exp (↑(ξ * BrownianWinding.angularIncrement W y) * Complex.I) ∂μ =\n                ↑(‖x - y‖ ^ |ξ| * (1 + 2 * q * h) ^ (-(|ξ| + 1)) * Real.exp (-(q * ‖x - y‖ ^ 2) / (1 + 2 * q * h)))"
+      },
+      "BrownianWinding.lintegral_motion_terminal_joint": {
+        "ok": true,
+        "module": "BrownianWinding.TerminalDisintegration",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.lintegral_motion_terminal_joint : ∀ {μ : MeasureTheory.Measure BrownianWinding.PlanarPath},\n  BrownianWinding.IsPlanarWienerLaw μ →\n    ∀ (h : ℝ) (x : ℂ) {F : ℂ × BrownianWinding.PlanarPath → ENNReal},\n      Measurable F →\n        ∫⁻ (w : BrownianWinding.PlanarPath),\n            F (x + √h • w 1, { toFun := fun t => x + (BrownianWinding.motionPath h w) t, continuous_toFun := ⋯ }) ∂μ =\n          ∫⁻ (z : ℂ),\n            ∫⁻ (v : BrownianWinding.PlanarPath),\n              F\n                (z,\n                  v) ∂BrownianWinding.bridgeLaw μ h x\n                z ∂MeasureTheory.Measure.map (fun z => x + √h • z) (BrownianWinding.gaussianIncrement 1)"
+      },
+      "BrownianWinding.motion_terminal_gaussian_density": {
+        "ok": true,
+        "module": "BrownianWinding.TerminalJointDensity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "@BrownianWinding.motion_terminal_gaussian_density : ∀ {h : ℝ},\n  0 < h →\n    ∀ (x : ℂ),\n      MeasureTheory.Measure.map (fun z => x + √h • z) (BrownianWinding.gaussianIncrement 1) =\n        MeasureTheory.MeasureSpace.volume.withDensity fun z =>\n          ENNReal.ofReal (BrownianWinding.planarGaussianDensity h x z)"
+      },
+      "BrownianWinding.wienerSingleLevelAsymptotics": {
+        "ok": true,
+        "module": "BrownianWinding.CanonicalPaperResults",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wienerSingleLevelAsymptotics : have μ := BrownianWinding.planarWienerMeasure;\n(∀ (c : BrownianWinding.Convention),\n    BrownianWinding.HasSectorRate (BrownianWinding.bridgeLaw μ 1 0 0) (BrownianWinding.areaError c 1)) ∧\n  (∀ (c : BrownianWinding.Convention), BrownianWinding.HasSectorRate μ (BrownianWinding.areaError c 1)) ∧\n    ∀ (c : BrownianWinding.Convention) (h : ℝ),\n      0 < h →\n        BrownianWinding.HasSectorRate (MeasureTheory.Measure.map (BrownianWinding.motionPath h) μ)\n          (BrownianWinding.areaError c h)"
+      },
+      "BrownianWinding.wienerWernerConventionAsymptotics": {
+        "ok": true,
+        "module": "BrownianWinding.CanonicalPaperResults",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wienerWernerConventionAsymptotics : have μ := BrownianWinding.planarWienerMeasure;\n(BrownianWinding.HasSectorRate (BrownianWinding.bridgeLaw μ 1 0 0)\n      (BrownianWinding.areaError BrownianWinding.Convention.werner 1) ∧\n    BrownianWinding.HasSectorRate μ (BrownianWinding.areaError BrownianWinding.Convention.werner 1) ∧\n      ∀ (h : ℝ),\n        0 < h →\n          BrownianWinding.HasSectorRate (MeasureTheory.Measure.map (BrownianWinding.motionPath h) μ)\n            (BrownianWinding.areaError BrownianWinding.Convention.werner h)) ∧\n  BrownianWinding.HasOccupationAsymptotics (BrownianWinding.bridgeLaw μ 1 0 0) BrownianWinding.Convention.werner 1 ∧\n    BrownianWinding.HasOccupationAsymptotics μ BrownianWinding.Convention.werner 1 ∧\n      ∀ (h : ℝ),\n        0 < h →\n          BrownianWinding.HasOccupationAsymptotics (MeasureTheory.Measure.map (BrownianWinding.motionPath h) μ)\n            BrownianWinding.Convention.werner h"
+      },
+      "BrownianWinding.wienerLoopSectorMoments": {
+        "ok": true,
+        "module": "BrownianWinding.CanonicalPaperResults",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wienerLoopSectorMoments : have μ := BrownianWinding.planarWienerMeasure;\nhave P := BrownianWinding.bridgeLaw μ 1 0 0;\n(∀ (p : ℝ),\n    0 < p →\n      Filter.Tendsto\n        (fun n =>\n          ↑n.natAbs ^ (2 * p) *\n            ∫ (w : BrownianWinding.PlanarPath), BrownianWinding.sectorArea BrownianWinding.Convention.chord w n ^ p ∂P)\n        BrownianWinding.highLevels (nhds ((2 * Real.pi) ^ (-p)))) ∧\n  ∃ C > 0,\n    ∀ (n : ℤ),\n      3 ≤ n.natAbs →\n        have r :=\n          ↑n ^ 4 *\n              ∫ (w : BrownianWinding.PlanarPath),\n                BrownianWinding.sectorArea BrownianWinding.Convention.chord w n ^ 2 ∂P -\n            1 / (4 * Real.pi ^ 2);\n        0 ≤ r ∧ r ≤ C * BrownianWinding.sectorRate n.natAbs ^ 2"
+      },
+      "BrownianWinding.wienerMotionSectorMeans": {
+        "ok": true,
+        "module": "BrownianWinding.CanonicalPaperResults",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wienerMotionSectorMeans : have μ := BrownianWinding.planarWienerMeasure;\n(∃ C > 0,\n    ∀ (n : ℤ),\n      3 ≤ n.natAbs →\n        |∫ (w : BrownianWinding.PlanarPath),\n                  2 * Real.pi * ↑n ^ 2 * BrownianWinding.sectorArea BrownianWinding.Convention.angle w n ∂μ -\n                (1 - 1 / ↑n)| ≤\n            C / ↑n ^ 2 ∧\n          |∫ (w : BrownianWinding.PlanarPath),\n                  2 * Real.pi * ↑n ^ 2 * BrownianWinding.sectorArea BrownianWinding.Convention.chord w n ∂μ -\n                1| ≤\n            C / ↑n ^ 2) ∧\n  ∀ (p : ℝ),\n    1 ≤ p →\n      ∃ C > 0,\n        ∀ (n : ℤ),\n          3 ≤ n.natAbs →\n            ENNReal.ofReal (1 / |↑n| - C / ↑n ^ 2) ≤\n              MeasureTheory.eLpNorm (BrownianWinding.areaError BrownianWinding.Convention.angle 1 n) (ENNReal.ofReal p)\n                μ"
+      },
+      "BrownianWinding.wienerCumulativeAsymptotics": {
+        "ok": true,
+        "module": "BrownianWinding.CanonicalPaperResults",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wienerCumulativeAsymptotics : have μ := BrownianWinding.planarWienerMeasure;\n∀ (loop : Bool),\n  have P := if loop = Bool.true then BrownianWinding.bridgeLaw μ 1 0 0 else μ;\n  (∀ (p : ℝ),\n      0 < p →\n        ∃ C > 0,\n          ∀ (N : ℕ),\n            3 ≤ N →\n              MeasureTheory.MemLp (BrownianWinding.cumulativeError N) (ENNReal.ofReal p) P ∧\n                MeasureTheory.eLpNorm (BrownianWinding.cumulativeError N) (ENNReal.ofReal p) P ≤\n                  ENNReal.ofReal (C * BrownianWinding.sectorRate N)) ∧\n    (∀ᵐ (w : BrownianWinding.PlanarPath) ∂P,\n        ∃ C > 0, ∃ M ≥ 3, ∀ (N : ℕ), M ≤ N → |BrownianWinding.cumulativeError N w| ≤ C * BrownianWinding.sectorRate N) ∧\n      (∃ C > 0,\n          ∀ (N : ℕ),\n            3 ≤ N →\n              |∫ (w : BrownianWinding.PlanarPath), 2 * Real.pi * ↑N * BrownianWinding.cumulativeArea w N ∂P -\n                    (1 + 1 / (2 * ↑N))| ≤\n                C / ↑N ^ 2) ∧\n        ∀ (p : ℝ),\n          1 ≤ p →\n            ∃ C > 0,\n              ∀ (N : ℕ),\n                3 ≤ N →\n                  ENNReal.ofReal (1 / (2 * ↑N) - C / ↑N ^ 2) ≤\n                    MeasureTheory.eLpNorm (BrownianWinding.cumulativeError N) (ENNReal.ofReal p) P"
+      },
+      "BrownianWinding.wienerSingleSectorOccupation": {
+        "ok": true,
+        "module": "BrownianWinding.CanonicalPaperResults",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "has_sorry_ax": false,
+        "custom_axioms": [],
+        "signature": "BrownianWinding.wienerSingleSectorOccupation : have μ := BrownianWinding.planarWienerMeasure;\n(∀ (c : BrownianWinding.Convention), BrownianWinding.HasOccupationAsymptotics (BrownianWinding.bridgeLaw μ 1 0 0) c 1) ∧\n  (∀ (c : BrownianWinding.Convention), BrownianWinding.HasOccupationAsymptotics μ c 1) ∧\n    ∀ (c : BrownianWinding.Convention) (h : ℝ),\n      0 < h → BrownianWinding.HasOccupationAsymptotics (MeasureTheory.Measure.map (BrownianWinding.motionPath h) μ) c h"
+      }
+    },
+    "invocation": {
+      "command": [
+        "/tmp/bw-verso-g1.YCI5uF/stage2-direct-sysroot/bin/recorded-lake",
+        "env",
+        "lean",
+        "--stdin"
+      ],
+      "exit": 0,
+      "commit": "1bbece763fdef3b0e7f0ce4673f05242be66696d",
+      "input_sha256": "88b1effc540de7a3644a60b4b2035c74b2c2075cd9ea43bb54609c89ef05f301",
+      "log_dir": "/tmp/bw-verso-g1.YCI5uF/g2-lean-batch-1bbece7-lactnp_b/probes"
+    }
+  },
+  "overall_ok": true
+}

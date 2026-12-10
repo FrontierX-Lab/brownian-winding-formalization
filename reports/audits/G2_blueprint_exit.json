@@ -1,0 +1,7 @@
+{
+  "commit": "1bbece763fdef3b0e7f0ce4673f05242be66696d",
+  "mode": "blueprint",
+  "process_exit": {
+    "native-verso": 0
+  }
+}

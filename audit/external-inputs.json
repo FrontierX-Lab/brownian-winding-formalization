@@ -1,0 +1,195 @@
+{
+  "schema_version": "2.0",
+  "external_inputs": [
+    {
+      "id": "EXT-bessel-dlmf",
+      "statement": "Integral formula for I_ν and K_ν for positive real argument, and defining series of I_ν.",
+      "input_kind": "literature_candidate",
+      "source": {
+        "kind": "classical",
+        "id": "bessel-dlmf",
+        "ref": "10.25.2, 10.32.4, 10.32.9",
+        "citation": "NIST DLMF §§10.25, 10.32, equations 10.25.2, 10.32.4 and 10.32.9.",
+        "in_project": false,
+        "url": "https://dlmf.nist.gov/10.32"
+      },
+      "conditions": "Positive argument, real ν≥0 for I_ν; ν=0 for K_ν.",
+      "lean_interface": "BrownianWinding.besselRepresentations",
+      "used_by": [
+        "EXT-yor-bridge-atom",
+        "T-bessel-bound"
+      ],
+      "stage2_plan": "The Gamma series and Schläfli representation of Iν, and the order-zero integral for K₀, match the three formulas in the positive-real scope used in the paper.",
+      "status": "verified",
+      "origin": "external_known",
+      "notes": "The Gamma series and Schläfli representation of Iν, and the order-zero integral for K₀, match the three formulas in the positive-real scope used in the paper.",
+      "evidence_ref": "audit/validation.json"
+    },
+    {
+      "id": "EXT-loop-mean",
+      "statement": "Unit planar Brownian loop area of cyclic winding n≠0 has exact mean 1/(2πn²).",
+      "input_kind": "literature_candidate",
+      "source": {
+        "kind": "classical",
+        "id": "loop-mean",
+        "ref": "Theorem 5.1",
+        "citation": "Garban and Trujillo Ferreras (2006), The expected area of the filled planar Brownian loop is π/5, Theorem 5.1.",
+        "in_project": false,
+        "url": "https://arxiv.org/abs/math/0504496"
+      },
+      "conditions": "Unit rooted planar Brownian bridge from 0 to 0 and n∈ℤ≠0.",
+      "lean_interface": "BrownianWinding.loopChordSectorArea_mean",
+      "used_by": [
+        "T-cor-1.3",
+        "T-cor-1.5"
+      ],
+      "stage2_plan": "Radial integration of the proved Yor formula yields the exact mean for every nonzero signed index.",
+      "status": "verified",
+      "origin": "external_known",
+      "notes": "Radial integration of the proved Yor formula yields the exact mean for every nonzero signed index.",
+      "evidence_ref": "audit/validation.json"
+    },
+    {
+      "id": "EXT-kac-moments",
+      "statement": "Kac moment bound for nonnegative additive functionals of a Markov process.",
+      "input_kind": "literature_candidate",
+      "source": {
+        "kind": "classical",
+        "id": "kac-moments",
+        "ref": "Equations (1)–(4)",
+        "citation": "Fitzsimmons and Pitman (1999), Kac's moment formula and the Feynman–Kac formula for additive functionals of a Markov process, equations (1)–(4), pp.118–121.",
+        "in_project": false,
+        "url": "https://www.stat.berkeley.edu/~pitman/kac.pdf"
+      },
+      "conditions": "For the discrete finite-horizon application, include repeated indices by the time-zero term; prove the discrete ordered-index inequality.",
+      "lean_interface": "BrownianWinding.gaussianWalk_kac_moment_bound",
+      "used_by": [
+        "T-mesh-potential"
+      ],
+      "stage2_plan": "The factorial moment bound is proved for the finite standard planar Gaussian walk and its shorter horizons, including repeated observation indices.",
+      "status": "verified",
+      "origin": "external_known",
+      "notes": "The factorial moment bound is proved for the finite standard planar Gaussian walk and its shorter horizons, including repeated observation indices.",
+      "evidence_ref": "audit/validation.json"
+    },
+    {
+      "id": "EXT-freedman",
+      "statement": "Exponential tail of bounded-increment martingales on the event of bounded predictable quadratic variation.",
+      "input_kind": "literature_candidate",
+      "source": {
+        "kind": "classical",
+        "id": "freedman",
+        "ref": "Theorem (1.6); Lemma (1.3)",
+        "citation": "Freedman (1975), On Tail Probabilities for Martingales, Theorem (1.6) and exponential-supermartingale Lemma (1.3).",
+        "in_project": false
+      },
+      "conditions": "Bounded increments and predictable variance; derive the precise restricted range and constants appearing in §5.",
+      "lean_interface": "BrownianWinding.measure_abs_sum_le_freedman",
+      "used_by": [
+        "T-mesh-winding"
+      ],
+      "stage2_plan": "The exact proof used in the paper passed the complete native audit.",
+      "status": "verified",
+      "origin": "external_known",
+      "notes": "The exact proof used in the paper passed the complete native audit.",
+      "evidence_ref": "audit/validation.json"
+    },
+    {
+      "id": "EXT-bounded-differences",
+      "statement": "Independent bounded-differences inequality with exponent −2a²/Σ cᵢ².",
+      "input_kind": "literature_candidate",
+      "source": {
+        "kind": "classical",
+        "id": "bounded-differences",
+        "ref": "§3",
+        "citation": "McDiarmid (1989), On the method of bounded differences, Surveys in Combinatorics, pp.148–188, §3.",
+        "in_project": false
+      },
+      "conditions": "A bounded measurable real test of finitely many independent coordinates, with coordinatewise oscillation bounds.",
+      "lean_interface": "BrownianWinding.finite_boundedDifferences",
+      "used_by": [
+        "T-concentration",
+        "T-weighted-concentration"
+      ],
+      "stage2_plan": "The exact proof used in the paper passed the complete native audit.",
+      "status": "verified",
+      "origin": "external_known",
+      "notes": "The exact proof used in the paper passed the complete native audit.",
+      "evidence_ref": "audit/validation.json"
+    },
+    {
+      "id": "EXT-cover-heat-kernel",
+      "statement": "q_h(r,r′;θ)=exp(−(r²+r′²)/(2h))/(πh) ∫₀∞ cos(νθ)I_ν(u)dν.",
+      "input_kind": "external_placeholder",
+      "source": {
+        "kind": "paper",
+        "id": "Brassesco1992",
+        "ref": "Theorem 1, equation (2.4), p.1499",
+        "citation": "Stella Brassesco, A Note on Planar Brownian Motion, Ann. Probab. 20(3), 1498–1503 (1992), Theorem 1, equation (2.4), p.1499, DOI 10.1214/aop/1176989703.",
+        "url": "https://projecteuclid.org/journals/annals-of-probability/volume-20/issue-3/A-Note-on-Planar-Brownian-Motion/10.1214/aop/1176989703.pdf",
+        "in_project": false
+      },
+      "conditions": "Planar Brownian motion starts away from the observation point; t,r,r′>0. The reference density uses r′ dr′ dθ.",
+      "lean_interface": "BrownianWinding.liftedEndpointLaw_eq_density_from_grid",
+      "used_by": [
+        "T-lifted-density",
+        "EXT-yor-bridge-atom"
+      ],
+      "stage2_plan": "The stopped Gaussian-grid Laplace–Fourier proof gives the joint radius and lifted-angle density with reference r′ dr′ dθ, through the original public density statement.",
+      "status": "verified",
+      "origin": "external_known",
+      "notes": "The stopped Gaussian-grid Laplace–Fourier proof gives the joint radius and lifted-angle density with reference r′ dr′ dθ, through the original public density statement.",
+      "evidence_ref": "audit/validation.json"
+    },
+    {
+      "id": "EXT-yor-bridge-atom",
+      "statement": "For an arbitrary-endpoint planar Brownian bridge and k≠0, the winding atom equals exp(-u cos φ) times the difference of Yor's functions Φ_u at θ−π and θ+π.",
+      "input_kind": "external_placeholder",
+      "source": {
+        "kind": "paper",
+        "id": "Yor1980",
+        "ref": "Theorem (6.2), Eq. (6.4), pp. 89–90 and Eq. (5.3), p. 84",
+        "citation": "Marc Yor, Loi de l'indice du lacet Brownien, et distribution de Hartman-Watson, Z. Wahrscheinlichkeitstheorie verw. Gebiete 53 (1980), 71–95, Theorem (6.2), equations (5.3) and (6.4).",
+        "url": "https://link.springer.com/content/pdf/10.1007/BF00531612.pdf#page=20",
+        "in_project": false
+      },
+      "conditions": "Translate the observation point to zero. Duration h>0, observation point off the segment between endpoints, and k∈ℤ nonzero.",
+      "lean_interface": "BrownianWinding.External.yorBridgeAtom",
+      "used_by": [
+        "T-prop-2.1",
+        "T-lem-2.2",
+        "EXT-loop-mean"
+      ],
+      "stage2_plan": "Terminal bridge disintegration, polar branches, continuities, and the exact lifted density identify the atom at every endpoint off the chord.",
+      "status": "verified",
+      "origin": "external_known",
+      "notes": "Terminal bridge disintegration, polar branches, continuities, and the exact lifted density identify the atom at every endpoint off the chord.",
+      "evidence_ref": "audit/validation.json"
+    },
+    {
+      "id": "EXT-wiener-coordinate-maximal",
+      "statement": "For a standard real Wiener path on [0,1], the probability its absolute maximum is at least a is at most 2 exp(−a²/2). Apply this to either real coordinate of the standard planar path.",
+      "input_kind": "literature_candidate",
+      "source": {
+        "kind": "classical",
+        "id": "vanZantenWienerMax",
+        "ref": "Theorem 2.4.3, p. 42",
+        "citation": "Harry van Zanten, An Introduction to Stochastic Processes in Continuous Time, 2004, Theorem 2.4.3, p. 42.",
+        "url": "https://public.econ.duke.edu/~get/browse/courses/883/Spr16/COURSE-MATERIALS/Z_Papers/sp_new.pdf#page=48",
+        "in_project": false
+      },
+      "conditions": "Standard planar Wiener law on continuous paths, either coordinate, a≥0. The boundary a=0 is the trivial probability ≤1.",
+      "lean_interface": "BrownianWinding.External.wiener_coordinate_sup_tail",
+      "used_by": [
+        "T-mesh-range-increments",
+        "T-confinement",
+        "T-area-bound"
+      ],
+      "stage2_plan": "The exact proof used in the paper passed the complete native audit.",
+      "status": "verified",
+      "origin": "external_known",
+      "notes": "The exact proof used in the paper passed the complete native audit.",
+      "evidence_ref": "audit/validation.json"
+    }
+  ]
+}

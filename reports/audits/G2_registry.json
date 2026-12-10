@@ -1,0 +1,24 @@
+{
+  "project_dir": "/tmp/bw-verso-g1.YCI5uF/geometry-repo",
+  "registry_valid": true,
+  "errors": [],
+  "warnings": [],
+  "counts": {
+    "targets": 50,
+    "edges": 180,
+    "declarations": 221,
+    "external_inputs": 8,
+    "obligations": 14
+  },
+  "gate": "G2",
+  "gate_passed": true,
+  "gate_failures": [],
+  "gate_notes": [
+    "G2: native Verso graph validated for 50 targets and 8 external inputs"
+  ],
+  "stage2_queues": {
+    "reverify_queue": [],
+    "ready_queue": [],
+    "unknown_dependency_obligations": []
+  }
+}
