@@ -1,0 +1,1 @@
+Formalization of *“Points around which planar Brownian motion winds $n$ times: almost sure asymptotics at a single level”* — including the exact identity that the $k^{-2}$ winding coefficient equals the expected occupation density divided by $2\pi$.
