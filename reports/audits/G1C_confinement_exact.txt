@@ -1,0 +1,21 @@
+Section 6 confinement measure comparison
+Pinned host [redacted]
+Completed 2026-12-08 18:08:20 Asia/Shanghai
+Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+
+ConfinementGeneric.lean passed an independent check with exit code 0. The specialized check combined the canonical Mesh definitions, the generic proof, and the exact Brownian wrapper from MeshEstimatesWithConfinement.lean. It imported a precompiled Paths module whose source SHA256 matched the canonical source at 6202eb00d1caf8b2b3a857229f2a9a1ff23aca1d30244f8baef5c4282772985e. The four sorry warnings in the combined check concerned already-present Mesh statements and do not occur in the dependency lists of the six proven declarations.
+
+Pinned specialization verification command (exit 0):
+repo=/tmp/wp-v5-g1r/repo
+export LEAN_PATH="/tmp/brownian-terminal-formal.QaAm2L:$(printf '%s:' "$repo"/.lake/packages/*/.lake/build/lib/lean)"
+/tmp/wp-v5-s2/runtime-local-v4341/bin/lean -j1 /tmp/brownian-confinement.kifP4f/ConfinementBridgeAudit.lean
+
+Observed axiom output (verbatim):
+'BrownianWinding.normalizeRestrict_event_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.normalizeRestrict_compl_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.pi_normalizeRestrict_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.pi_normalizeRestrict_event_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.measurableSet_staysIn_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.confinedProduct_event_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The raw output is pinned-bridge-second.log and pinned-generic-first.log.

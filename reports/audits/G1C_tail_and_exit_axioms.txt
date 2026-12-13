@@ -1,0 +1,22 @@
+Native Lean 4.34.1 with the project-pinned Mathlib.
+
+RateReduction and MomentSplit with the project MainResult definitions
+/tmp/bw-rate-reduction-v2.lZLhSu.lean
+Exit status 0
+'BrownianWinding.integral_le_threshold_add_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.momentTailExponent_le_windingRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.integral_abs_rpow_le_windingRate_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.hasSectorRate_of_tail_and_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BridgeExit and MeshBridgeExit with the published unit-time Wiener coordinate bound
+/tmp/bw-mesh-bridge-exit-fixed.22ZpKx.lean
+Exit status 0
+'BrownianWinding.bridgeExit_le_wienerSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.meshBridgeExit_from_reflection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+The combined audit uses the draft name meshBridgeExit_from_reflection for the integrated meshBridgeExit. The only nonstandard dependency is the separately registered classical coordinate estimate.
+
+RadiusBound with the project Geometry definitions
+/tmp/bw-radius-bound-fixed.9b5ikg.lean
+Exit status 0
+'BrownianWinding.sectorArea_le_radius_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+The integrated declaration is named sectorArea_le_radius.

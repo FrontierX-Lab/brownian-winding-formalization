@@ -1,0 +1,18 @@
+Original §5 polygon-winding bound verified by pinned Lean 4.34.1.
+Native command: lean -j1 MeshWindingProbabilityReplay.lean. Exit code 0, elapsed 83.48 s.
+Exact replay source SHA-256: 0b9fa405b32e0eb11b641ba01895a917c7673b26bf504d1593d8979765a6b2fc
+Raw native log SHA-256: fd1ec69ba053f296f8c94215a60f983c3c477121a16f7f514dcf9f768886dfa8
+
+Axiom output from the exact native replay:
+'BrownianWinding.wiener_angularIncrement_condExp_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.measure_abs_sum_le_freedman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.sampledWienerAngle_freedman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.meshWindingProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The identical project winding signature and all proof bodies were transferred to 48119ab.
+The original goodMeshProbability invokes the previously checked assembly with this input.
+The original-law tail and Theorem 1.1 use the existing checked reductions and still
+inherit the registered Yor atom through the conditional mean. The coordinate maximal
+wrapper was independently verified in G2_wiener_coordinate_supremum_native.txt.
+The native replay is a combined dependency slice. A new full-project audit is pending.
+Static full-project source scan on the proposed overlay: 4 direct core sorries, 2 external sorries, 0 sorries in definitions, 0 custom axioms, 0 import cycles. Existing full-project validation remains a historical snapshot.

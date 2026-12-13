@@ -1,0 +1,80 @@
+'BrownianWinding.wiener_isGaussianProcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+WienerCoordinateSupTailCheck.lean:188:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WienerCoordinateSupTailCheck.lean:264:44: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+WienerCoordinateSupTailCheck.lean:295:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WienerCoordinateSupTailCheck.lean:312:2: warning: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WienerCoordinateSupTailCheck.lean:329:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'BrownianWinding.wiener_clippedPrefix_indep_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.wiener_clippedPrefix_indep_lastIncrement' depends on axioms: [propext, Classical.choice, Quot.sound]
+WienerCoordinateSupTailCheck.lean:375:30: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [planarCoordinate, Complex.add_re, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WienerCoordinateSupTailCheck.lean:380:30: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [planarCoordinate, Complex.add_im, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WienerCoordinateSupTailCheck.lean:441:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WienerCoordinateSupTailCheck.lean:481:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WienerCoordinateSupTailCheck.lean:531:13: warning: This simp argument is unused:
+  Function.comp_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [NNReal.coe_one, one_mul, mul_one] at hIntegral
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WienerCoordinateSupTailCheck.lean:571:2: warning: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'BrownianWinding.wiener_coordinate_sup_tail_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.External.wiener_coordinate_sup_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean exit status 0

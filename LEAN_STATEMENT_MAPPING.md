@@ -225,3 +225,11 @@
 | `T-prop-1.4` | `BrownianWinding.wienerMotionSectorMeans` | Added for the stage-two native proof audit. |
 | `T-cor-1.5` | `BrownianWinding.wienerCumulativeAsymptotics` | Added for the stage-two native proof audit. |
 | `T-thm-1.6` | `BrownianWinding.wienerSingleSectorOccupation` | Added for the stage-two native proof audit. |
+
+## 分项检查记录
+
+- 第 4 节的[局部概率估计](reports/audits/G1B_local_jump_axioms.txt)和第 5 节的[多边形绕数界](reports/audits/G1C_mesh_winding_axioms.txt)
+- 第 6 节的[离开圆盘概率](reports/audits/G1C_tail_and_exit_axioms.txt)及[限制后的乘积测度](reports/audits/G1C_confinement_exact.txt)
+- 第 7 节的[扇区面积矩](reports/audits/G1C_sector_moment_axioms.txt)和[Wiener 坐标最大值界](reports/audits/G2_wiener_coordinate_supremum_native.txt)
+
+这些文件保留了开发过程中各项检查当时的结果。最终依赖请按声明名查阅[阶段二审计](audit/validation.json)。

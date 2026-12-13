@@ -1,0 +1,68 @@
+{
+  "project_dir": "/tmp/bw-verso-g1.YCI5uF/geometry-repo",
+  "registry_valid": true,
+  "errors": [],
+  "warnings": [],
+  "counts": {
+    "targets": 50,
+    "edges": 176,
+    "declarations": 200,
+    "external_inputs": 9,
+    "obligations": 15
+  },
+  "gate": "S2-0",
+  "gate_passed": true,
+  "gate_failures": [],
+  "gate_notes": [],
+  "stage2_queues": {
+    "reverify_queue": [],
+    "ready_queue": [
+      {
+        "id": "OBJ-planar-bridge-001",
+        "type": "OBJ",
+        "title": "规范 Wiener 测度上的桥律与单位根环路",
+        "status": "pending",
+        "in_main_closure": true,
+        "unblocks": 2,
+        "needs_reverify": false
+      },
+      {
+        "id": "EXT-bessel-dlmf-001",
+        "type": "EXT",
+        "title": "Integral formula for I_ν and K_ν for positive real argument, and defining series of I_ν.",
+        "status": "pending",
+        "in_main_closure": true,
+        "unblocks": 1,
+        "needs_reverify": false
+      },
+      {
+        "id": "ID-lifted-backward-test-001",
+        "type": "ID",
+        "title": "实际提升路径的高斯停时后向变换与精确 Bessel 系数",
+        "status": "pending",
+        "in_main_closure": true,
+        "unblocks": 1,
+        "needs_reverify": false
+      },
+      {
+        "id": "EXT-kac-moments-001",
+        "type": "EXT",
+        "title": "Kac moment bound for nonnegative additive functionals of a Markov process.",
+        "status": "pending",
+        "in_main_closure": true,
+        "unblocks": 0,
+        "needs_reverify": false
+      },
+      {
+        "id": "EXT-skew-bessel-001",
+        "type": "EXT",
+        "title": "Planar Brownian skew-product with independent angular Brownian motion; Bessel transition and change of index laws.",
+        "status": "pending",
+        "in_main_closure": false,
+        "unblocks": 0,
+        "needs_reverify": false
+      }
+    ],
+    "unknown_dependency_obligations": []
+  }
+}

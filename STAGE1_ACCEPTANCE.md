@@ -23,6 +23,8 @@ Remark 1.2 的 Werner 绕数目标由起点与终点确定，与原水平的距�
 
 ## 图与登记
 
-原生站点构建、查询及持久化检查通过。登记有 50 个论文目标、48 个论文新结果、9 个外部输入组。Verso 核对 147 条手写依赖和 55 个关联节点。
+原生站点构建、查询及持久化检查通过。登记有 50 个论文目标、48 项论文贡献（含 9 项定义）、9 个外部输入组。Verso 核对 147 条手写依赖和 55 个关联节点。
 
-证据见 `audit/blueprint-validation.json` 和 `audit/validation.json`。
+[阶段一目标表](reports/audits/G1_targets.json)将 48 项论文贡献分为 34 项已验证和 14 项条件性完成。[阶段一 Lean 审计](reports/audits/G1_validation.json)中有 21 条声明直接或间接依赖 `sorryAx`。
+
+[阶段一 Verso 图](reports/audits/G1_blueprint-validation.json)按图上的依赖关系着色。48 项论文贡献中，30 项连同上游依赖全部完成，18 项自身已完成、上游仍有未闭合节点。图中的数学依赖和 Lean 声明的实际公理依赖分别统计。

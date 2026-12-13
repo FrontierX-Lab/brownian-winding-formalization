@@ -185,11 +185,11 @@ source := {
 }
 %%%
 
-*Changing one confined bridge.* Replacing one confined bridge with another having the same endpoints changes the sector only inside its confinement disk. The unweighted area changes by at most πR²/T. For a bounded test f, the change of μ\_n(f) is at most 2πn²‖f‖∞ times the disk area.
+*Changing one confined bridge.* Replacing one confined bridge with another having the same endpoints changes the sector only inside its confinement disk. The unweighted area changes by at most πR²/T. For a bounded measurable test f, the change of μ\_n(f) is at most 2πn²‖f‖∞ times the disk area.
 
 Paper reference §7, p.13, proof of (7.1); §8, p.14.
 
-*Conditions.* Confinement disks are convex. This holds for the three sector conventions off the disk, including the endpoint-angle convention.
+*Conditions.* Sector membership off the disk is unchanged for all three conventions. The area and integral bounds apply for absolute winding level at least two.
 
 Statement dependencies {uses "T-mesh"}[], {uses "T-sectors"}[].
 :::

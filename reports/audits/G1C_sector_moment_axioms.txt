@@ -1,0 +1,15 @@
+Pinned Lean 4.34.1 with the project-pinned Mathlib.
+Combined input /tmp/bw-area-moment-full.Ry3XsA.lean. Native exit status 0.
+
+'BrownianWinding.integrable_rpow_of_gaussian_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.memLp_of_norm_gaussian_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.wiener_path_memLp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BrownianWinding.sectorArea_moment_bound_of_wiener_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.meshExponentialTail_le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrownianWinding.singleLevelPolynomialTail' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BrownianWinding.sectorArea_moment_bound_current' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+The combined-input alias sectorArea_moment_bound_current avoids colliding with the old
+Geometry placeholder; the integrated proof recovers the canonical declaration name.
+Its only nonstandard root is External.wiener_coordinate_sup_tail.
+The polynomial-tail theorem depends on the still-open singleLevelTail.

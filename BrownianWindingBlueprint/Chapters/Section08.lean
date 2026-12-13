@@ -26,7 +26,7 @@ source := {
 %%%
 
 *Weighted conditional concentration.* For a measurable test bounded in absolute value by $`M>0`,
-the deviation of the normalized sector integral from its confined conditional mean exceeds $`a\ge 0`$
+the deviation of the normalized sector integral from its confined conditional mean exceeds $`a\ge 0`
 with probability at most
 $$`2\exp\!\left(-\frac{a^2T}{2\pi^4 n^4 M^2R^4}\right).`
 

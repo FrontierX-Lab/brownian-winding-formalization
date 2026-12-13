@@ -1,0 +1,1475 @@
+{
+  "schema_version": 1,
+  "audited_at": "2026-12-09T05:46:51.664849+00:00",
+  "site": "_out/site",
+  "passed": true,
+  "commands": {
+    "build": {
+      "args": [
+        "exe",
+        "vbp",
+        "build",
+        "--output",
+        "_out/site"
+      ],
+      "returncode": 0,
+      "stderr_tail": "me-20/issue-3/A-Note-on-Planar-Brownian-Motion/10.1214/aop/1176989703.pdf).⏎\n\nNote: This linter can be disabled with `set_option linter.style.emptyLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:214:100: This line exceeds the 100 character limit, please shorten it!\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:220:100: This line exceeds the 100 character limit, please shorten it!\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:236:0: Please, write a comment here or remove this line, but do not place empty lines within commands!\nContext:\n      ↓\n  ⏎%%%⏎⏎*EXT-yor-bridge-atom.* For an arbitrary-endpoint planar Brownian bridge and k≠0, the winding atom equals exp(-u cos φ) times the difference of Yor's functions Φ\\_u at θ−π and θ+π.⏎\n\nNote: This linter can be disabled with `set_option linter.style.emptyLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:238:0: Please, write a comment here or remove this line, but do not place empty lines within commands!\nContext:\n                                                                                                                                                                                      ↓\n  ⏎*EXT-yor-bridge-atom.* For an arbitrary-endpoint planar Brownian bridge and k≠0, the winding atom equals exp(-u cos φ) times the difference of Yor's functions Φ\\_u at θ−π and θ+π.⏎⏎*Conditions.* Translate the observation point to zero. Duration h\\>0, observation point off the segment between endpoints, and k∈ℤ nonzero.⏎\n\nNote: This linter can be disabled with `set_option linter.style.emptyLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:240:0: Please, write a comment here or remove this line, but do not place empty lines within commands!\nContext:\n                                                                                                                                              ↓\n  ⏎*Conditions.* Translate the observation point to zero. Duration h\\>0, observation point off the segment between endpoints, and k∈ℤ nonzero.⏎⏎*Source.* Marc Yor, Loi de l'indice du lacet Brownien, et distribution de Hartman-Watson, Z. Wahrscheinlichkeitstheorie verw. Gebiete 53 (1980), 71–95, Theorem (6.2), equations (5.3) and (6.4). [Publisher or library record](https://link.springer.com/content/pdf/10.1007/BF00531612.pdf#page=20).⏎\n\nNote: This linter can be disabled with `set_option linter.style.emptyLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:223:100: This line exceeds the 100 character limit, please shorten it!\nYou can use \"string gaps\" to format long strings: within a string quotation, using a '\\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:237:100: This line exceeds the 100 character limit, please shorten it!\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:239:100: This line exceeds the 100 character limit, please shorten it!\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:245:100: This line exceeds the 100 character limit, please shorten it!\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:271:0: Please, write a comment here or remove this line, but do not place empty lines within commands!\nContext:\n      ↓\n  ⏎%%%⏎⏎*EXT-wiener-coordinate-maximal.* For a standard real Wiener path on \\[0,1\\], the probability its absolute maximum is at least a is at most 2 exp(−a²/2). Apply this to either real coordinate of the standard planar path.⏎\n\nNote: This linter can be disabled with `set_option linter.style.emptyLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:273:0: Please, write a comment here or remove this line, but do not place empty lines within commands!\nContext:\n                                                                                                                                                                                                                             ↓\n  ⏎*EXT-wiener-coordinate-maximal.* For a standard real Wiener path on \\[0,1\\], the probability its absolute maximum is at least a is at most 2 exp(−a²/2). Apply this to either real coordinate of the standard planar path.⏎⏎*Conditions.* Standard planar Wiener law on continuous paths, either coordinate, a≥0. The boundary a=0 is the trivial probability ≤1.⏎\n\nNote: This linter can be disabled with `set_option linter.style.emptyLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:275:0: Please, write a comment here or remove this line, but do not place empty lines within commands!\nContext:\n                                                                                                                                        ↓\n  ⏎*Conditions.* Standard planar Wiener law on continuous paths, either coordinate, a≥0. The boundary a=0 is the trivial probability ≤1.⏎⏎*Source.* Harry van Zanten, An Introduction to Stochastic Processes in Continuous Time, 2004, Theorem 2.4.3, p. 42. [Publisher or library record](https://public.econ.duke.edu/~get/browse/courses/883/Spr16/COURSE-MATERIALS/Z_Papers/sp_new.pdf#page=48).⏎\n\nNote: This linter can be disabled with `set_option linter.style.emptyLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:248:100: This line exceeds the 100 character limit, please shorten it!\nYou can use \"string gaps\" to format long strings: within a string quotation, using a '\\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:272:100: This line exceeds the 100 character limit, please shorten it!\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:274:100: This line exceeds the 100 character limit, please shorten it!\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nwarning: BrownianWindingBlueprint/Chapters/Section99.lean:280:100: This line exceeds the 100 character limit, please shorten it!\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\n⚠ [4958/4959] Built BrownianWindingBlueprint.Blueprint (1268s)\nwarning: BrownianWindingBlueprint/Blueprint.lean:16:0: The module doc-string for a file should be the first command after the imports.\nPlease, add a module doc-string (`/-! ... -/`) before `open Verso.Genre`.\n\nHint: Type `m(odule docstring) + [tab]` to insert a template via snippet.\n\nNote: This linter can be disabled with `set_option linter.style.header false`\nwarning: BrownianWindingBlueprint/Blueprint.lean:1:1: * `-/`:\nCopyright too short!\n\n\nNote: This linter can be disabled with `set_option linter.style.header false`\nwarning: BrownianWindingBlueprint/Blueprint.lean:20:0: `#`-commands, such as '#doc', are not allowed in 'Mathlib'\n\nNote: This linter can be disabled with `set_option linter.hashCommand false`\nwarning: BrownianWindingBlueprint/Blueprint.lean:20:100: This line exceeds the 100 character limit, please shorten it!\nYou can use \"string gaps\" to format long strings: within a string quotation, using a '\\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\n",
+      "stdout_tail": "Blueprint: starting multi-page HTML traversal\nInitializing extensions\nTraversal pass 0\n  ... pass 0 completed in 68 ms\nTraversal pass 1\n  ... pass 1 completed in 26 ms\nTraversal pass 2\n  ... pass 2 completed in 23 ms\nTraversal pass 3\n  ... pass 3 completed in 20 ms\nBlueprint: finished multi-page HTML traversal in 233ms\nBlueprint: starting preparing facet export inputs\nBlueprint: finished preparing facet export inputs in 7ms\nBlueprint: starting building traversal preview entries\nBlueprint: traversal preview entries: 118 stored entries\nBlueprint: finished building traversal preview entries in 52ms\nBlueprint: starting building external markup manifest entries\nBlueprint: external markup manifest entries: 0 stored entries\nBlueprint: finished building external markup manifest entries in 0ms\nBlueprint: starting building Lean code preview entries\nBlueprint: Lean code preview source refs built in 0ms\nBlueprint: Lean code preview entries: 100 stored entries; decoded in 0ms\nBlueprint: Lean code preview emitted 100 manifest entries\nBlueprint: Lean code preview preparation: inline: 0 entries, total 0ms (render 0ms, blank 0ms, metadata 0ms, store 0ms); external: 100 entries, total 94ms (render 87ms, blank 0ms, metadata 7ms, store 0ms)\nBlueprint: slow Lean code preview: 16ms (render 9ms, blank 0ms, metadata 7ms, store 0ms), external, Informal.LeanCodePreview.BrownianWinding.AtomTailBounds\nBlueprint: slow Lean code preview: 11ms (render 11ms, blank 0ms, metadata 0ms, store 0ms), external, Informal.LeanCodePreview.BrownianWinding.confinedCoefficientMassEstimates\nBlueprint: slow Lean code preview: 8ms (render 8ms, blank 0ms, metadata 0ms, store 0ms), external, Informal.LeanCodePreview.BrownianWinding.sectorArea_glueMesh_bounded_difference\nBlueprint: slow Lean code preview: 2ms (render 2ms, blank 0ms, metadata 0ms, store 0ms), external, Informal.LeanCodePreview.BrownianWinding.pointwiseConfinedSector\nBlueprint: slow Lean code preview: 2ms (render 2ms, blank 0ms, metadata 0ms, store 0ms), external, Informal.LeanCodePreview.BrownianWinding.sectorIntegral_glueMesh_bounded_difference\nBlueprint: finished building Lean code preview entries in 95ms\nBlueprint: starting building citation preview entries\nBlueprint: finished building citation preview entries in 0ms\nBlueprint: starting building source document catalog\nBlueprint: finished building source document catalog in 0ms\nBlueprint: starting validating source references\nBlueprint: finished validating source references in 1ms\nBlueprint: starting assembling Blueprint manifest/cache indexes\nBlueprint: finished assembling Blueprint manifest/cache indexes in 0ms\nBlueprint: Finalized and serialized 218 preview bodies and 412 hover payloads in 25ms; 2327029 body bytes, 121563 hover bytes\nBlueprint: starting writing multi-page xrefs\nBlueprint: finished writing multi-page xrefs in 516ms\nBlueprint: starting emitting multi-page HTML\nLoading project config. Project is '/tmp/bw-verso-g1.YCI5uF/acceptance-native-repo'.\nNo remote data configuration specified, and the default file ./verso-sources.json does not exist.\nSaving _out/site/html-multi/index.html\nSaving _out/site/html-multi/Winding-conventions-and-main-results/index.html\nSaving _out/site/html-multi/The-winding-law-of-one-bridge/index.html\nSaving _out/site/html-multi/The-coefficient-as-an-occupation-density/index.html\nSaving _out/site/html-multi/A-local-estimate-for-independent-indices/index.html\nSaving _out/site/html-multi/Fine-mesh-geometry/index.html\nSaving _out/site/html-multi/Conditional-confinement-and-the-conditional-mean/index.html\nSaving _out/site/html-multi/Concentration-and-single-level-estimates/index.html\nSaving _out/site/html-multi/Spatial-distribution-of-a-single-sector/index.html\nSaving _out/site/html-multi/External-inputs/index.html\nSaving _out/site/html-multi/Dependency-Graph/index.html\nSaving _out/site/html-multi/Blueprint-Summary/index.html\nBlueprint: finished emitting multi-page HTML in 1240ms\nBlueprint: multi-page preview data contains 218 previews, 218 HTML cache entries, 1 source documents, 1 graphs\nBlueprint: starting writing multi-page Blueprint manifest/cache files\nBlueprint: finished writing multi-page Blueprint manifest/cache files in 287ms\nBlueprint: starting writing multi-page Blueprint runtime modules\nBlueprint: finished writing multi-page Blueprint runtime modules in 1ms\nBlueprint: starting merging multi-page hover docs\nBlueprint: finished merging multi-page hover docs in 16ms\nBlueprint: starting writing multi-page public xref\nBlueprint: finished writing multi-page public xref in 406ms\n"
+    },
+    "work_queue": {
+      "args": [
+        "exe",
+        "vbp",
+        "query",
+        "--site",
+        "_out/site",
+        "work-queue"
+      ],
+      "returncode": 0,
+      "stderr_tail": "⚠ [602/705] Replayed VersoBlueprint.Data\nwarning: src/VersoBlueprint/Data.lean:443:0: `instFromJsonExcept_versoBlueprint.fromJson`: universes `u_1`, `u_2` only occur together. This usually means there is a `max` expression in the type where none of these universes appear on their own.\n\nNote: This linter can be disabled with `set_option linter.checkUnivs false`\nwarning: src/VersoBlueprint/Data.lean:443:0: `instFromJsonExcept_versoBlueprint`: universes `u_1`, `u_2` only occur together. This usually means there is a `max` expression in the type where none of these universes appear on their own.\n\nNote: This linter can be disabled with `set_option linter.checkUnivs false`\n"
+    },
+    "metadata": {
+      "args": [
+        "exe",
+        "vbp",
+        "query",
+        "--site",
+        "_out/site",
+        "metadata"
+      ],
+      "returncode": 0,
+      "stderr_tail": "⚠ [606/756] Replayed VersoBlueprint.Data\nwarning: src/VersoBlueprint/Data.lean:443:0: `instFromJsonExcept_versoBlueprint.fromJson`: universes `u_1`, `u_2` only occur together. This usually means there is a `max` expression in the type where none of these universes appear on their own.\n\nNote: This linter can be disabled with `set_option linter.checkUnivs false`\nwarning: src/VersoBlueprint/Data.lean:443:0: `instFromJsonExcept_versoBlueprint`: universes `u_1`, `u_2` only occur together. This usually means there is a `max` expression in the type where none of these universes appear on their own.\n\nNote: This linter can be disabled with `set_option linter.checkUnivs false`\n"
+    },
+    "check": {
+      "args": [
+        "exe",
+        "vbp",
+        "check",
+        "--site",
+        "_out/site"
+      ],
+      "returncode": 0,
+      "stderr_tail": "⚠ [602/704] Replayed VersoBlueprint.Data\nwarning: src/VersoBlueprint/Data.lean:443:0: `instFromJsonExcept_versoBlueprint.fromJson`: universes `u_1`, `u_2` only occur together. This usually means there is a `max` expression in the type where none of these universes appear on their own.\n\nNote: This linter can be disabled with `set_option linter.checkUnivs false`\nwarning: src/VersoBlueprint/Data.lean:443:0: `instFromJsonExcept_versoBlueprint`: universes `u_1`, `u_2` only occur together. This usually means there is a `max` expression in the type where none of these universes appear on their own.\n\nNote: This linter can be disabled with `set_option linter.checkUnivs false`\n"
+    }
+  },
+  "errors": [],
+  "versions": {
+    "lean": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "verso_blueprint": "a1cf70667112dcffe15faea9f8783e63dd9644e8"
+  },
+  "input_sha256": "b8ec8fe440ae3ebb32f87fde36313f7c2377d0dd4c669cc2405741d790c18859",
+  "work_queue": {
+    "apiStability": "unstable",
+    "entries": [
+      {
+        "authoredLabel": "EXT-bessel-dlmf",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-bessel-dlmf_FLQQ_--statement",
+        "key": "«EXT-bessel-dlmf»--statement",
+        "kind": "theorem",
+        "label": "EXT-bessel-dlmf",
+        "leanCodePreviewKeys": [],
+        "nextStep": "proof",
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "proofStatus": "ready to formalize",
+        "statementStatus": "ready to formalize",
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.2"
+      },
+      {
+        "authoredLabel": "EXT-cover-heat-kernel",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-cover-heat-kernel_FLQQ_--statement",
+        "key": "«EXT-cover-heat-kernel»--statement",
+        "kind": "theorem",
+        "label": "EXT-cover-heat-kernel",
+        "leanCodePreviewKeys": [],
+        "nextStep": "proof",
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "proofStatus": "ready to formalize",
+        "statementStatus": "ready to formalize",
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.7"
+      },
+      {
+        "authoredLabel": "EXT-kac-moments",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-kac-moments_FLQQ_--statement",
+        "key": "«EXT-kac-moments»--statement",
+        "kind": "theorem",
+        "label": "EXT-kac-moments",
+        "leanCodePreviewKeys": [],
+        "nextStep": "proof",
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "proofStatus": "ready to formalize",
+        "statementStatus": "ready to formalize",
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.4"
+      },
+      {
+        "authoredLabel": "EXT-skew-bessel",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-skew-bessel_FLQQ_--statement",
+        "key": "«EXT-skew-bessel»--statement",
+        "kind": "theorem",
+        "label": "EXT-skew-bessel",
+        "leanCodePreviewKeys": [],
+        "nextStep": "proof",
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "proofStatus": "ready to formalize",
+        "statementStatus": "ready to formalize",
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.1"
+      },
+      {
+        "authoredLabel": "EXT-yor-bridge-atom",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-yor-bridge-atom_FLQQ_--statement",
+        "key": "«EXT-yor-bridge-atom»--statement",
+        "kind": "theorem",
+        "label": "EXT-yor-bridge-atom",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.External.yorBridgeAtom"
+        ],
+        "nextStep": "proof",
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "proofStatus": "Lean code incomplete",
+        "statementStatus": "formalized",
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.8"
+      },
+      {
+        "authoredLabel": "T-lifted-density",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-winding-law-of-one-bridge/#--informal-preview-_FLQQ_T-lifted-density_FLQQ_--statement",
+        "key": "«T-lifted-density»--statement",
+        "kind": "lemma",
+        "label": "T-lifted-density",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.liftedEndpointLaw_eq_density"
+        ],
+        "nextStep": "proof",
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "proofStatus": "Lean code incomplete",
+        "statementStatus": "formalized",
+        "tags": [
+          "external_known"
+        ],
+        "title": "Lemma 2.3"
+      }
+    ]
+  },
+  "metadata": {
+    "apiStability": "unstable",
+    "entries": [
+      {
+        "authoredLabel": "EXT-bessel-dlmf",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-bessel-dlmf_FLQQ_--statement",
+        "key": "«EXT-bessel-dlmf»--statement",
+        "kind": "theorem",
+        "label": "EXT-bessel-dlmf",
+        "leanCodePreviewKeys": [],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.2"
+      },
+      {
+        "authoredLabel": "EXT-bounded-differences",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-bounded-differences_FLQQ_--statement",
+        "key": "«EXT-bounded-differences»--statement",
+        "kind": "theorem",
+        "label": "EXT-bounded-differences",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.finite_boundedDifferences"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.6"
+      },
+      {
+        "authoredLabel": "EXT-cover-heat-kernel",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-cover-heat-kernel_FLQQ_--statement",
+        "key": "«EXT-cover-heat-kernel»--statement",
+        "kind": "theorem",
+        "label": "EXT-cover-heat-kernel",
+        "leanCodePreviewKeys": [],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.7"
+      },
+      {
+        "authoredLabel": "EXT-freedman",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-freedman_FLQQ_--statement",
+        "key": "«EXT-freedman»--statement",
+        "kind": "theorem",
+        "label": "EXT-freedman",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.measure_abs_sum_le_freedman"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.5"
+      },
+      {
+        "authoredLabel": "EXT-kac-moments",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-kac-moments_FLQQ_--statement",
+        "key": "«EXT-kac-moments»--statement",
+        "kind": "theorem",
+        "label": "EXT-kac-moments",
+        "leanCodePreviewKeys": [],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.4"
+      },
+      {
+        "authoredLabel": "EXT-loop-mean",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-loop-mean_FLQQ_--statement",
+        "key": "«EXT-loop-mean»--statement",
+        "kind": "theorem",
+        "label": "EXT-loop-mean",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.loopChordSectorArea_mean"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.3"
+      },
+      {
+        "authoredLabel": "EXT-skew-bessel",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-skew-bessel_FLQQ_--statement",
+        "key": "«EXT-skew-bessel»--statement",
+        "kind": "theorem",
+        "label": "EXT-skew-bessel",
+        "leanCodePreviewKeys": [],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.1"
+      },
+      {
+        "authoredLabel": "EXT-wiener-coordinate-maximal",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-wiener-coordinate-maximal_FLQQ_--statement",
+        "key": "«EXT-wiener-coordinate-maximal»--statement",
+        "kind": "theorem",
+        "label": "EXT-wiener-coordinate-maximal",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.External.wiener_coordinate_sup_tail"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.9"
+      },
+      {
+        "authoredLabel": "EXT-yor-bridge-atom",
+        "effort": null,
+        "facet": "statement",
+        "href": "External-inputs/#--informal-preview-_FLQQ_EXT-yor-bridge-atom_FLQQ_--statement",
+        "key": "«EXT-yor-bridge-atom»--statement",
+        "kind": "theorem",
+        "label": "EXT-yor-bridge-atom",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.External.yorBridgeAtom"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Theorem 9.8"
+      },
+      {
+        "authoredLabel": "T-area-bound",
+        "effort": null,
+        "facet": "statement",
+        "href": "Concentration-and-single-level-estimates/#--informal-preview-_FLQQ_T-area-bound_FLQQ_--statement",
+        "key": "«T-area-bound»--statement",
+        "kind": "lemma",
+        "label": "T-area-bound",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.sectorArea_le_radius",
+          "Informal.LeanCodePreview.BrownianWinding.sectorArea_moment_bound"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 7.3"
+      },
+      {
+        "authoredLabel": "T-atom-tail",
+        "effort": null,
+        "facet": "statement",
+        "href": "A-local-estimate-for-independent-indices/#--informal-preview-_FLQQ_T-atom-tail_FLQQ_--statement",
+        "key": "«T-atom-tail»--statement",
+        "kind": "definition",
+        "label": "T-atom-tail",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.integerAtom",
+          "Informal.LeanCodePreview.BrownianWinding.AtomTailBounds"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Definition 4.1"
+      },
+      {
+        "authoredLabel": "T-bessel-bound",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-winding-law-of-one-bridge/#--informal-preview-_FLQQ_T-bessel-bound_FLQQ_--statement",
+        "key": "«T-bessel-bound»--statement",
+        "kind": "lemma",
+        "label": "T-bessel-bound",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.besselKZero_weighted_bound",
+          "Informal.LeanCodePreview.BrownianWinding.exp_mul_besselKZero_le"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 2.6"
+      },
+      {
+        "authoredLabel": "T-borel-cantelli",
+        "effort": null,
+        "facet": "statement",
+        "href": "Concentration-and-single-level-estimates/#--informal-preview-_FLQQ_T-borel-cantelli_FLQQ_--statement",
+        "key": "«T-borel-cantelli»--statement",
+        "kind": "theorem",
+        "label": "T-borel-cantelli",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.MeasureTheory.ae_finite_setOfPred_mem"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "mathlib_existing"
+        ],
+        "title": "Theorem 7.4"
+      },
+      {
+        "authoredLabel": "T-coefficient-weight",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-coefficient-as-an-occupation-density/#--informal-preview-_FLQQ_T-coefficient-weight_FLQQ_--statement",
+        "key": "«T-coefficient-weight»--statement",
+        "kind": "lemma",
+        "label": "T-coefficient-weight",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.bridgeCoefficient_endpoint_log_bound",
+          "Informal.LeanCodePreview.BrownianWinding.integral_logPlus_ratio_on_set_sharp"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 3.2"
+      },
+      {
+        "authoredLabel": "T-concentration",
+        "effort": null,
+        "facet": "statement",
+        "href": "Concentration-and-single-level-estimates/#--informal-preview-_FLQQ_T-concentration_FLQQ_--statement",
+        "key": "«T-concentration»--statement",
+        "kind": "lemma",
+        "label": "T-concentration",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.confinedConcentration"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 7.1"
+      },
+      {
+        "authoredLabel": "T-confined-oscillation",
+        "effort": null,
+        "facet": "statement",
+        "href": "Concentration-and-single-level-estimates/#--informal-preview-_FLQQ_T-confined-oscillation_FLQQ_--statement",
+        "key": "«T-confined-oscillation»--statement",
+        "kind": "lemma",
+        "label": "T-confined-oscillation",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.mem_sector_glueMesh_iff_off_cell_disk",
+          "Informal.LeanCodePreview.BrownianWinding.sectorArea_glueMesh_bounded_difference",
+          "Informal.LeanCodePreview.BrownianWinding.sectorIntegral_glueMesh_bounded_difference",
+          "Informal.LeanCodePreview.BrownianWinding.sectorMeasureIntegral_glueMesh_bounded_difference"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 7.6"
+      },
+      {
+        "authoredLabel": "T-confinement",
+        "effort": null,
+        "facet": "statement",
+        "href": "Conditional-confinement-and-the-conditional-mean/#--informal-preview-_FLQQ_T-confinement_FLQQ_--statement",
+        "key": "«T-confinement»--statement",
+        "kind": "lemma",
+        "label": "T-confinement",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.meshBridgeExit",
+          "Informal.LeanCodePreview.BrownianWinding.confinedProduct_event_error"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 6.1"
+      },
+      {
+        "authoredLabel": "T-cor-1.3",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-cor-1___3_FLQQ_--statement",
+        "key": "«T-cor-1.3»--statement",
+        "kind": "corollary",
+        "label": "T-cor-1.3",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.loopSectorMoments"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Corollary 1.9"
+      },
+      {
+        "authoredLabel": "T-cor-1.5",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-cor-1___5_FLQQ_--statement",
+        "key": "«T-cor-1.5»--statement",
+        "kind": "corollary",
+        "label": "T-cor-1.5",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.cumulativeAsymptotics"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Corollary 1.10"
+      },
+      {
+        "authoredLabel": "T-cor-4.3",
+        "effort": null,
+        "facet": "statement",
+        "href": "A-local-estimate-for-independent-indices/#--informal-preview-_FLQQ_T-cor-4___3_FLQQ_--statement",
+        "key": "«T-cor-4.3»--statement",
+        "kind": "corollary",
+        "label": "T-cor-4.3",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.oneBigJumpAtLogScale"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Corollary 4.4"
+      },
+      {
+        "authoredLabel": "T-heat",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-winding-law-of-one-bridge/#--informal-preview-_FLQQ_T-heat_FLQQ_--statement",
+        "key": "«T-heat»--statement",
+        "kind": "definition",
+        "label": "T-heat",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.heatKernel"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Definition 2.1"
+      },
+      {
+        "authoredLabel": "T-index-sum",
+        "effort": null,
+        "facet": "statement",
+        "href": "Conditional-confinement-and-the-conditional-mean/#--informal-preview-_FLQQ_T-index-sum_FLQQ_--statement",
+        "key": "«T-index-sum»--statement",
+        "kind": "lemma",
+        "label": "T-index-sum",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.gluedIndex_eq_sum",
+          "Informal.LeanCodePreview.BrownianWinding.meshTargetIndex_displacement"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 6.2"
+      },
+      {
+        "authoredLabel": "T-jump-split",
+        "effort": null,
+        "facet": "statement",
+        "href": "A-local-estimate-for-independent-indices/#--informal-preview-_FLQQ_T-jump-split_FLQQ_--statement",
+        "key": "«T-jump-split»--statement",
+        "kind": "lemma",
+        "label": "T-jump-split",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.oneBigJump_split_probability",
+          "Informal.LeanCodePreview.BrownianWinding.oneBigJump_remainder_le"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 4.2"
+      },
+      {
+        "authoredLabel": "T-kernel-bound",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-winding-law-of-one-bridge/#--informal-preview-_FLQQ_T-kernel-bound_FLQQ_--statement",
+        "key": "«T-kernel-bound»--statement",
+        "kind": "lemma",
+        "label": "T-kernel-bound",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.windingKernel_bounds"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 2.5"
+      },
+      {
+        "authoredLabel": "T-kernel",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-winding-law-of-one-bridge/#--informal-preview-_FLQQ_T-kernel_FLQQ_--statement",
+        "key": "«T-kernel»--statement",
+        "kind": "definition",
+        "label": "T-kernel",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.bridgeU",
+          "Informal.LeanCodePreview.BrownianWinding.bridgePhi",
+          "Informal.LeanCodePreview.BrownianWinding.bridgeCoefficient",
+          "Informal.LeanCodePreview.BrownianWinding.windingKernel"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Definition 2.2"
+      },
+      {
+        "authoredLabel": "T-lem-2.2",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-winding-law-of-one-bridge/#--informal-preview-_FLQQ_T-lem-2___2_FLQQ_--statement",
+        "key": "«T-lem-2.2»--statement",
+        "kind": "lemma",
+        "label": "T-lem-2.2",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.bridgeWindingMass_uniform_expansion"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 2.7"
+      },
+      {
+        "authoredLabel": "T-lem-3.3",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-coefficient-as-an-occupation-density/#--informal-preview-_FLQQ_T-lem-3___3_FLQQ_--statement",
+        "key": "«T-lem-3.3»--statement",
+        "kind": "lemma",
+        "label": "T-lem-3.3",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.bridgeCoefficient_small_set_bound",
+          "Informal.LeanCodePreview.BrownianWinding.bridgeCoefficient_log_weighted_bound"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 3.3"
+      },
+      {
+        "authoredLabel": "T-lem-4.1",
+        "effort": null,
+        "facet": "statement",
+        "href": "A-local-estimate-for-independent-indices/#--informal-preview-_FLQQ_T-lem-4___1_FLQQ_--statement",
+        "key": "«T-lem-4.1»--statement",
+        "kind": "lemma",
+        "label": "T-lem-4.1",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.oneBigJump"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 4.3"
+      },
+      {
+        "authoredLabel": "T-lem-5.1",
+        "effort": null,
+        "facet": "statement",
+        "href": "Fine-mesh-geometry/#--informal-preview-_FLQQ_T-lem-5___1_FLQQ_--statement",
+        "key": "«T-lem-5.1»--statement",
+        "kind": "lemma",
+        "label": "T-lem-5.1",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.goodMeshProbability"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 5.5"
+      },
+      {
+        "authoredLabel": "T-lifted-density",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-winding-law-of-one-bridge/#--informal-preview-_FLQQ_T-lifted-density_FLQQ_--statement",
+        "key": "«T-lifted-density»--statement",
+        "kind": "lemma",
+        "label": "T-lifted-density",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.liftedEndpointLaw_eq_density"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "external_known"
+        ],
+        "title": "Lemma 2.3"
+      },
+      {
+        "authoredLabel": "T-loop-half-comparison",
+        "effort": null,
+        "facet": "statement",
+        "href": "Fine-mesh-geometry/#--informal-preview-_FLQQ_T-loop-half-comparison_FLQQ_--statement",
+        "key": "«T-loop-half-comparison»--statement",
+        "kind": "lemma",
+        "label": "T-loop-half-comparison",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.halfLoopLikelihood_eq_heatKernel_ratio",
+          "Informal.LeanCodePreview.BrownianWinding.unitLoop_bothHalves_eq_withDensity",
+          "Informal.LeanCodePreview.BrownianWinding.unitLoop_bothHalves_le_twice_wiener"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 5.6"
+      },
+      {
+        "authoredLabel": "T-mass-loss",
+        "effort": null,
+        "facet": "statement",
+        "href": "Conditional-confinement-and-the-conditional-mean/#--informal-preview-_FLQQ_T-mass-loss_FLQQ_--statement",
+        "key": "«T-mass-loss»--statement",
+        "kind": "lemma",
+        "label": "T-mass-loss",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.confinedCoefficientMassEstimates"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 6.4"
+      },
+      {
+        "authoredLabel": "T-mean-reflection",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-coefficient-as-an-occupation-density/#--informal-preview-_FLQQ_T-mean-reflection_FLQQ_--statement",
+        "key": "«T-mean-reflection»--statement",
+        "kind": "lemma",
+        "label": "T-mean-reflection",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.increment_sector_iff_index",
+          "Informal.LeanCodePreview.BrownianWinding.integral_coefficient_mul_endpointAngle_zero",
+          "Informal.LeanCodePreview.BrownianWinding.integral_coefficient_mul_incrementShift"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 3.4"
+      },
+      {
+        "authoredLabel": "T-mesh-disintegration",
+        "effort": null,
+        "facet": "statement",
+        "href": "Conditional-confinement-and-the-conditional-mean/#--informal-preview-_FLQQ_T-mesh-disintegration_FLQQ_--statement",
+        "key": "«T-mesh-disintegration»--statement",
+        "kind": "lemma",
+        "label": "T-mesh-disintegration",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.meshBridgeDisintegration"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 6.6"
+      },
+      {
+        "authoredLabel": "T-mesh-overlap",
+        "effort": null,
+        "facet": "statement",
+        "href": "Fine-mesh-geometry/#--informal-preview-_FLQQ_T-mesh-overlap_FLQQ_--statement",
+        "key": "«T-mesh-overlap»--statement",
+        "kind": "lemma",
+        "label": "T-mesh-overlap",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.meshOverlapProbability",
+          "Informal.LeanCodePreview.BrownianWinding.meshOverlapProbability_uniform"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 5.3"
+      },
+      {
+        "authoredLabel": "T-mesh-potential",
+        "effort": null,
+        "facet": "statement",
+        "href": "Fine-mesh-geometry/#--informal-preview-_FLQQ_T-mesh-potential_FLQQ_--statement",
+        "key": "«T-mesh-potential»--statement",
+        "kind": "lemma",
+        "label": "T-mesh-potential",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.walkPotential_exponential_tail",
+          "Informal.LeanCodePreview.BrownianWinding.gaussianWalk_potential_bounds"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 5.2"
+      },
+      {
+        "authoredLabel": "T-mesh-range-increments",
+        "effort": null,
+        "facet": "statement",
+        "href": "Fine-mesh-geometry/#--informal-preview-_FLQQ_T-mesh-range-increments_FLQQ_--statement",
+        "key": "«T-mesh-range-increments»--statement",
+        "kind": "lemma",
+        "label": "T-mesh-range-increments",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.meshRangeIncrementsProbability",
+          "Informal.LeanCodePreview.BrownianWinding.measurableSet_meshRangeIncrementEvent"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 5.7"
+      },
+      {
+        "authoredLabel": "T-mesh-tube-volume",
+        "effort": null,
+        "facet": "statement",
+        "href": "Fine-mesh-geometry/#--informal-preview-_FLQQ_T-mesh-tube-volume_FLQQ_--statement",
+        "key": "«T-mesh-tube-volume»--statement",
+        "kind": "lemma",
+        "label": "T-mesh-tube-volume",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.polygonLength_le_of_vertex_bounds",
+          "Informal.LeanCodePreview.BrownianWinding.polygonTube_bounds_of_vertex_bounds"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 5.8"
+      },
+      {
+        "authoredLabel": "T-mesh-winding",
+        "effort": null,
+        "facet": "statement",
+        "href": "Fine-mesh-geometry/#--informal-preview-_FLQQ_T-mesh-winding_FLQQ_--statement",
+        "key": "«T-mesh-winding»--statement",
+        "kind": "lemma",
+        "label": "T-mesh-winding",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.gaussianAngle_secondMoment",
+          "Informal.LeanCodePreview.BrownianWinding.wiener_angularIncrement_condExp_bounds",
+          "Informal.LeanCodePreview.BrownianWinding.sampledWienerAngle_freedman",
+          "Informal.LeanCodePreview.BrownianWinding.sampledWiener_inverseSquare_cap_tail",
+          "Informal.LeanCodePreview.BrownianWinding.sampledWiener_angleTail_polynomial",
+          "Informal.LeanCodePreview.BrownianWinding.meshPolygonPrincipalAngleSum_eq_half_diff",
+          "Informal.LeanCodePreview.BrownianWinding.meshPolygonPrincipalAngleSum_loop_tail",
+          "Informal.LeanCodePreview.BrownianWinding.meshPolygon_abs_index_le_of_grid_angle_bounds_off_trace",
+          "Informal.LeanCodePreview.BrownianWinding.meshWindingProbability"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 5.4"
+      },
+      {
+        "authoredLabel": "T-mesh",
+        "effort": null,
+        "facet": "statement",
+        "href": "Fine-mesh-geometry/#--informal-preview-_FLQQ_T-mesh_FLQQ_--statement",
+        "key": "«T-mesh»--statement",
+        "kind": "definition",
+        "label": "T-mesh",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.meshSize",
+          "Informal.LeanCodePreview.BrownianWinding.meshPolygon",
+          "Informal.LeanCodePreview.BrownianWinding.polygonTube",
+          "Informal.LeanCodePreview.BrownianWinding.GoodMesh"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Definition 5.1"
+      },
+      {
+        "authoredLabel": "T-occupation",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-occupation_FLQQ_--statement",
+        "key": "«T-occupation»--statement",
+        "kind": "definition",
+        "label": "T-occupation",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.sectorMeasure",
+          "Informal.LeanCodePreview.BrownianWinding.occupationMeasure"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Definition 1.4"
+      },
+      {
+        "authoredLabel": "T-path",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-path_FLQQ_--statement",
+        "key": "«T-path»--statement",
+        "kind": "definition",
+        "label": "T-path",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.PlanarPath",
+          "Informal.LeanCodePreview.BrownianWinding.IsPlanarWienerLaw",
+          "Informal.LeanCodePreview.BrownianWinding.bridgeLaw"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Definition 1.1"
+      },
+      {
+        "authoredLabel": "T-pointwise-confined",
+        "effort": null,
+        "facet": "statement",
+        "href": "Conditional-confinement-and-the-conditional-mean/#--informal-preview-_FLQQ_T-pointwise-confined_FLQQ_--statement",
+        "key": "«T-pointwise-confined»--statement",
+        "kind": "lemma",
+        "label": "T-pointwise-confined",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.pointwiseConfinedSector"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 6.3"
+      },
+      {
+        "authoredLabel": "T-prop-1.4",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-prop-1___4_FLQQ_--statement",
+        "key": "«T-prop-1.4»--statement",
+        "kind": "proposition",
+        "label": "T-prop-1.4",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.motionSectorMeans"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Proposition 1.6"
+      },
+      {
+        "authoredLabel": "T-prop-2.1",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-winding-law-of-one-bridge/#--informal-preview-_FLQQ_T-prop-2___1_FLQQ_--statement",
+        "key": "«T-prop-2.1»--statement",
+        "kind": "proposition",
+        "label": "T-prop-2.1",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.bridgeWindingMass_eq_kernel"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Proposition 2.4"
+      },
+      {
+        "authoredLabel": "T-prop-3.1",
+        "effort": null,
+        "facet": "statement",
+        "href": "The-coefficient-as-an-occupation-density/#--informal-preview-_FLQQ_T-prop-3___1_FLQQ_--statement",
+        "key": "«T-prop-3.1»--statement",
+        "kind": "proposition",
+        "label": "T-prop-3.1",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.bridgeCoefficient_eq_occupation_density",
+          "Informal.LeanCodePreview.BrownianWinding.integral_bridgeCoefficient"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Proposition 3.1"
+      },
+      {
+        "authoredLabel": "T-prop-6.1",
+        "effort": null,
+        "facet": "statement",
+        "href": "Conditional-confinement-and-the-conditional-mean/#--informal-preview-_FLQQ_T-prop-6___1_FLQQ_--statement",
+        "key": "«T-prop-6.1»--statement",
+        "kind": "proposition",
+        "label": "T-prop-6.1",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.confinedConditionalMean"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Proposition 6.5"
+      },
+      {
+        "authoredLabel": "T-rate",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-rate_FLQQ_--statement",
+        "key": "«T-rate»--statement",
+        "kind": "definition",
+        "label": "T-rate",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.sectorRate",
+          "Informal.LeanCodePreview.BrownianWinding.IsAlmostSureSectorBound"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Definition 1.5"
+      },
+      {
+        "authoredLabel": "T-remark-1.2",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-remark-1___2_FLQQ_--statement",
+        "key": "«T-remark-1.2»--statement",
+        "kind": "lemma",
+        "label": "T-remark-1.2",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.wernerSector_target",
+          "Informal.LeanCodePreview.BrownianWinding.wernerConventionAsymptotics"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 1.8"
+      },
+      {
+        "authoredLabel": "T-sectors",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-sectors_FLQQ_--statement",
+        "key": "«T-sectors»--statement",
+        "kind": "definition",
+        "label": "T-sectors",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.sector",
+          "Informal.LeanCodePreview.BrownianWinding.sectorArea",
+          "Informal.LeanCodePreview.BrownianWinding.cumulativeArea"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Definition 1.3"
+      },
+      {
+        "authoredLabel": "T-series-tail",
+        "effort": null,
+        "facet": "statement",
+        "href": "Concentration-and-single-level-estimates/#--informal-preview-_FLQQ_T-series-tail_FLQQ_--statement",
+        "key": "«T-series-tail»--statement",
+        "kind": "lemma",
+        "label": "T-series-tail",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.inverseSquareTail_scaled_error",
+          "Informal.LeanCodePreview.BrownianWinding.logPowerCubicTail_bound"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 7.5"
+      },
+      {
+        "authoredLabel": "T-tail",
+        "effort": null,
+        "facet": "statement",
+        "href": "Concentration-and-single-level-estimates/#--informal-preview-_FLQQ_T-tail_FLQQ_--statement",
+        "key": "«T-tail»--statement",
+        "kind": "lemma",
+        "label": "T-tail",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.singleLevelTail"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 7.2"
+      },
+      {
+        "authoredLabel": "T-thm-1.1",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-thm-1___1_FLQQ_--statement",
+        "key": "«T-thm-1.1»--statement",
+        "kind": "theorem",
+        "label": "T-thm-1.1",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.singleLevelAsymptotics"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Theorem 1.7"
+      },
+      {
+        "authoredLabel": "T-thm-1.6",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-thm-1___6_FLQQ_--statement",
+        "key": "«T-thm-1.6»--statement",
+        "kind": "theorem",
+        "label": "T-thm-1.6",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.singleSectorOccupation"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Theorem 1.11"
+      },
+      {
+        "authoredLabel": "T-weighted-concentration",
+        "effort": null,
+        "facet": "statement",
+        "href": "Spatial-distribution-of-a-single-sector/#--informal-preview-_FLQQ_T-weighted-concentration_FLQQ_--statement",
+        "key": "«T-weighted-concentration»--statement",
+        "kind": "lemma",
+        "label": "T-weighted-concentration",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.confinedWeightedConcentration"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 8.1"
+      },
+      {
+        "authoredLabel": "T-weighted-conditional-mean",
+        "effort": null,
+        "facet": "statement",
+        "href": "Spatial-distribution-of-a-single-sector/#--informal-preview-_FLQQ_T-weighted-conditional-mean_FLQQ_--statement",
+        "key": "«T-weighted-conditional-mean»--statement",
+        "kind": "lemma",
+        "label": "T-weighted-conditional-mean",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.meshExpectedOccupation_close_to_meshOccupationSum",
+          "Informal.LeanCodePreview.BrownianWinding.confinedWeightedMean_close_to_expectedOccupation",
+          "Informal.LeanCodePreview.BrownianWinding.confinedWeightedMean_sectorRate"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 8.2"
+      },
+      {
+        "authoredLabel": "T-weighted-occupation-mesh",
+        "effort": null,
+        "facet": "statement",
+        "href": "Spatial-distribution-of-a-single-sector/#--informal-preview-_FLQQ_T-weighted-occupation-mesh_FLQQ_--statement",
+        "key": "«T-weighted-occupation-mesh»--statement",
+        "kind": "lemma",
+        "label": "T-weighted-occupation-mesh",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.meshOccupation_glueMesh_close_of_confined"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 8.3"
+      },
+      {
+        "authoredLabel": "T-weighted-tail",
+        "effort": null,
+        "facet": "statement",
+        "href": "Spatial-distribution-of-a-single-sector/#--informal-preview-_FLQQ_T-weighted-tail_FLQQ_--statement",
+        "key": "«T-weighted-tail»--statement",
+        "kind": "lemma",
+        "label": "T-weighted-tail",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.weightedSectorTail"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Lemma 8.4"
+      },
+      {
+        "authoredLabel": "T-winding",
+        "effort": null,
+        "facet": "statement",
+        "href": "Winding-conventions-and-main-results/#--informal-preview-_FLQQ_T-winding_FLQQ_--statement",
+        "key": "«T-winding»--statement",
+        "kind": "definition",
+        "label": "T-winding",
+        "leanCodePreviewKeys": [
+          "Informal.LeanCodePreview.BrownianWinding.angularIncrement",
+          "Informal.LeanCodePreview.BrownianWinding.chordClosedIndex"
+        ],
+        "ownerDisplayName": null,
+        "parent": null,
+        "parentTitle": null,
+        "priority": null,
+        "tags": [
+          "paper_new"
+        ],
+        "title": "Definition 1.2"
+      }
+    ]
+  },
+  "check": {
+    "apiStability": "unstable",
+    "errors": [],
+    "htmlCacheEntries": 218,
+    "manifestEntries": 218,
+    "ok": true
+  },
+  "graph": {
+    "registered_targets": 50,
+    "registered_external_inputs": 9,
+    "rendered_nodes": 59,
+    "authored_dependencies": 147,
+    "inferred_dependencies": 0,
+    "linked_nodes": 55,
+    "unlinked_paper_targets": [],
+    "nodes_with_source_provenance": 59,
+    "native_proof_status_counts": {
+      "formalized": 19,
+      "ready": 4,
+      "formalizedWithAncestors": 34,
+      "incomplete": 2
+    }
+  },
+  "artifacts": {
+    "index": {
+      "path": "_out/site/html-multi/index.html",
+      "sha256": "6c093ca22a42620f0531e481d42bc8e57bb3b8853bdade534dcda9b5088e5a48"
+    },
+    "manifest": {
+      "path": "_out/site/html-multi/-verso-data/blueprint-manifest.json",
+      "sha256": "3f93a7cce416056768935e07ad87dd287c753de1241a63fe2c8c69b86530100f"
+    },
+    "html_cache": {
+      "path": "_out/site/html-multi/-verso-data/blueprint-html-cache.json",
+      "sha256": "cb8691564c8b7bcc505dcad8ef25c842796a1f51568e19d779da08cf6a864730"
+    },
+    "summary": {
+      "path": "_out/site/html-multi/Blueprint-Summary/index.html",
+      "sha256": "a2cc03a1f7c4c518de3202bc3f56591e800419903bea8a9772320a92b5960783"
+    },
+    "graph": {
+      "path": "_out/site/html-multi/Dependency-Graph/index.html",
+      "sha256": "373697f987cb13d3b924aa8e647a6234168cfa94f09580ea886eefd896cf3a90"
+    }
+  },
+  "chapters": {
+    "_out/site/html-multi/A-local-estimate-for-independent-indices/index.html": "54fcf4b70e1d2658cefb03b3d5c483083699e2bb4670531412e4f30bbb0cf767",
+    "_out/site/html-multi/Concentration-and-single-level-estimates/index.html": "dd300f51caa37c1e888f6eb528dd13a4c407123f695e885615441717cb7900c2",
+    "_out/site/html-multi/Conditional-confinement-and-the-conditional-mean/index.html": "39f62429cf8f0c2215ec9766558f8c4c8fe6cb9883518782dbb912f45b97d3f1",
+    "_out/site/html-multi/External-inputs/index.html": "4af218e5c3a6beaf1d59f64a81fb87aa625c4766ade8dca4ae6ecda2e05c4954",
+    "_out/site/html-multi/Fine-mesh-geometry/index.html": "4f794faf02a8a7b28908842349c7f96e890579ab37fe6acc7976e40caaa84068",
+    "_out/site/html-multi/Spatial-distribution-of-a-single-sector/index.html": "396c3c967c6e644aea9221bfd90f35460134bd478e2a44cd3bd1b9c3530b919f",
+    "_out/site/html-multi/The-coefficient-as-an-occupation-density/index.html": "a2bc65d3a25bba309462fe2fecff1d923dd7b6eb91447d8001bd5bdb24e444c8",
+    "_out/site/html-multi/The-winding-law-of-one-bridge/index.html": "50214fbab65580b899d736ac6f41920da5e0f289d4b82027716b3c43b8aa1676",
+    "_out/site/html-multi/Winding-conventions-and-main-results/index.html": "048ea0bc22195beb11943ca2d54efb77bd83c7a6e1e82b454a258f34d6057338"
+  }
+}

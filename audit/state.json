@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.0",
+  "paper_name": "BrownianWinding",
+  "current_stage": "stage2",
+  "current_gate": "G2",
+  "target_gate": "G2",
+  "mode": "auto",
+  "pdf_sha256": "0d4a818d1edec4638ce7e8caa86bdb35a8b5de5508dbe7b934cb08db62043ed6",
+  "gates": {
+    "G0": {
+      "status": "passed",
+      "report": "reports/G0_instance.md",
+      "commit": "9c0b01a",
+      "verified_at": "2026-12-08T09:14:14.439533+00:00"
+    },
+    "G1A": {
+      "status": "passed",
+      "report": "reports/G1A_verso.md",
+      "commit": "569f82c",
+      "verified_at": "2026-12-09T06:46:01.989347+00:00"
+    },
+    "G1B": {
+      "status": "passed",
+      "report": "reports/G1B_verso_statements.md",
+      "commit": "569f82c",
+      "verified_at": "2026-12-09T06:46:02.165771+00:00"
+    },
+    "G1C": {
+      "status": "passed",
+      "report": "reports/G1C_verso_proofs.md",
+      "commit": "569f82c",
+      "verified_at": "2026-12-09T06:46:02.327717+00:00"
+    },
+    "G1": {
+      "status": "passed",
+      "report": "reports/G1_acceptance.md",
+      "commit": "569f82c",
+      "verified_at": "2026-12-09T06:46:02.650898+00:00"
+    },
+    "S2-0": {
+      "status": "passed",
+      "report": "reports/S2-bootstrap.md",
+      "commit": "f3ee1bb",
+      "verified_at": "2026-12-09T06:46:47.606902+00:00"
+    },
+    "S2-R": {
+      "status": "passed",
+      "report": "reports/S2-run-001.md",
+      "commit": "1bbece7",
+      "verified_at": "2026-12-09T10:21:01.976194+00:00"
+    },
+    "G2": {
+      "status": "passed",
+      "report": "reports/G2_acceptance.md",
+      "commit": "1bbece7",
+      "verified_at": "2026-12-09T10:21:02.295943+00:00"
+    }
+  },
+  "updated_at": "2026-12-09T10:21:02.295943+00:00"
+}

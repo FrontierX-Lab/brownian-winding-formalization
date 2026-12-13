@@ -1,39 +1,47 @@
 # Brownian Winding Formalization
 
-A Lean 4 and Mathlib formalization of [*Points around which planar Brownian motion winds n times: almost sure asymptotics at a single level*](source/metadata.json).
+A Lean 4 and Mathlib formalization of *Points around which planar Brownian motion winds n times: almost sure asymptotics at a single level*.
 
-The formalization includes the exact identity that the $k^{-2}$ coefficient in the Brownian bridge winding law equals the expected occupation density divided by $2\pi$. See [the Lean proof](BrownianWinding/BridgeOccupationCoefficient.lean).
+The [main results](BrownianWinding/CanonicalPaperResults.lean) instantiate Theorem 1.1, Remark 1.2, Corollary 1.3, Proposition 1.4, Corollary 1.5 and Theorem 1.6 for the canonical planar Wiener measure and its rooted bridge. They cover single winding sectors, Werner’s convention, loop moments, sector means, cumulative areas and convergence to the occupation measure.
 
-**Full Verso Blueprint dependency graph**
+The [bridge coefficient proof](BrownianWinding/BridgeOccupationCoefficient.lean) identifies the coefficient of $k^{-2}$ in the bridge winding law with the expected occupation density divided by $2\pi$.
 
-[![Full dependency graph exported from Verso Blueprint](docs/assets/dependency-graph.svg)](docs/assets/dependency-graph.svg)
+[![Verso Blueprint dependency graph with 58 completed nodes and 153 mathematical dependencies](docs/assets/dependency-graph.svg)](docs/assets/dependency-graph.svg)
 
-## Stage two: verified results
+## Verification
 
-The formalization covers 50 registered targets across Sections 1–8, including 48 results and supporting claims contributed by the paper. It covers almost-sure and $L^p$ rates for single winding sectors, Werner’s initial-angle convention, Brownian loop sector moments, Brownian motion sector means, cumulative winding areas, and weak convergence of sector measures to the path occupation measure. The [target table](TARGETS.md) and [Lean statement mapping](LEAN_STATEMENT_MAPPING.md) record the scope and declarations.
+The [target table](TARGETS.md) covers Sections 1–8. Of 50 targets, 48 are paper contributions, including nine definitions. The other two are the lifted density formula and a Borel–Cantelli result from Mathlib. Section 9 contains open questions and falls outside this scope.
 
-The stage-two acceptance snapshot passed `lake build` and an axiom-dependency audit covering 221 registered declarations. The audit found zero `sorry` dependencies and zero custom axioms. The six main declarations are collected in [`CanonicalPaperResults.lean`](BrownianWinding/CanonicalPaperResults.lean). See the [acceptance record](STAGE2_ACCEPTANCE.md), [Lean audit](audit/validation.json), and [Blueprint audit](audit/blueprint-validation.json).
+| Acceptance snapshot | Registered Lean declarations | Declarations depending on `sorryAx` | Blueprint nodes complete with dependencies |
+| --- | ---: | ---: | ---: |
+| [Stage one](STAGE1_ACCEPTANCE.md) | 200 | 21 | 34 of 59 |
+| [Stage two](STAGE2_ACCEPTANCE.md) | 221 | 0 | 58 of 58 |
 
-The build uses the versions pinned in `lean-toolchain` and `lake-manifest.json`.
+Stage one left two external proof obligations open, the bridge winding atom and the endpoint density on the logarithmic cover. Both were proved in stage two. The [final Lean audit](audit/validation.json) found no custom axioms. The [declaration mapping](LEAN_STATEMENT_MAPPING.md) connects each target to Lean.
+
+Stage two began with [15 obligations](reports/S2-bootstrap.md). The [direct density proof](BrownianWinding/LiftedDensityFromGrid.lean) replaced a proposed skew-product derivation. That alternative is [archived](audit/historical-external-inputs.json). All [14 active obligations](audit/obligations.json) are resolved. The Blueprint counts mathematical dependencies separately from implementation tasks.
+
+## Build and explore
+
+The repository pins Lean 4.34.1 and its dependencies in `lean-toolchain` and `lake-manifest.json`. With Lean and Lake available through elan, run these commands from the repository root.
 
 ```bash
 lake exe cache get
 lake build
-```
-
-## Interactive Verso Blueprint
-
-Build and serve the Blueprint from the repository root.
-
-```bash
 lake exe vbp build
+lake exe vbp check
 python3 -m http.server 8000 --bind 127.0.0.1 --directory _out/site/html-multi
 ```
 
-Open the [Dependency Graph page](http://127.0.0.1:8000/Dependency-Graph/) to explore dependencies and follow links from the paper’s results to their Lean declarations.
+Open the [dependency graph](http://127.0.0.1:8000/Dependency-Graph/) to inspect nodes, or the [Blueprint summary](http://127.0.0.1:8000/Blueprint-Summary/) for completion counts. The [static graph](docs/assets/dependency-graph.svg) is also available without running a server.
 
-## Stage one: conditional proofs
+## Audit records
 
-Stage one formalized the paper’s proof chain with two open external proof obligations for the bridge winding atom and the logarithmic-cover endpoint density. Stage two discharged all 14 registered obligations, constructed the required probability laws, and instantiated the main theorems under the canonical planar Wiener measure and Brownian loop law. See the [stage-one acceptance record](STAGE1_ACCEPTANCE.md) and the [obligation registry](audit/obligations.json).
+The [pipeline history](audit/state.json) records the original formalization project’s commits. This repository packages its proofs and acceptance records. The [paper metadata](source/metadata.json) identifies the original PDF by SHA-256. The PDF itself is omitted. The build uses the Blueprint’s page references without reading the PDF.
+
+- Stage one covers [initialization](reports/G0_instance.md), [targets and dependencies](reports/G1A_verso.md), [statements](reports/G1B_verso_statements.md), [proofs](reports/G1C_verso_proofs.md) and [acceptance](reports/G1_acceptance.md).
+- Stage two covers [initialization](reports/S2-bootstrap.md), [proofs and instantiation](reports/S2-run-001.md) and [acceptance](reports/G2_acceptance.md).
+
+The [current Blueprint audit](audit/blueprint-validation.json) covers the files shipped here. The [original G2 Blueprint audit](reports/audits/G2_blueprint-validation.json) includes the original PDF in its input fingerprint. Individual [development logs](reports/audits/) can show obligations that were open at the time of a particular check. Machine names and local user paths have been redacted where needed.
 
 Licensed under the [Apache License 2.0](LICENSE).
